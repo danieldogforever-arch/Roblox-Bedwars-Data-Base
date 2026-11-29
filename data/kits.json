@@ -9924,7 +9924,7 @@
    {
     "name": "Consume Soul",
     "img": "images/abilities/ability-template.png",
-    "note": "Within 10s of a kill or assist",
+    "note": "Within 15s of a kill or assist",
     "desc": "Press to consume a soul up to 40 blocks away. Heals 25 HP over 2.75 seconds and makes you invincible and about 75% faster while it lasts, with no fall damage. You can't attack or mine while it lasts, and you can't consume another soul until it ends."
    }
   ],
@@ -10007,7 +10007,7 @@
    {
     "name": "Soul Harvest",
     "when": "Kills and assists",
-    "desc": "The enemy drops a soul that you can consume for 10 seconds. Several souls can be out at once."
+    "desc": "The enemy drops a soul that you can consume for 15 seconds. Several souls can be out at once."
    }
   ],
   "tables": [
@@ -10040,7 +10040,7 @@
      ],
      [
       "Time to collect",
-      "10s after the kill"
+      "15s after the kill"
      ]
     ],
     "note": "The Nov 27, 2026 patch made the invincible part last 2.75 seconds instead of about 2.5, and souls stay for 15 seconds instead of 10."
@@ -11997,7 +11997,7 @@
    {
     "name": "Splash",
     "when": "Hitting several enemies",
-    "desc": "The slam's damage is split evenly between everyone it hits within 4 blocks (half each for 2, a third each for 3)."
+    "desc": "Everyone within 4 blocks of the impact takes the full slam damage (since the Nov 27, 2026 patch it's no longer split between them), with less the farther they are from where you land."
    }
   ],
   "tables": [
@@ -12045,7 +12045,7 @@
       "40%"
      ]
     ],
-    "note": "Hammer I is +5 at every height since the Nov 27, 2026 patch (base 10 → 15). Hammer I at the ground, 20 and 40 blocks, and the other hammers' ground and 40 block damage, are from tests; the rest are estimated. Damage falls off with distance from the impact, but is no longer split between multiple enemies. No armor."
+    "note": "Hammer I is +5 at every height since the Nov 27, 2026 patch (base 10 → 15). Hammer I at the ground, 20 and 40 blocks, and the other hammers' ground and 40 block damage, are from tests; the rest are estimated. All numbers are against no armor. Damage falls off with distance from the impact, but is no longer split between multiple enemies."
    },
    {
     "title": "Hammer movement",
@@ -23445,7 +23445,7 @@
    {
     "name": "Void Shield",
     "when": "Corrupt Form and up",
-    "desc": "A 30 HP shield that fully regenerates after 15 seconds of not taking damage."
+    "desc": "A 20 HP shield that fully regenerates after 15 seconds of not taking damage."
    }
   ],
   "tables": [
@@ -26981,7 +26981,7 @@
     "img": "images/abilities/ability-template.png",
     "note": "Wizard Staff II and up",
     "dmg": 8,
-    "desc": "8 damage in a 2 block radius (no armor penetration) with big knockback, flinging enemies about 8+ blocks.",
+    "desc": "8 damage in a 2 block radius (no armor penetration) with big knockback. It flings enemies about 20% less far since the Nov 27, 2026 patch.",
     "nodps": true
    }
   ],

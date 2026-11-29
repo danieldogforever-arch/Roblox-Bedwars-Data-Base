@@ -39576,7 +39576,7 @@
  {
   "date": "2026-11-27",
   "title": "Balance Changes & Thanksgiving Update",
-  "summary": "Nerfs to Zeno, Lumen, Jack and Void Knight, buffs to Bounty Hunter, Jade, Caitlyn and Grim Reaper, and an Eldertree HP rework. New Fallen Angel Spirit Catcher and Void Gompy skins, Ranked Blitz: Duels results, and more Thanksgiving Food.",
+  "summary": "Nerfs to Zeno, Lumen, Jack and Void Knight, buffs to Bounty Hunter, Jade, Caitlyn and Grim Reaper, and an Eldertree HP buff. New Fallen Angel Spirit Catcher and Void Gompy skins, Ranked Blitz: Duels results, and more Thanksgiving Food.",
   "tags": [
    "balance",
    "event",
@@ -39597,7 +39597,7 @@
      "Jade (buff): Hammer I base damage 10 → 15, and damage is no longer reduced when multiple enemies are hit",
      "Caitlyn (buff): Tinker and Eldertree now count toward contracts based on their Mech level and max HP",
      "Grim Reaper (buff): Soul orb expire time 10s → 15s, invisible duration 2.35s → 2.75s",
-     "Eldertree (neutral): Less health from early stacks, more from later stacks"
+     "Eldertree (buff): The patch notes said early orbs would give less health and later ones more, but tests show more HP from every orb (451 → 516 HP at 22 orbs)"
     ]
    },
    {
