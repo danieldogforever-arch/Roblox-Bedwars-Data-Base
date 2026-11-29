@@ -2611,29 +2611,32 @@
     "name": "Featherlight Headhunter",
     "img": "images/items/featherlight-headhunter.png",
     "note": "Cost: 25 emeralds",
-    "desc": "No slowdown while charging. Upgrades the Falcon to tier 3: 20 damage and 250 HP.",
+    "desc": "No slowdown while charging. Upgrades the Falcon to tier 3: 20 damage and 250 HP.\nNormal shot: 55 damage (82.5 headshot).\nOn your Falcon's target (+60% crit): 88 damage (115.5 headshot).",
     "cd": 1.3,
-    "dmg": 88,
-    "dmgText": "88 (headshot 115.5)",
-    "dpsText": "70.4 - 92.4"
+    "dmg": 55,
+    "dmgText": "55 (headshot 82.5) · Falcon target: 88 (headshot 115.5)",
+    "dpsText": "42.3 · Falcon target: 67.7"
    },
    {
     "name": "Featherlight Crossbow",
     "img": "images/items/featherlight-crossbow.png",
     "note": "Cost: 8 emeralds",
-    "desc": "No slowdown while charging. Upgrades the Falcon to tier 2: 18 damage and 200 HP.",
+    "desc": "No slowdown while charging. Upgrades the Falcon to tier 2: 18 damage and 200 HP.\nNormal shot: 34 damage.\nOn your Falcon's target (+60% crit): 54.4 damage.",
     "cd": 1.3,
-    "dmg": 54.4
+    "dmg": 34,
+    "dmgText": "34 · Falcon target: 54.4",
+    "dpsText": "26.2 · Falcon target: 41.8"
    },
    {
     "name": "Featherlight Bow",
     "img": "images/items/featherlight-bow.png",
     "note": "Cost: 32 iron",
-    "desc": "No slowdown while charging. Upgrades the Falcon to tier 1: 16 damage and 150 HP.",
+    "desc": "No slowdown while charging. Upgrades the Falcon to tier 1: 16 damage and 150 HP.\nNormal shot (full charge): 18 damage.\nOn your Falcon's target (+60% crit): 28.8 damage.",
     "cd": 0.625,
     "cdText": "0.625s - 1s",
-    "dmg": 28.8,
-    "nodps": true
+    "dmg": 18,
+    "nodps": true,
+    "dmgText": "18 · Falcon target: 28.8"
    }
   ],
   "abilities": [
