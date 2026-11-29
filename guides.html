@@ -50,6 +50,9 @@ ol.order .c{margin-left:auto;color:var(--muted);white-space:nowrap}
 td.best{color:#9dffb0}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 @media(max-width:700px){.two{grid-template-columns:1fr}}
+.back{display:inline-flex;align-items:center;gap:6px;color:var(--muted,#cfc6ee);text-decoration:none;font-size:1rem;margin:0 0 8px}.back:hover{color:#fff}
+.gfoot{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;margin:34px 0 0;padding-top:16px;border-top:1px solid rgba(255,255,255,.15)}.gfoot a{color:#fff;text-decoration:none;padding:9px 16px;border:1.5px solid rgba(255,255,255,.35);border-radius:999px}.gfoot a:hover{border-color:#fff}
+h1.gt{font-size:2.2rem;margin:4px 0 8px}
 </style>
 <link rel="icon" href="images/favicon.png">
 <link rel="stylesheet" href="css/site.css">
@@ -57,176 +60,18 @@ td.best{color:#9dffb0}
 </head>
 <body>
 <header class="site-head"><a class="brand" href="index.html"><img src="images/logo.png" alt="" width="96" height="96"><span><b>Bedwars User Guide</b><small>Kits, tiers, damage and more</small></span></a></header>
-<nav class="site-nav" aria-label="Pages"><div class="in"><a href="index.html">Home</a><a href="kit-machine.html">Kit Machine</a><a href="charts.html">Tier Lists</a><a href="metas.html">Metas</a><a href="calculator.html">Damage Calculator</a><a href="guides.html" aria-current="page">Guides</a><a href="randomizer.html">Kit Randomizer</a><a href="updates.html">Update Log</a></div></nav>
+<nav class="site-nav" aria-label="Pages"><div class="in"><a href="index.html">Home</a><a href="kit-machine.html">Kit Machine</a><a href="charts.html">Tier Lists</a><a href="calculator.html">Damage Calculator</a><a href="randomizer.html">Kit Randomizer</a><a href="guides.html" aria-current="page">Guides</a><a href="metas.html">Metas</a><a href="updates.html">Update Log</a></div></nav>
 <script src="js/music.js" defer></script>
 <main>
 <h1>Guides</h1>
 <p class="sub">Tested breakdowns of the parts of BedWars that aren't kits.</p>
 <div class="glist">
- <a class="gcard" href="#team-upgrades"><img src="images/upgrades/team-gen.png" alt=""><span><b>Team Upgrade Guide</b><small>Every upgrade, what's worth it, and in what order</small></span></a>
- <a class="gcard" href="#bed-defense"><img src="images/items/obsidian.png" alt=""><span><b>Bed Defense Guide</b><small>The best defense for every budget</small></span></a>
+ <a class="gcard" href="guide-team-upgrades.html"><img src="images/upgrades/team-gen.png" alt=""><span><b>Team Upgrade Guide</b><small>Every upgrade, what's worth it, and in what order</small></span></a>
+ <a class="gcard" href="guide-bed-defense.html"><img src="images/items/obsidian.png" alt=""><span><b>Bed Defense Guide</b><small>The best defense for every budget</small></span></a>
  <span class="gcard soon"><img src="images/upgrades/break-speed.png" alt=""><span><b>More guides</b><small>Coming soon</small></span></span>
 </div>
 
-<h2 class="gt" id="team-upgrades">Team Upgrade Guide</h2>
-<nav class="toc" aria-label="On this page"><a href="#all">All upgrades</a><a href="#order">Best order</a><a href="#gens">Generators</a><a href="#combat">Armor &amp; Damage</a><a href="#break">Break Speed</a></nav>
-
-<section id="all"><h3>All upgrades</h3>
-<p>Team upgrades are bought with diamonds and apply to your whole team. Each one has 3 tiers that you buy in order.</p>
-<table><thead><tr><th>Upgrade</th><th>Tier</th><th>Effect</th><th class="num">Cost</th></tr></thead><tbody><tr><td rowspan="3" class="upn"><img src="images/upgrades/break-speed.png" alt=""><b>Break Speed</b><small>24 diamonds total</small></td><td>T1</td><td>+25% break damage</td><td class="num">3</td></tr><tr><td>T2</td><td>+50% break damage</td><td class="num">6</td></tr><tr><td>T3</td><td>+75% break damage</td><td class="num">15</td></tr><tr><td rowspan="3" class="upn"><img src="images/upgrades/armor.png" alt=""><b>Armor</b><small>32 diamonds total</small></td><td>T1</td><td>10% less damage taken</td><td class="num">4</td></tr><tr><td>T2</td><td>20% less damage taken</td><td class="num">8</td></tr><tr><td>T3</td><td>30% less damage taken</td><td class="num">20</td></tr><tr><td rowspan="3" class="upn"><img src="images/upgrades/damage.png" alt=""><b>Damage</b><small>33 diamonds total</small></td><td>T1</td><td>+5% damage</td><td class="num">5</td></tr><tr><td>T2</td><td>+10% damage</td><td class="num">10</td></tr><tr><td>T3</td><td>+20% damage</td><td class="num">18</td></tr><tr><td rowspan="3" class="upn"><img src="images/upgrades/diamond-gen.png" alt=""><b>Diamond Gen</b><small>19 diamonds total</small></td><td>T1</td><td>Your base spawns diamonds (every 45s)</td><td class="num">3</td></tr><tr><td>T2</td><td>Faster: every 34s</td><td class="num">6</td></tr><tr><td>T3</td><td>Faster: every 23s</td><td class="num">10</td></tr><tr><td rowspan="3" class="upn"><img src="images/upgrades/team-gen.png" alt=""><b>Team Gen</b><small>28 diamonds total</small></td><td>T1</td><td>+50% generator speed</td><td class="num">4</td></tr><tr><td>T2</td><td>+100% generator speed</td><td class="num">8</td></tr><tr><td>T3</td><td>+200% generator speed, and an emerald every 20s</td><td class="num">16</td></tr></tbody></table>
-<p class="note">Armor tiers don't stack: with all 3 you take 30% less damage, not 60%. Diamond Gen times are tested, so they're a little different from the shop's "+25% / +50%".</p>
-</section>
-
-<section id="order"><h3>Best order</h3>
-<p>For a normal match, starting with no upgrades:</p>
-<ol class="order">
- <li><img src="images/upgrades/diamond-gen.png" alt="">Diamond Gen T1<span class="c">3</span></li>
- <li><img src="images/upgrades/team-gen.png" alt="">Team Gen T1<span class="c">4</span></li>
- <li><img src="images/upgrades/team-gen.png" alt="">Team Gen T2<span class="c">8</span></li>
- <li><img src="images/upgrades/team-gen.png" alt="">Team Gen T3<span class="c">16</span></li>
- <li><img src="images/upgrades/armor.png" alt="">Armor T1<span class="c">4</span></li>
- <li><img src="images/upgrades/armor.png" alt="">Armor T2<span class="c">8</span></li>
- <li><img src="images/upgrades/damage.png" alt="">Damage T1<span class="c">5</span></li>
- <li><img src="images/upgrades/diamond-gen.png" alt="">Diamond Gen T2<span class="c">6</span></li>
- <li><img src="images/upgrades/diamond-gen.png" alt="">Diamond Gen T3<span class="c">10</span></li>
- <li><img src="images/upgrades/damage.png" alt="">Damage T2<span class="c">10</span></li>
- <li><img src="images/upgrades/armor.png" alt="">Armor T3<span class="c">20</span></li>
- <li><img src="images/upgrades/damage.png" alt="">Damage T3<span class="c">18</span></li>
-</ol>
-<p>If generators aren't your goal, skip the Gen upgrades and go straight for Armor and Damage. Get <b>Break Speed</b> when your team is going for beds.</p>
-<h4>Why this order</h4>
-<ul>
- <li><b>Diamond Gen T1 always comes first.</b> Your base makes no diamonds without it, so Team Gen upgrades do nothing for diamonds until you have it. It pays itself back in about 2 minutes.</li>
- <li><b>Rush Team Gen.</b> It speeds up iron for everyone, makes your diamond gen faster, and T3 adds an emerald every 20 seconds. Diamond Gen T1 → Team Gen T1 → T2 → T3 is the fastest way to Team Gen T3 (see Generators).</li>
- <li><b>Diamond Gen T2 and T3 come later.</b> Before Team Gen T3 they take 8–14 minutes to pay back, so get your team tankier with Armor T1, T2 and Damage T1 first. After Team Gen T3 they pay back in about 2.5 and 3 minutes.</li>
- <li><b>Armor before Damage.</b> 5% and 10% more damage is nothing compared to taking 10% and 20% less. +5% early game won't change any fights.</li>
- <li><b>If the game will be short,</b> skip the slow ones (Diamond Gen T2/T3 and every T3) and spend on gear instead.</li>
-</ul>
-</section>
-
-<section id="gens"><h3>Generators</h3>
-<p>Tested time for your base to spawn one diamond, with every mix of Diamond Gen and Team Gen:</p>
-<table><thead><tr><th></th><th class="num">No Team Gen</th><th class="num">Team Gen T1</th><th class="num">Team Gen T2</th><th class="num">Team Gen T3</th></tr></thead><tbody><tr><td>Diamond Gen T1</td><td class="num">45s</td><td class="num">35s</td><td class="num">25s</td><td class="num">20s</td></tr><tr><td>Diamond Gen T2</td><td class="num">34s</td><td class="num">27s</td><td class="num">19s</td><td class="num">11s</td></tr><tr><td>Diamond Gen T3</td><td class="num">23s</td><td class="num">18s</td><td class="num">12s</td><td class="num">7s</td></tr></tbody></table>
-<p class="note">Team Gen also speeds up iron: from one every 0.9 seconds to every 0.3 seconds at T3. Team Gen T3 also spawns an emerald every 20 seconds.</p>
-<h4>Fastest way to Team Gen T3</h4>
-<p>Diamond Gen T1 → Team Gen T1 → Team Gen T2 → Team Gen T3, skipping Diamond Gen T2 and T3 until after. Assuming you get one Diamond Guardian at 3:00 and 8:00 (3 diamonds each):</p>
-<table><thead><tr><th>Upgrade</th><th class="num">Getting 75% of mid diamonds</th><th class="num">Getting 50%</th></tr></thead><tbody>
-<tr><td>Diamond Gen T1</td><td class="num">1:10</td><td class="num">1:45</td></tr>
-<tr><td>Team Gen T1</td><td class="num">2:20</td><td class="num">3:00</td></tr>
-<tr><td>Team Gen T2</td><td class="num">3:30</td><td class="num">4:40</td></tr>
-<tr><td>Team Gen T3</td><td class="num">6:45</td><td class="num">8:00</td></tr>
-</tbody></table>
-<p class="note">75% means 3 diamonds every 70 seconds from the 2 mid generators, 50% means 1 every 35 seconds. This is the fastest of every possible order.</p>
-<h4>When Diamond Gen T2 and T3 pay back</h4>
-<table><thead><tr><th>Your Team Gen</th><th class="num">Diamond Gen T2 (6)</th><th class="num">Diamond Gen T3 (10)</th></tr></thead><tbody><tr><td>No Team Gen</td><td class="num">13.9 min</td><td class="num">11.8 min</td></tr><tr><td>Team Gen T1</td><td class="num">11.8 min</td><td class="num">9.0 min</td></tr><tr><td>Team Gen T2</td><td class="num">7.9 min</td><td class="num">5.4 min</td></tr><tr><td>Team Gen T3</td><td class="num">2.4 min</td><td class="num">3.2 min</td></tr></tbody></table>
-<p class="note">Time for the extra diamonds to add up to what the upgrade cost.</p>
-</section>
-
-<section id="combat"><h3>Armor &amp; Damage</h3>
-<div class="two">
-<div><h4>Value per diamond</h4>
-<table><thead><tr><th>Upgrade</th><th class="num">Cost</th><th class="num">Gain</th></tr></thead><tbody>
-<tr><td>Armor T1</td><td class="num">4</td><td class="num">+11% effective HP</td></tr>
-<tr><td>Armor T2</td><td class="num">8</td><td class="num">+12.5% more</td></tr>
-<tr><td>Armor T3</td><td class="num">20</td><td class="num">+14% more</td></tr>
-<tr><td>Damage T1</td><td class="num">5</td><td class="num">+5% damage</td></tr>
-<tr><td>Damage T2</td><td class="num">10</td><td class="num">+5% more</td></tr>
-<tr><td>Damage T3</td><td class="num">18</td><td class="num">+9% more</td></tr>
-</tbody></table>
-<p class="note">Taking 10% less damage means you survive about 11% more damage. Armor gives more per diamond than Damage at every tier.</p></div>
-<div><h4>Diamond sword vs iron armor</h4>
-<p class="note" style="margin-top:0">Hits to kill a 100 HP enemy (damage per hit in small text). Rows are your Damage upgrade, columns are their Armor upgrade.</p>
-<table><thead><tr><th></th><th class="num">No Armor</th><th class="num">Armor T1</th><th class="num">Armor T2</th><th class="num">Armor T3</th></tr></thead><tbody><tr><td>No Damage</td><td class="num">6 <small>18.48</small></td><td class="num">7 <small>16.63</small></td><td class="num">7 <small>14.78</small></td><td class="num">8 <small>12.94</small></td></tr><tr><td>Damage T1</td><td class="num">6 <small>19.4</small></td><td class="num">6 <small>17.46</small></td><td class="num">7 <small>15.52</small></td><td class="num">8 <small>13.58</small></td></tr><tr><td>Damage T2</td><td class="num">5 <small>20.33</small></td><td class="num">6 <small>18.3</small></td><td class="num">7 <small>16.26</small></td><td class="num">8 <small>14.23</small></td></tr><tr><td>Damage T3</td><td class="num">5 <small>22.18</small></td><td class="num">6 <small>19.96</small></td><td class="num">6 <small>17.74</small></td><td class="num">7 <small>15.52</small></td></tr></tbody></table></div>
-</div>
-</section>
-
-<section id="break"><h3>Break Speed</h3>
-<p>Hits to break each block with every tool. Pick a Break Speed tier:</p>
-<div class="seg" id="bsSeg"><button data-t="0" class="on">No upgrade</button><button data-t="1">T1 +25%</button><button data-t="2">T2 +50%</button><button data-t="3">T3 +75%</button></div>
-<table id="bsT"></table>
-<p class="note">Green is the fastest tool for each block. Pickaxes are for Stone Brick, Ceramic and Obsidian, axes for Oak Plank and Beds, and Shears for Wool. Any other tool does the same small amount (1) to every block, whatever its tier. Break Speed boosts every hit, so even Shears break Ceramic in 6 hits at T3.</p>
-<div class="two">
-<div><h4>Block health</h4><table><thead><tr><th>Block</th><th class="num">Health</th></tr></thead><tbody><tr><td>Wool</td><td class="num">4</td></tr><tr><td>Oak Plank</td><td class="num">18</td></tr><tr><td>Blastproof Ceramic</td><td class="num">~9.1</td></tr><tr><td>Stone Brick</td><td class="num">37.5</td></tr><tr><td>Obsidian</td><td class="num">75</td></tr><tr><td>Bed</td><td class="num">12</td></tr></tbody></table></div>
-<div><h4>Tool damage</h4><table><thead><tr><th>Tool</th><th class="num">Damage</th><th>Strong against</th></tr></thead><tbody><tr><td>Wood Pickaxe</td><td class="num">2.5</td><td>Stone Brick, Ceramic, Obsidian</td></tr><tr><td>Stone Pickaxe</td><td class="num">4</td><td>Stone Brick, Ceramic, Obsidian</td></tr><tr><td>Iron Pickaxe</td><td class="num">6.5</td><td>Stone Brick, Ceramic, Obsidian</td></tr><tr><td>Diamond Pickaxe</td><td class="num">10</td><td>Stone Brick, Ceramic, Obsidian</td></tr><tr><td>Wood Axe</td><td class="num">2</td><td>Oak Plank, Bed</td></tr><tr><td>Stone Axe</td><td class="num">4</td><td>Oak Plank, Bed</td></tr><tr><td>Iron Axe</td><td class="num">6</td><td>Oak Plank, Bed</td></tr><tr><td>Diamond Axe</td><td class="num">8.75</td><td>Oak Plank, Bed</td></tr><tr><td>Shears</td><td class="num">2.5</td><td>Wool</td></tr></tbody></table></div>
-</div>
-<p class="note">Health is in "wrong tool hits": 1 = one hit from a tool that isn't made for that block. Worked out from the in-game health bars and hit counts. </p>
-<h4>Explosives on Obsidian</h4>
-<p>Obsidian takes <b>20 TNT</b> or <b>4 Siege TNT</b> to break. After 3 Siege TNT it's so low that Shears break it in one hit.</p>
-</section>
-
-<h2 class="gt" id="bed-defense">Bed Defense Guide</h2>
-<nav class="toc" aria-label="On this page"><a href="#bd-best">Best defenses</a><a href="#bd-cost">Block prices</a><a href="#bd-hits">Hits per block</a><a href="#bd-tnt">Explosives</a><a href="#bd-upg">Bed upgrades</a><a href="#bd-coil">Tesla Coil</a></nav>
-
-<section id="bd-best"><h3>Best defenses</h3>
-<p>Layers are listed from the bed outward. The numbers are how many hits it takes to dig one hole through every layer, with the best tool for each block.</p>
-<table><thead><tr><th>Defense</th><th>Layers (inside → outside)</th><th class="num">Wood Pickaxe only</th><th class="num">Wood tools + Shears</th><th class="num">Iron tools + Shears</th><th class="num">Diamond tools + Shears</th></tr></thead><tbody><tr><td><b>Starter</b><small style="display:block">30 iron</small></td><td>Oak Plank → Wool</td><td class="num">22</td><td class="num">11</td><td class="num">5</td><td class="num">5</td></tr><tr><td><b>Budget</b><small style="display:block">46 iron</small></td><td>Oak Plank → Wool → Wool</td><td class="num">26</td><td class="num">13</td><td class="num">7</td><td class="num">7</td></tr><tr><td><b>No emeralds</b><small style="display:block">98 iron</small></td><td>Stone Brick → Oak Plank → Wool</td><td class="num">37</td><td class="num">26</td><td class="num">11</td><td class="num">9</td></tr><tr><td><b>Anti-TNT, no emeralds</b><small style="display:block">90 iron</small></td><td>Blastproof Ceramic → Oak Plank → Wool</td><td class="num">26</td><td class="num">15</td><td class="num">7</td><td class="num">6</td></tr><tr><td><b>Best value</b><small style="display:block">90 iron + 2 emeralds</small></td><td>Obsidian → Oak Plank → Wool → Wool</td><td class="num">56</td><td class="num">43</td><td class="num">19</td><td class="num">15</td></tr><tr><td><b>Strongest</b><small style="display:block">178 iron + 7 emeralds</small></td><td>Obsidian → Obsidian → Stone Brick → Oak Plank</td><td class="num">93</td><td class="num">84</td><td class="num">33</td><td class="num">23</td></tr></tbody></table>
-<h4>Which one to use</h4>
-<ul>
- <li><b>Start of the game:</b> the <b>Starter</b> (30 iron). Early attackers usually only have a pickaxe, and planks take a pickaxe 18 hits.</li>
- <li><b>Most cost-efficient:</b> <b>Best value</b>. One inner layer of obsidian costs just 2 emeralds and more than doubles how long it takes to break in, and it shrugs off normal TNT.</li>
- <li><b>Strongest:</b> two inner layers of obsidian with stone and planks outside. It takes 23 hits even with diamond tools, and the obsidian stops normal TNT.</li>
- <li><b>Against TNT rain:</b> add a ceramic roof 2–3 blocks above your bed (see below).</li>
- <li><b>Expecting TNT and no emeralds:</b> use Blastproof Ceramic as the inner layer. It goes down in 1 hit to a diamond pickaxe, but normal TNT can't break it.</li>
-</ul>
-<h4>Ceramic roof against TNT rain</h4>
-<p>Ceramic stops TNT, and it protects the blocks <b>under</b> it (blocks on top of it still get blown up). So against players raining TNT on your base, place a <b>roof of ceramic 2–3 blocks above your bed</b>. TNT dropped from above lands on the roof and can't reach your defense. Ceramic costs 16 iron for 4 (4 iron per block).</p>
-<h4>Why not use ceramic as a layer?</h4>
-<ul>
- <li><b>It's only 1 hit</b> for a diamond pickaxe (2 for iron), and it only protects what's under it, not the layers next to it. Attackers break it and rain TNT into the hole.</li>
- <li><b>It's very expensive as an outer layer.</b> Outer layers need the most blocks: a full layer 3 of ceramic is 128 iron, and layer 4 is 208.</li>
-</ul>
-<p class="note">Wool is the cheapest filler, but Shears break it in 2 hits and one TNT clears up to 4 layers of it, so it's best on the outside.</p>
-</section>
-
-<section id="bd-cost"><h3>Block prices</h3>
-<p>Each layer around the bed needs more blocks: 8, 18, 32, then 50. Cost to fill each layer, rounded up to full purchases:</p>
-<table><thead><tr><th>Block</th><th class="num">Shop price</th><th class="num">Layer 1 (8)</th><th class="num">Layer 2 (18)</th><th class="num">Layer 3 (32)</th><th class="num">Layer 4 (50)</th></tr></thead><tbody><tr><td>Wool</td><td class="num">8 iron for 16</td><td class="num">8 iron</td><td class="num">16 iron</td><td class="num">16 iron</td><td class="num">32 iron</td></tr><tr><td>Oak Plank</td><td class="num">14 iron for 8</td><td class="num">14 iron</td><td class="num">42 iron</td><td class="num">56 iron</td><td class="num">98 iron</td></tr><tr><td>Stone Brick</td><td class="num">40 iron for 16</td><td class="num">40 iron</td><td class="num">80 iron</td><td class="num">80 iron</td><td class="num">160 iron</td></tr><tr><td>Blastproof Ceramic</td><td class="num">16 iron for 4</td><td class="num">32 iron</td><td class="num">80 iron</td><td class="num">128 iron</td><td class="num">208 iron</td></tr><tr><td>Obsidian</td><td class="num">1 emerald for 4</td><td class="num">2 emeralds</td><td class="num">5 emeralds</td><td class="num">8 emeralds</td><td class="num">13 emeralds</td></tr></tbody></table>
-</section>
-
-<section id="bd-hits"><h3>Hits per block</h3>
-<p>Hits to break one block, using the attacker's best tool for it (no Break Speed upgrade):</p>
-<table><thead><tr><th>Block</th><th class="num">Wood Pickaxe only</th><th class="num">Wood tools + Shears</th><th class="num">Iron tools + Shears</th><th class="num">Diamond tools + Shears</th></tr></thead><tbody><tr><td>Wool</td><td class="num">4</td><td class="num">2</td><td class="num">2</td><td class="num">2</td></tr><tr><td>Oak Plank</td><td class="num">18</td><td class="num">9</td><td class="num">3</td><td class="num">3</td></tr><tr><td>Stone Brick</td><td class="num">15</td><td class="num">15</td><td class="num">6</td><td class="num">4</td></tr><tr><td>Blastproof Ceramic</td><td class="num">4</td><td class="num">4</td><td class="num">2</td><td class="num">1</td></tr><tr><td>Obsidian</td><td class="num">30</td><td class="num">30</td><td class="num">12</td><td class="num">8</td></tr></tbody></table>
-<p class="note">Stone Brick holds up best against wood tools, but Oak Plank gives more hits per iron against better tools. Obsidian is the toughest block against every tool. See the Break Speed table in the Team Upgrade Guide for upgraded hits.</p>
-</section>
-
-<section id="bd-tnt"><h3>Explosives</h3>
-<table><thead><tr><th>Block</th><th>TNT</th><th>Siege TNT</th></tr></thead><tbody>
-<tr><td>Wool</td><td>Breaks instantly within 3 blocks, up to 4 layers (some survive in big clumps)</td><td>Breaks</td></tr>
-<tr><td>Oak Plank</td><td>Breaks instantly within 3 blocks, up to 3 layers</td><td>Breaks</td></tr>
-<tr><td>Stone Brick</td><td>Breaks up to 2 layers, and leaves blocks around it at half health</td><td>Breaks</td></tr>
-<tr><td>Blastproof Ceramic</td><td>Can't break it, and it protects the blocks under it</td><td>Breaks it as easily as TNT breaks stone</td></tr>
-<tr><td>Obsidian</td><td>Takes 20 TNT</td><td>Takes 4 (after 3, Shears break it in 1 hit)</td></tr>
-</tbody></table>
-<h4>Fireballs</h4>
-<p>Fireballs cost 75 iron. Their explosion is smaller and weaker than TNT, but you can throw them from a distance, and they set wool, oak planks and crops on fire (Burn), which keeps eating away at those blocks.</p>
-<p class="note">Siege TNT has a 5–6 block radius. TNT is a bit random, so these are tested estimates.</p>
-</section>
-
-<section id="bd-upg"><h3>Bed upgrades</h3>
-<table><thead><tr><th>Upgrade</th><th class="num">Cost</th><th>What it does</th></tr></thead><tbody>
-<tr><td>Bed Shield</td><td class="num">5 diamonds</td><td>A shield around your bed for 3 minutes that blocks projectiles like Fireballs.</td></tr>
-<tr><td>Bed Alarm</td><td class="num">2 diamonds</td><td>Alerts your team when an enemy comes near your bed. Buy it again after it goes off.</td></tr>
-</tbody></table>
-<p class="note">Bed Shield is great against Fireball spam and ranged bed breakers. Bed Alarm buys your team time to get home.</p>
-</section>
-
-<section id="bd-coil"><h3>Tesla Coil</h3>
-<p>65 iron, and you can only place one. It breaks like Blastproof Ceramic (about 9 health): 4 hits with a wood pickaxe, 3 with stone, 2 with iron and 1 with diamond. Put it where attackers have to stand while they dig, so it zaps them the whole time.</p>
-</section>
 </main>
-<script>
-(function(){
-var D={"tools": ["Wood Pickaxe", "Stone Pickaxe", "Iron Pickaxe", "Diamond Pickaxe", "Wood Axe", "Stone Axe", "Iron Axe", "Diamond Axe", "Shears"], "blocks": ["Wool", "Oak Plank", "Blastproof Ceramic", "Stone Brick", "Obsidian", "Bed"], "h": {"0": [[4, 18, 4, 15, 30, 12], [4, 18, 3, 10, 19, 12], [4, 18, 2, 6, 12, 12], [4, 18, 1, 4, 8, 12], [4, 9, 10, 38, 75, 6], [4, 5, 10, 38, 75, 3], [4, 3, 10, 38, 75, 2], [4, 3, 10, 38, 75, 2], [2, 18, 10, 38, 75, 12]], "1": [[4, 15, 3, 12, 24, 10], [4, 15, 2, 8, 15, 10], [4, 15, 2, 5, 10, 10], [4, 15, 1, 3, 6, 10], [4, 8, 8, 30, 60, 5], [4, 4, 8, 30, 60, 3], [4, 3, 8, 30, 60, 2], [4, 2, 8, 30, 60, 2], [2, 15, 8, 30, 60, 10]], "2": [[3, 12, 3, 10, 20, 8], [3, 12, 2, 7, 13, 8], [3, 12, 1, 4, 8, 8], [3, 12, 1, 3, 5, 8], [3, 6, 7, 25, 50, 4], [3, 3, 7, 25, 50, 2], [3, 2, 7, 25, 50, 2], [3, 2, 7, 25, 50, 1], [2, 12, 7, 25, 50, 8]], "3": [[3, 11, 3, 9, 18, 7], [3, 11, 2, 6, 11, 7], [3, 11, 1, 4, 7, 7], [3, 11, 1, 3, 5, 7], [3, 6, 6, 22, 43, 4], [3, 3, 6, 22, 43, 2], [3, 2, 6, 22, 43, 2], [3, 2, 6, 22, 43, 1], [1, 11, 6, 22, 43, 7]]}},t=0;
-function draw(){
-  var h=D.h[t],best=D.blocks.map(function(_,j){return Math.min.apply(null,h.map(function(r){return r[j];}));});
-  var s='<thead><tr><th>Tool</th>'+D.blocks.map(function(b){return '<th class="num">'+b+'</th>';}).join('')+'</tr></thead><tbody>';
-  D.tools.forEach(function(tl,i){ s+='<tr><td>'+tl+'</td>'+h[i].map(function(v,j){return '<td class="num'+(v===best[j]?' best':'')+'">'+v+'</td>';}).join('')+'</tr>'; });
-  document.getElementById('bsT').innerHTML=s+'</tbody>';
-  document.querySelectorAll('#bsSeg button').forEach(function(b){b.classList.toggle('on',+b.getAttribute('data-t')===t);});
-}
-document.getElementById('bsSeg').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;t=+b.getAttribute('data-t');draw();});
-draw();
-})();
-</script>
+<script>(function(){var m={"team-upgrades": "guide-team-upgrades.html", "all": "guide-team-upgrades.html#all", "order": "guide-team-upgrades.html#order", "gens": "guide-team-upgrades.html#gens", "combat": "guide-team-upgrades.html#combat", "break": "guide-team-upgrades.html#break", "bed-defense": "guide-bed-defense.html", "bd-best": "guide-bed-defense.html#bd-best", "bd-cost": "guide-bed-defense.html#bd-cost", "bd-hits": "guide-bed-defense.html#bd-hits", "bd-tnt": "guide-bed-defense.html#bd-tnt", "bd-upg": "guide-bed-defense.html#bd-upg", "bd-coil": "guide-bed-defense.html#bd-coil"},h=location.hash.slice(1);if(m[h])location.replace(m[h]);})();</script>
 </body>
 </html>

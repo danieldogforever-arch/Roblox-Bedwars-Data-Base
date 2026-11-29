@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bed Defense Guide · Bedwars User Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0418;--card:#150b38;--muted:#b9aee0;--accent:#a98bff;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:#fff;font:400 1.05rem/1.5 "Jua","Trebuchet MS",system-ui,sans-serif;background:radial-gradient(circle at 15% 30%,rgba(110,60,220,.3),transparent 40%),radial-gradient(circle at 85% 92%,rgba(120,50,230,.28),transparent 45%),radial-gradient(circle,rgba(255,255,255,.4) 1px,transparent 1.6px) 0 0/87px 87px,radial-gradient(circle,rgba(180,156,255,.32) 2px,transparent 2.8px) 37px 51px/131px 131px,var(--bg);background-attachment:fixed;padding-bottom:env(safe-area-inset-bottom,0)}
+
+main{max-width:980px;margin:0 auto;padding:28px 18px 60px}
+h1{font-weight:400;font-size:2rem;margin:0 0 4px}
+.sub{color:var(--muted);margin:0 0 20px}
+.glist{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin:0 0 26px}
+.gcard{display:flex;gap:12px;align-items:center;text-decoration:none;color:#fff;background:rgba(21,11,56,.88);border:2px solid rgba(255,255,255,.85);border-radius:16px;padding:12px 14px}
+.gcard:hover{border-color:var(--accent)}
+.gcard img{width:44px;height:44px;object-fit:contain}
+.gcard b{display:block;font-weight:400;font-size:1.1rem}.gcard small{color:var(--muted)}
+.gcard.soon{opacity:.55;pointer-events:none;border-style:dashed}
+h2.gt{font-weight:400;font-size:1.7rem;margin:10px 0 6px}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.toc a{color:#fff;text-decoration:none;border:2px solid rgba(255,255,255,.3);border-radius:999px;padding:4px 14px;font-size:.92rem}
+.toc a:hover{border-color:#fff}
+section{background:rgba(21,11,56,.88);border:2px solid rgba(255,255,255,.85);border-radius:18px;padding:18px 22px;margin:0 0 16px;overflow-x:auto}
+h3{font-weight:400;font-size:1.35rem;margin:0 0 8px;color:#e3d8ff}
+h4{font-weight:400;font-size:1.08rem;margin:16px 0 6px;color:#e3d8ff}
+p,li{color:#e9e4ff;font-size:.98rem;line-height:1.55}
+ul,ol{padding-left:22px;margin:6px 0}
+.note{color:var(--muted);font-size:.9rem}
+table{border-collapse:collapse;width:100%;margin:6px 0 4px;font-size:.95rem}
+th,td{padding:7px 10px;border-bottom:1px solid rgba(255,255,255,.12);text-align:left;vertical-align:middle}
+th{font-weight:400;color:var(--muted);background:rgba(255,255,255,.05)}
+td.num,th.num{text-align:center}
+td small{color:var(--muted)}
+td.upn{white-space:nowrap}
+td.upn img{width:34px;height:34px;object-fit:contain;vertical-align:middle;margin-right:8px}
+td.upn b{font-weight:400}td.upn small{display:block;margin-left:42px}
+ol.order{counter-reset:o;list-style:none;padding:0}
+ol.order li{counter-increment:o;display:flex;align-items:center;gap:10px;padding:6px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+ol.order li::before{content:counter(o);min-width:28px;height:28px;border-radius:50%;background:var(--accent);color:#150b38;display:grid;place-items:center;font-size:.9rem}
+ol.order img{width:26px;height:26px;object-fit:contain}
+ol.order .c{margin-left:auto;color:var(--muted);white-space:nowrap}
+.tag{font-size:.8rem;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:1px 8px;color:var(--muted)}
+.seg{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
+.seg button{font:inherit;color:#fff;background:transparent;border:2px solid rgba(255,255,255,.3);border-radius:999px;padding:4px 14px;cursor:pointer}
+.seg button.on{background:#fff;color:#150b38;border-color:#fff}
+td.best{color:#9dffb0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:700px){.two{grid-template-columns:1fr}}
+.back{display:inline-flex;align-items:center;gap:6px;color:var(--muted,#cfc6ee);text-decoration:none;font-size:1rem;margin:0 0 8px}.back:hover{color:#fff}
+.gfoot{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;margin:34px 0 0;padding-top:16px;border-top:1px solid rgba(255,255,255,.15)}.gfoot a{color:#fff;text-decoration:none;padding:9px 16px;border:1.5px solid rgba(255,255,255,.35);border-radius:999px}.gfoot a:hover{border-color:#fff}
+h1.gt{font-size:2.2rem;margin:4px 0 8px}
+</style>
+<link rel="icon" href="images/favicon.png">
+<link rel="stylesheet" href="css/site.css">
+<!--seo--><meta name="description" content="The best BedWars bed defense for every budget: block prices, hits to break each block, explosives, bed upgrades and Tesla Coils."><link rel="canonical" href="https://bedwarsuserguide.com/guide-bed-defense.html"><meta property="og:type" content="website"><meta property="og:site_name" content="Bedwars User Guide"><meta property="og:title" content="Bed Defense Guide · Bedwars User Guide"><meta property="og:description" content="The best BedWars bed defense for every budget: block prices, hits to break each block, explosives, bed upgrades and Tesla Coils."><meta property="og:url" content="https://bedwarsuserguide.com/guide-bed-defense.html"><meta property="og:image" content="https://bedwarsuserguide.com/images/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#6a3fd0"><!--/seo-->
+</head>
+<body>
+<header class="site-head"><a class="brand" href="index.html"><img src="images/logo.png" alt="" width="96" height="96"><span><b>Bedwars User Guide</b><small>Kits, tiers, damage and more</small></span></a></header>
+<nav class="site-nav" aria-label="Pages"><div class="in"><a href="index.html">Home</a><a href="kit-machine.html">Kit Machine</a><a href="charts.html">Tier Lists</a><a href="calculator.html">Damage Calculator</a><a href="randomizer.html">Kit Randomizer</a><a href="guides.html" aria-current="page">Guides</a><a href="metas.html">Metas</a><a href="updates.html">Update Log</a></div></nav>
+<script src="js/music.js" defer></script>
+<main>
+<a class="back" href="guides.html">← All guides</a>
+<h1 class="gt" id="top">Bed Defense Guide</h1>
+<nav class="toc" aria-label="On this page"><a href="#bd-best">Best defenses</a><a href="#bd-cost">Block prices</a><a href="#bd-hits">Hits per block</a><a href="#bd-tnt">Explosives</a><a href="#bd-upg">Bed upgrades</a><a href="#bd-coil">Tesla Coil</a></nav>
+
+<section id="bd-best"><h3>Best defenses</h3>
+<p>Layers are listed from the bed outward. The numbers are how many hits it takes to dig one hole through every layer, with the best tool for each block.</p>
+<table><thead><tr><th>Defense</th><th>Layers (inside → outside)</th><th class="num">Wood Pickaxe only</th><th class="num">Wood tools + Shears</th><th class="num">Iron tools + Shears</th><th class="num">Diamond tools + Shears</th></tr></thead><tbody><tr><td><b>Starter</b><small style="display:block">30 iron</small></td><td>Oak Plank → Wool</td><td class="num">22</td><td class="num">11</td><td class="num">5</td><td class="num">5</td></tr><tr><td><b>Budget</b><small style="display:block">46 iron</small></td><td>Oak Plank → Wool → Wool</td><td class="num">26</td><td class="num">13</td><td class="num">7</td><td class="num">7</td></tr><tr><td><b>No emeralds</b><small style="display:block">98 iron</small></td><td>Stone Brick → Oak Plank → Wool</td><td class="num">37</td><td class="num">26</td><td class="num">11</td><td class="num">9</td></tr><tr><td><b>Anti-TNT, no emeralds</b><small style="display:block">90 iron</small></td><td>Blastproof Ceramic → Oak Plank → Wool</td><td class="num">26</td><td class="num">15</td><td class="num">7</td><td class="num">6</td></tr><tr><td><b>Best value</b><small style="display:block">90 iron + 2 emeralds</small></td><td>Obsidian → Oak Plank → Wool → Wool</td><td class="num">56</td><td class="num">43</td><td class="num">19</td><td class="num">15</td></tr><tr><td><b>Strongest</b><small style="display:block">178 iron + 7 emeralds</small></td><td>Obsidian → Obsidian → Stone Brick → Oak Plank</td><td class="num">93</td><td class="num">84</td><td class="num">33</td><td class="num">23</td></tr></tbody></table>
+<h4>Which one to use</h4>
+<ul>
+ <li><b>Start of the game:</b> the <b>Starter</b> (30 iron). Early attackers usually only have a pickaxe, and planks take a pickaxe 18 hits.</li>
+ <li><b>Most cost-efficient:</b> <b>Best value</b>. One inner layer of obsidian costs just 2 emeralds and more than doubles how long it takes to break in, and it shrugs off normal TNT.</li>
+ <li><b>Strongest:</b> two inner layers of obsidian with stone and planks outside. It takes 23 hits even with diamond tools, and the obsidian stops normal TNT.</li>
+ <li><b>Against TNT rain:</b> add a ceramic roof 2–3 blocks above your bed (see below).</li>
+ <li><b>Expecting TNT and no emeralds:</b> use Blastproof Ceramic as the inner layer. It goes down in 1 hit to a diamond pickaxe, but normal TNT can't break it.</li>
+</ul>
+<h4>Ceramic roof against TNT rain</h4>
+<p>Ceramic stops TNT, and it protects the blocks <b>under</b> it (blocks on top of it still get blown up). So against players raining TNT on your base, place a <b>roof of ceramic 2–3 blocks above your bed</b>. TNT dropped from above lands on the roof and can't reach your defense. Ceramic costs 16 iron for 4 (4 iron per block).</p>
+<h4>Why not use ceramic as a layer?</h4>
+<ul>
+ <li><b>It's only 1 hit</b> for a diamond pickaxe (2 for iron), and it only protects what's under it, not the layers next to it. Attackers break it and rain TNT into the hole.</li>
+ <li><b>It's very expensive as an outer layer.</b> Outer layers need the most blocks: a full layer 3 of ceramic is 128 iron, and layer 4 is 208.</li>
+</ul>
+<p class="note">Wool is the cheapest filler, but Shears break it in 2 hits and one TNT clears up to 4 layers of it, so it's best on the outside.</p>
+</section>
+
+<section id="bd-cost"><h3>Block prices</h3>
+<p>Each layer around the bed needs more blocks: 8, 18, 32, then 50. Cost to fill each layer, rounded up to full purchases:</p>
+<table><thead><tr><th>Block</th><th class="num">Shop price</th><th class="num">Layer 1 (8)</th><th class="num">Layer 2 (18)</th><th class="num">Layer 3 (32)</th><th class="num">Layer 4 (50)</th></tr></thead><tbody><tr><td>Wool</td><td class="num">8 iron for 16</td><td class="num">8 iron</td><td class="num">16 iron</td><td class="num">16 iron</td><td class="num">32 iron</td></tr><tr><td>Oak Plank</td><td class="num">14 iron for 8</td><td class="num">14 iron</td><td class="num">42 iron</td><td class="num">56 iron</td><td class="num">98 iron</td></tr><tr><td>Stone Brick</td><td class="num">40 iron for 16</td><td class="num">40 iron</td><td class="num">80 iron</td><td class="num">80 iron</td><td class="num">160 iron</td></tr><tr><td>Blastproof Ceramic</td><td class="num">16 iron for 4</td><td class="num">32 iron</td><td class="num">80 iron</td><td class="num">128 iron</td><td class="num">208 iron</td></tr><tr><td>Obsidian</td><td class="num">1 emerald for 4</td><td class="num">2 emeralds</td><td class="num">5 emeralds</td><td class="num">8 emeralds</td><td class="num">13 emeralds</td></tr></tbody></table>
+</section>
+
+<section id="bd-hits"><h3>Hits per block</h3>
+<p>Hits to break one block, using the attacker's best tool for it (no Break Speed upgrade):</p>
+<table><thead><tr><th>Block</th><th class="num">Wood Pickaxe only</th><th class="num">Wood tools + Shears</th><th class="num">Iron tools + Shears</th><th class="num">Diamond tools + Shears</th></tr></thead><tbody><tr><td>Wool</td><td class="num">4</td><td class="num">2</td><td class="num">2</td><td class="num">2</td></tr><tr><td>Oak Plank</td><td class="num">18</td><td class="num">9</td><td class="num">3</td><td class="num">3</td></tr><tr><td>Stone Brick</td><td class="num">15</td><td class="num">15</td><td class="num">6</td><td class="num">4</td></tr><tr><td>Blastproof Ceramic</td><td class="num">4</td><td class="num">4</td><td class="num">2</td><td class="num">1</td></tr><tr><td>Obsidian</td><td class="num">30</td><td class="num">30</td><td class="num">12</td><td class="num">8</td></tr></tbody></table>
+<p class="note">Stone Brick holds up best against wood tools, but Oak Plank gives more hits per iron against better tools. Obsidian is the toughest block against every tool. See the Break Speed table in the Team Upgrade Guide for upgraded hits.</p>
+</section>
+
+<section id="bd-tnt"><h3>Explosives</h3>
+<table><thead><tr><th>Block</th><th>TNT</th><th>Siege TNT</th></tr></thead><tbody>
+<tr><td>Wool</td><td>Breaks instantly within 3 blocks, up to 4 layers (some survive in big clumps)</td><td>Breaks</td></tr>
+<tr><td>Oak Plank</td><td>Breaks instantly within 3 blocks, up to 3 layers</td><td>Breaks</td></tr>
+<tr><td>Stone Brick</td><td>Breaks up to 2 layers, and leaves blocks around it at half health</td><td>Breaks</td></tr>
+<tr><td>Blastproof Ceramic</td><td>Can't break it, and it protects the blocks under it</td><td>Breaks it as easily as TNT breaks stone</td></tr>
+<tr><td>Obsidian</td><td>Takes 20 TNT</td><td>Takes 4 (after 3, Shears break it in 1 hit)</td></tr>
+</tbody></table>
+<h4>Fireballs</h4>
+<p>Fireballs cost 75 iron. Their explosion is smaller and weaker than TNT, but you can throw them from a distance, and they set wool, oak planks and crops on fire (Burn), which keeps eating away at those blocks.</p>
+<p class="note">Siege TNT has a 5–6 block radius. TNT is a bit random, so these are tested estimates.</p>
+</section>
+
+<section id="bd-upg"><h3>Bed upgrades</h3>
+<table><thead><tr><th>Upgrade</th><th class="num">Cost</th><th>What it does</th></tr></thead><tbody>
+<tr><td>Bed Shield</td><td class="num">5 diamonds</td><td>A shield around your bed for 3 minutes that blocks projectiles like Fireballs.</td></tr>
+<tr><td>Bed Alarm</td><td class="num">2 diamonds</td><td>Alerts your team when an enemy comes near your bed. Buy it again after it goes off.</td></tr>
+</tbody></table>
+<p class="note">Bed Shield is great against Fireball spam and ranged bed breakers. Bed Alarm buys your team time to get home.</p>
+</section>
+
+<section id="bd-coil"><h3>Tesla Coil</h3>
+<p>65 iron, and you can only place one. It breaks like Blastproof Ceramic (about 9 health): 4 hits with a wood pickaxe, 3 with stone, 2 with iron and 1 with diamond. Put it where attackers have to stand while they dig, so it zaps them the whole time.</p>
+</section>
+<div class="gfoot"><a href="guides.html">← All guides</a><a href="#top">Back to top ↑</a></div>
+</main></body>
+</html>
