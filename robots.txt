@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /editor.html
+Disallow: /meta-editor.html
+
+Sitemap: https://bedwarsuserguide.com/sitemap.xml
