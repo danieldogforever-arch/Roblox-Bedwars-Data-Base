@@ -1,27 +1,60 @@
 [
   {
-    "title": "The Big Mac",
-    "mode": "Ranked Squads",
+    "title": "The \"Strat\"",
+    "mode": "Ranked 5v5",
     "kits": [
       {
-        "kit": "Miner",
-        "alt": "Uma"
+        "kit": "Caitlyn",
+        "alt": "Void Knight"
       },
       {
-        "kit": "Axolotl Amy",
-        "alt": "Core"
+        "kit": "Hephaestus",
+        "alt": "Zeno"
       },
       {
-        "kit": "Conqueror",
-        "alt": "Lani"
+        "kit": "Lassy",
+        "alt": "Zeno"
       },
       {
-        "kit": "Farmer Cletus",
-        "alt": "Taliyah"
+        "kit": "Beekeeper Beatrix",
+        "alt": "Metal Detector"
+      },
+      {
+        "kit": "Wren",
+        "alt": "Baker"
       }
     ],
     "text": [
-      "This strategy relies on bed breaking and finishing games before late game. Early game, Farmer plants his crops and defends the bed, Conqueror cycles the diamond generators, and Amy and Conqueror will be in the middle getting emeralds. Conqueror needs his Healing and KB Banners, Amy needs max tools and the Breakspeed Axolotl, and they both need Telepearls. Conqueror pearls first and places his banners, then Amy follows shortly after to bed break. Conqueror tanks the hits, and with Amy's Shield Axolotl and the Heal Banner, she'll have time to bed break without getting knocked away. Repeat this after every team's bed is broken, then wipe them."
+      "This is one of the most popular strats for Ranked 5v5s. The main jugg is in the middle with both second juggs, and the cycler gets loot so the jugg can get a crossbow early. Wren is the best support kit for bed defense."
+    ]
+  },
+  {
+    "title": "Heph Zola",
+    "mode": "Ranked 5v5",
+    "kits": [
+      {
+        "kit": "Hephaestus",
+        "alt": "Void Knight"
+      },
+      {
+        "kit": "Zola",
+        "alt": "Core"
+      },
+      {
+        "kit": "Beekeeper Beatrix",
+        "alt": "Uma"
+      },
+      {
+        "kit": "Lassy",
+        "alt": "Jack"
+      },
+      {
+        "kit": "Wren",
+        "alt": "Baker"
+      }
+    ],
+    "text": [
+      "Zola will only attach a link to Hephaestus. At the start, Wren and Beekeeper will feed iron to Hephaestus until he gets the Iron Mech. Zola should get leather armor. Control mid and stall while Beekeeper gets bees and cycles the gens. Have Zola unlink if they're dangerously low, and have Uma (if you're using her) heal Zola when they're getting low. Focus on getting the Diamond Mech early game, since that will put your real shield level at 540, which is insane that early."
     ]
   },
   {
@@ -64,6 +97,31 @@
     ],
     "text": [
       "This strat relies on dominating midgame rather than rushing early game. Build a cheap bed defense, and have Lassy lasso Bounty Hunter's target so he can get rich. Control the middle, and don't let movement kits get to your bed. Lasso them before they reach it."
+    ]
+  },
+  {
+    "title": "The Big Mac",
+    "mode": "Ranked Squads",
+    "kits": [
+      {
+        "kit": "Miner",
+        "alt": "Uma"
+      },
+      {
+        "kit": "Axolotl Amy",
+        "alt": "Core"
+      },
+      {
+        "kit": "Conqueror",
+        "alt": "Lani"
+      },
+      {
+        "kit": "Farmer Cletus",
+        "alt": "Taliyah"
+      }
+    ],
+    "text": [
+      "This strategy relies on bed breaking and finishing games before late game. Early game, Farmer plants his crops and defends the bed, Conqueror cycles the diamond generators, and Amy and Conqueror will be in the middle getting emeralds. Conqueror needs his Healing and KB Banners, Amy needs max tools and the Breakspeed Axolotl, and they both need Telepearls. Conqueror pearls first and places his banners, then Amy follows shortly after to bed break. Conqueror tanks the hits, and with Amy's Shield Axolotl and the Heal Banner, she'll have time to bed break without getting knocked away. Repeat this after every team's bed is broken, then wipe them."
     ]
   },
   {
@@ -132,35 +190,6 @@
     ],
     "text": [
       "Both Arachnes skip breaking the ores and immediately head to the other team's base by shooting the bridge, taking turns because of the bridge cooldown. If you don't manage to break the bed the first time, rush again. Once you've taken care of the other team, or if the second rush fails, split your generators."
-    ]
-  },
-  {
-    "title": "Heph Zola",
-    "mode": "Ranked 5v5",
-    "kits": [
-      {
-        "kit": "Hephaestus",
-        "alt": "Void Knight"
-      },
-      {
-        "kit": "Zola",
-        "alt": "Core"
-      },
-      {
-        "kit": "Beekeeper Beatrix",
-        "alt": "Uma"
-      },
-      {
-        "kit": "Lassy",
-        "alt": "Jack"
-      },
-      {
-        "kit": "Wren",
-        "alt": "Baker"
-      }
-    ],
-    "text": [
-      "Zola will only attach a link to Hephaestus. At the start, Wren and Beekeeper will feed iron to Hephaestus until he gets the Iron Mech. Zola should get leather armor. Control mid and stall while Beekeeper gets bees and cycles the gens. Have Zola unlink if they're dangerously low, and have Uma (if you're using her) heal Zola when they're getting low. Focus on getting the Diamond Mech early game, since that will put your real shield level at 540, which is insane that early."
     ]
   },
   {
