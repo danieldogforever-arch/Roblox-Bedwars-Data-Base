@@ -48,5 +48,223 @@
     "text": [
       "Silas and Nyoka combine their healing for an insane amount of AoE heals, while Infernal Shielder prevents bow spam and Static damage. This is one of the safest strats you can run. Get early Forest with Silas and start farming, and you'll be almost impossible to kill with Infernal's damage reduction and Nyoka's heals, not to mention the shields as well."
     ]
+  },
+  {
+    "title": "BnL",
+    "mode": "Duels",
+    "kits": [
+      {
+        "kit": "Bounty Hunter",
+        "alt": "Core"
+      },
+      {
+        "kit": "Lassy",
+        "alt": "Core"
+      }
+    ],
+    "text": [
+      "This strat relies on dominating midgame rather than rushing early game. Build a cheap bed defense, and have Lassy lasso Bounty Hunter's target so he can get rich. Control the middle, and don't let movement kits get to your bed. Lasso them before they reach it."
+    ]
+  },
+  {
+    "title": "Rush Strat #1",
+    "mode": "Duels",
+    "kits": [
+      {
+        "kit": "Sigrid",
+        "alt": "Flora"
+      },
+      {
+        "kit": "Lassy",
+        "alt": "Skoll"
+      }
+    ],
+    "text": [
+      "Have Lassy feed Sigrid one set of blocks and a stone axe, then Sigrid rushes the bed. Lassy's job is to stop other rushers from getting to your bed. If you don't manage to break the bed, have Sigrid cycle the generators to get loot for your team."
+    ]
+  },
+  {
+    "title": "Rush Strat #2",
+    "mode": "Duels",
+    "kits": [
+      {
+        "kit": "Marrow",
+        "alt": "Sigrid"
+      },
+      {
+        "kit": "Hephaestus",
+        "alt": "Cobalt"
+      }
+    ],
+    "text": [
+      "For this strat, have Marrow get an axe and head to the other base. Get the bed low if you can, then run away while in skull form. Your teammate will be shortly behind you to help fight, and when you get out of skull form, finish off the bed."
+    ]
+  },
+  {
+    "title": "0 Iron Rush",
+    "mode": "Duels",
+    "kits": [
+      {
+        "kit": "Arachne",
+        "alt": "Core"
+      },
+      {
+        "kit": "Arachne",
+        "alt": "Core"
+      }
+    ],
+    "text": [
+      "Both Arachnes skip breaking the ores and immediately head to the other team's base by shooting the bridge, taking turns because of the bridge cooldown."
+    ]
+  },
+  {
+    "title": "0 Iron Rush",
+    "mode": "Duos",
+    "kits": [
+      {
+        "kit": "Arachne",
+        "alt": "Core"
+      },
+      {
+        "kit": "Arachne",
+        "alt": "Core"
+      }
+    ],
+    "text": [
+      "Both Arachnes skip breaking the ores and immediately head to the other team's base by shooting the bridge, taking turns because of the bridge cooldown. If you don't manage to break the bed the first time, rush again. Once you've taken care of the other team, or if the second rush fails, split your generators."
+    ]
+  },
+  {
+    "title": "Heph Zola",
+    "mode": "Ranked 5v5",
+    "kits": [
+      {
+        "kit": "Hephaestus",
+        "alt": "Void Knight"
+      },
+      {
+        "kit": "Zola",
+        "alt": "Core"
+      },
+      {
+        "kit": "Beekeeper Beatrix",
+        "alt": "Uma"
+      },
+      {
+        "kit": "Lassy",
+        "alt": "Jack"
+      },
+      {
+        "kit": "Wren",
+        "alt": "Baker"
+      }
+    ],
+    "text": [
+      "Zola will only attach a link to Hephaestus. At the start, Wren and Beekeeper will feed iron to Hephaestus until he gets the Iron Mech. Zola should get leather armor. Control mid and stall while Beekeeper gets bees and cycles the gens. Have Zola unlink if they're dangerously low, and have Uma (if you're using her) heal Zola when they're getting low. Focus on getting the Diamond Mech early game, since that will put your real shield level at 540, which is insane that early."
+    ]
+  },
+  {
+    "title": "Shred Meta",
+    "mode": "Ranked 5v5",
+    "kits": [
+      {
+        "kit": "Nyx",
+        "alt": "Void Knight"
+      },
+      {
+        "kit": "Beekeeper Beatrix",
+        "alt": "Pirate Davey"
+      },
+      {
+        "kit": "Star Collector Stella",
+        "alt": "Core"
+      },
+      {
+        "kit": "Zeno",
+        "alt": "Lassy"
+      },
+      {
+        "kit": "Wren",
+        "alt": "Baker"
+      }
+    ],
+    "text": [
+      "For this strat, your main jugg will stack Crit Stars with the Critical Strike enchant to deal more damage 90% of the time. Play it out like a normal match, just make sure you get Critical Strike as your enchant."
+    ]
+  },
+  {
+    "title": "Tree Bypass",
+    "mode": "Ranked 5v5",
+    "kits": [
+      {
+        "kit": "Eldertree",
+        "alt": ""
+      },
+      {
+        "kit": "Eldertree",
+        "alt": ""
+      },
+      {
+        "kit": "Eldertree",
+        "alt": ""
+      },
+      {
+        "kit": "Eldertree",
+        "alt": ""
+      },
+      {
+        "kit": "Pirate Davey",
+        "alt": "Hannah"
+      }
+    ],
+    "text": [
+      "All four Eldertrees will rush the other team and break their bed. Two trees should have an axe, one should have TNT, and the last one should have a stone sword. All of the trees get blocks. You can use Pirate Davey to cycle, or Hannah if you think it'll be a mirror matchup against other Eldertrees."
+    ]
+  },
+  {
+    "title": "Lucía Strat",
+    "mode": "Ranked 5v5",
+    "kits": [
+      {
+        "kit": "Lucía",
+        "alt": "Core"
+      },
+      {
+        "kit": "Whisper",
+        "alt": "Melody"
+      },
+      {
+        "kit": "Zola",
+        "alt": "Core"
+      },
+      {
+        "kit": "Melody",
+        "alt": "Zola"
+      },
+      {
+        "kit": "Baker",
+        "alt": "Wren"
+      }
+    ],
+    "text": [
+      "Lucía will have all the supports. Get 300 candy early game for a crossbow or diamond armor (whichever you prefer), and keep dominating even more until you're able to break the bed."
+    ]
+  },
+  {
+    "title": "Shield Rush",
+    "mode": "Duos",
+    "kits": [
+      {
+        "kit": "Ignis",
+        "alt": "Core"
+      },
+      {
+        "kit": "Umbra",
+        "alt": "Core"
+      }
+    ],
+    "text": [
+      "Ignis will get her bridge, and Umbra will get the hat. Throw the Spirit Bridge at the enemy base, and have Umbra teleport to you before you get off the bridge so you both get the shields. Repeat until you win the game."
+    ]
   }
 ]
