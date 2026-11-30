@@ -67,7 +67,11 @@ button:focus-visible,#q:focus-visible{outline:3px solid var(--accent);outline-of
 .sitem:hover,.card:hover{border-color:#fff}
 .sitem small{display:block;color:var(--muted);font-size:.85rem;line-height:1.2}
 .th{width:54px;height:54px;border-radius:10px;overflow:hidden;flex:none;background:#0d0626;border:2px solid #fff}
-.th img,.pic img{width:100%;height:100%;object-fit:contain;display:block;pointer-events:none}
+.th img,.pic img{width:100%;height:100%;object-fit:contain;display:block;-webkit-touch-callout:default;-webkit-user-drag:auto}
+.imgacts{display:flex;justify-content:center;gap:8px;margin:8px 0 0}
+.imgacts button{font:inherit;font-size:.85rem;color:#fff;background:rgba(255,255,255,.07);border:1.5px solid rgba(255,255,255,.3);border-radius:999px;padding:5px 14px;cursor:pointer}
+.imgacts button:hover{border-color:#fff}
+.imgacts button.ok{border-color:#7ee08a;color:#7ee08a}
 .ph{width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:1.6em}
 .cchip{display:inline-flex;align-items:center;gap:8px;background:var(--soft);border:0;border-radius:99px;padding:6px 16px}
 .cchip.on{background:#fff;color:#12082e}
@@ -743,6 +747,8 @@ function renderDetail(){
       sk.map(function(s,i){return '<button class="sk'+(S.skin===i?' on':'')+'" data-skin="'+i+'" title="'+esc(s.name)+'"><div class="th">'+pic(s,s.name||k.name)+'</div><span class="lb">'+esc(s.name)+'</span></button>';}).join("")+'</div></div>';
   }
   h += '</div><div class="cap">'+esc(cur ? cur.name : "Default")+'</div>';
+  var curImg=(cur&&cur.img)?cur.img:k.img;
+  if(curImg) h += '<div class="imgacts"><button data-imgcopy="'+esc(curImg)+'">Copy image</button><button data-imgdl="'+esc(curImg)+'" data-imgname="'+esc(k.name+(cur?' '+cur.name:''))+'">Download</button></div>';
   if(cur && cur.song) h += '<button class="songbtn" data-song="'+esc(cur.song)+'"><span>▶</span> Play '+esc(cur.song)+'<small>Music by Micah Fischer</small></button>';
   h += '<div class="stats">'+
     '<div class="stat"><span>HP</span><b>'+(k.hp?esc(k.hp):'—')+'</b></div>'+
@@ -888,6 +894,16 @@ window.addEventListener("keydown",function(e){ if(e.key==="Escape" && S.skins){ 
 window.addEventListener("hashchange",apply);
 try{ var sm = localStorage.getItem("bwMode"); if(MODES.some(function(m){return m.id===sm;})) S.mode = sm; }catch(x){}
 renderList(); apply();
+
+/* copy / download skin images as PNG */
+function toPng(src){return new Promise(function(res,rej){var im=new Image();im.onload=function(){var c=document.createElement("canvas");c.width=im.naturalWidth;c.height=im.naturalHeight;c.getContext("2d").drawImage(im,0,0);c.toBlob(function(b){b?res(b):rej();},"image/png");};im.onerror=rej;im.src=src;});}
+function flash(b,t){var o=b.textContent;b.textContent=t;b.classList.add("ok");setTimeout(function(){b.textContent=o;b.classList.remove("ok");},1600);}
+document.addEventListener("click",function(e){
+  var b=e.target.closest("[data-imgcopy],[data-imgdl]"); if(!b) return;
+  if(b.dataset.imgdl){ toPng(b.dataset.imgdl).then(function(bl){var a=document.createElement("a");a.href=URL.createObjectURL(bl);a.download=b.dataset.imgname.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")+".png";document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(a.href);},2000);flash(b,"Saved");}).catch(function(){flash(b,"Failed");}); return; }
+  try{ navigator.clipboard.write([new ClipboardItem({"image/png":toPng(b.dataset.imgcopy)})]).then(function(){flash(b,"Copied!");},function(){flash(b,"Can't copy here");}); }
+  catch(err){ flash(b,"Can't copy here"); }
+});
 </script>
 </body>
 </html>
