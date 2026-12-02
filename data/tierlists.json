@@ -2,10 +2,10 @@
  "lists": [
   {
    "id": "casual",
-   "name": "Casual",
-   "sub": "Squads",
+   "name": "Squads",
+   "sub": "Casuals",
    "title": "Bedwars User Guide",
-   "subt": "Tier List - S17 Casuals (Squads)",
+   "subt": "Squads",
    "note": "Not ranked in order.",
    "rows": [
     {
@@ -160,7 +160,7 @@
    "name": "Ranked",
    "sub": "5v5s",
    "title": "Bedwars User Guide",
-   "subt": "Tier List - S17 Ranked (5v5s)",
+   "subt": "S17 Ranked (5v5s)",
    "note": "Ranked by Viability, Usage, and Statistics.",
    "rows": [
     {
@@ -308,19 +308,14 @@
      ]
     }
    ],
-   "prev": {
-    "Cobalt": "A",
-    "Jade": "B",
-    "Marrow": "C",
-    "Lumen": "A"
-   }
+   "prev": {}
   },
   {
    "id": "duels",
    "name": "Duels",
    "sub": "Casuals",
    "title": "Bedwars User Guide",
-   "subt": "Duels (Casuals)",
+   "subt": "Duels",
    "note": "Only the best kits for Duels are ranked.",
    "rows": [
     {
@@ -356,6 +351,7 @@
      "kits": [
       "Skoll",
       "Lian",
+      "Infernal Shielder",
       "Ramil",
       "Yuzi",
       "Krystal",
@@ -374,6 +370,7 @@
       "Death Adder",
       "Melody",
       "Evelynn",
+      "Sheep Herder",
       "Merchant Marco",
       "Ragnar",
       "Zola",
@@ -381,11 +378,115 @@
      ]
     }
    ],
-   "prev": {
-    "Arachne": "A",
-    "Ramil": "S",
-    "Jack": "OP"
-   }
+   "prev": {}
+  },
+  {
+   "id": "list4",
+   "name": "Solos/Duos",
+   "sub": "Casuals",
+   "title": "Bedwars User Guide",
+   "subt": "Solos & Doubles",
+   "note": "All other kits not listed are not worth using in Solos or Doubles.",
+   "rows": [
+    {
+     "label": "OP",
+     "kits": [
+      "Flora",
+      "Nazar",
+      "Spirit Catcher",
+      "Terra",
+      "Hephaestus"
+     ]
+    },
+    {
+     "label": "S",
+     "kits": [
+      "Cobalt",
+      "Eldertree",
+      "Umeko",
+      "Zarrah",
+      "Marrow",
+      "Arachne",
+      "Evelynn",
+      "Elektra",
+      "Frosty",
+      "Lassy",
+      "Silas",
+      "Kaliyah",
+      "Bekzat",
+      "Pirate Davey",
+      "Skoll",
+      "Sigrid"
+     ]
+    },
+    {
+     "label": "A",
+     "kits": [
+      "Jade",
+      "Milo",
+      "Lian",
+      "Miner",
+      "Infernal Shielder",
+      "Agni",
+      "Crocowolf",
+      "Void Regent",
+      "Ares",
+      "Kaida",
+      "Fortuna",
+      "Grim Reaper",
+      "Nyx",
+      "Alchemist",
+      "Trinity",
+      "Ramil",
+      "Gingerbread Man",
+      "Yuzi",
+      "Sheep Herder",
+      "Hannah",
+      "Merchant Marco",
+      "Barbarian",
+      "Aery",
+      "Triton",
+      "Zola",
+      "Krystal",
+      "Warrior",
+      "Ragnar",
+      "Umbra",
+      "Whim",
+      "Eldric"
+     ]
+    },
+    {
+     "label": "B",
+     "kits": [
+      "Freiya",
+      "Xu'rot",
+      "Axolotl Amy",
+      "Adetunde",
+      "Ignis",
+      "Raven",
+      "Abaddon",
+      "Yamini",
+      "Trixie",
+      "Melody",
+      "Death Adder",
+      "Jack",
+      "Warden",
+      "Cogsworth",
+      "Marina",
+      "Zeno",
+      "Lucía",
+      "Drill",
+      "Trapper",
+      "Sophia",
+      "Gompy",
+      "Zephyr",
+      "Uma",
+      "Vulcan",
+      "Crypt"
+     ]
+    }
+   ],
+   "prev": {}
   }
  ]
 }
