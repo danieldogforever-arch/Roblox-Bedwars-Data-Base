@@ -6,7 +6,8 @@
   "tiers": {
    "casual": "A",
    "ranked": "A",
-   "list4": "B"
+   "list4": "B",
+   "list5": "B"
   },
   "diff": "easy",
   "hp": "100",
@@ -144,7 +145,8 @@
   "tiers": {
    "casual": "S",
    "ranked": "A",
-   "list4": "B"
+   "list4": "B",
+   "list5": "A"
   },
   "diff": "hard",
   "hp": "100",
@@ -488,7 +490,8 @@
   "tiers": {
    "casual": "S",
    "ranked": "B",
-   "list4": "A"
+   "list4": "A",
+   "list5": "S"
   },
   "diff": "hard",
   "hp": "90",
@@ -729,7 +732,8 @@
    "casual": "B",
    "ranked": "C",
    "duels": "A",
-   "list4": "A"
+   "list4": "A",
+   "list5": "B"
   },
   "diff": "easy",
   "hp": "100",
@@ -873,7 +877,8 @@
    "casual": "S",
    "ranked": "S",
    "duels": "A",
-   "list4": "A"
+   "list4": "A",
+   "list5": "A"
   },
   "diff": "extreme",
   "hp": "100",
@@ -1076,7 +1081,8 @@
    "casual": "B",
    "ranked": "C",
    "duels": "S",
-   "list4": "S"
+   "list4": "S",
+   "list5": "B"
   },
   "diff": "easy",
   "hp": "100",
@@ -1188,7 +1194,8 @@
   "cls": "Ranged",
   "tiers": {
    "casual": "C",
-   "ranked": "C"
+   "ranked": "C",
+   "list5": "B"
   },
   "diff": "hard",
   "hp": "100",
@@ -1404,7 +1411,8 @@
    "casual": "A",
    "ranked": "A",
    "duels": "A",
-   "list4": "A"
+   "list4": "A",
+   "list5": "S"
   },
   "diff": "hard",
   "hp": "100",
@@ -1595,7 +1603,8 @@
   "tiers": {
    "casual": "B",
    "ranked": "S",
-   "list4": "B"
+   "list4": "B",
+   "list5": "S"
   },
   "diff": "easy",
   "hp": "100",
@@ -1803,7 +1812,8 @@
   "cls": "Support",
   "tiers": {
    "casual": "S",
-   "ranked": "S"
+   "ranked": "S",
+   "list5": "B"
   },
   "diff": "easy",
   "hp": "100",
@@ -2008,7 +2018,8 @@
   "tiers": {
    "casual": "S",
    "ranked": "B",
-   "list4": "A"
+   "list4": "A",
+   "list5": "S"
   },
   "diff": "hard",
   "hp": "100",
@@ -2236,9 +2247,10 @@
   "cls": "Economy",
   "tiers": {
    "casual": "C",
-   "ranked": "S"
+   "ranked": "S",
+   "list5": "C"
   },
-  "diff": "hard",
+  "diff": "moderate",
   "hp": "100",
   "desc": "Catch bees around the map to upgrade your Bee Hive. Upgrading your Bee Hive will return additional iron and emeralds.",
   "adv": "Bees spawn around the map, similar to Alchemist's ingredients but not as many, and the amount depends on the map. A bee on the ground disappears 3 minutes after it spawns, and bees pulse every 7 seconds so they are easier to find. Hold the Bee Net to pick a bee up: it goes into your inventory as a separate item, then you put it in a Beehive. You lose your bees when you die, but you keep the net. Bees inside a hive never despawn.\nYou can place up to 5 Beehives. A hive with 0 bees only produces iron, 1 iron every 10 seconds. The more bees inside, the faster it drops loot, and from 3 bees it can drop diamonds, and from 4 bees it can drop emeralds. Each drop is only 1 resource at a time: either 1 iron, 1 diamond or 1 emerald. After 10 bees a hive doesn't drop any faster, and extra bees only raise the emerald chance by about 1–2% each (while lowering diamonds), so you get about the same total loot. There are no hive upgrades.\nHives have normal block HP and are weak to pickaxes: they break in 5 hits with a wooden pickaxe, 4 with stone, and 2 with iron or diamond. They can also be broken by TNT and fireballs if they aren't covered with ceramic or obsidian.",
@@ -2610,7 +2622,8 @@
   "tiers": {
    "casual": "A",
    "ranked": "A",
-   "list4": "S"
+   "list4": "S",
+   "list5": "C"
   },
   "diff": "moderate",
   "hp": "100",
@@ -2805,7 +2818,8 @@
   "tiers": {
    "casual": "S",
    "ranked": "A",
-   "duels": "S"
+   "duels": "S",
+   "list5": "F"
   },
   "diff": "moderate",
   "hp": "100",
@@ -3058,7 +3072,8 @@
   "tiers": {
    "casual": "B",
    "ranked": "B",
-   "duels": "A"
+   "duels": "A",
+   "list5": "A"
   },
   "diff": "easy",
   "hp": "100",
@@ -3295,7 +3310,8 @@
   "cls": "Fighter",
   "tiers": {
    "casual": "C",
-   "ranked": "S"
+   "ranked": "S",
+   "list5": "F"
   },
   "diff": "hard",
   "hp": "100",
@@ -3566,7 +3582,8 @@
    "casual": "S",
    "ranked": "S",
    "duels": "S",
-   "list4": "S"
+   "list4": "S",
+   "list5": "S"
   },
   "diff": "easy",
   "hp": "100",
@@ -3735,7 +3752,8 @@
   "tiers": {
    "casual": "A",
    "ranked": "A",
-   "list4": "B"
+   "list4": "B",
+   "list5": "A"
   },
   "diff": "easy",
   "hp": "100",
@@ -3998,7 +4016,8 @@
   "cls": "Support",
   "tiers": {
    "casual": "C",
-   "ranked": "B"
+   "ranked": "B",
+   "list5": "A"
   },
   "diff": "easy",
   "hp": "100",
@@ -4261,7 +4280,8 @@
   "tiers": {
    "casual": "A",
    "ranked": "A",
-   "list4": "A"
+   "list4": "A",
+   "list5": "A"
   },
   "diff": "moderate",
   "hp": "100",
@@ -4498,7 +4518,8 @@
   "tiers": {
    "casual": "A",
    "ranked": "C",
-   "list4": "B"
+   "list4": "B",
+   "list5": "OP"
   },
   "diff": "easy",
   "hp": "100",
@@ -4794,7 +4815,8 @@
   "cls": "Economy",
   "tiers": {
    "casual": "A",
-   "ranked": "C"
+   "ranked": "C",
+   "list5": "B"
   },
   "diff": "easy",
   "hp": "100",
@@ -5016,7 +5038,8 @@
    "casual": "B",
    "ranked": "A",
    "duels": "A",
-   "list4": "B"
+   "list4": "B",
+   "list5": "A"
   },
   "diff": "moderate",
   "hp": "100",
@@ -5266,7 +5289,8 @@
   "cls": "Destroyer",
   "tiers": {
    "casual": "C",
-   "ranked": "C"
+   "ranked": "C",
+   "list5": "B"
   },
   "diff": "easy",
   "hp": "100",
@@ -5517,7 +5541,8 @@
    "casual": "A",
    "ranked": "B",
    "duels": "A",
-   "list4": "B"
+   "list4": "B",
+   "list5": "A"
   },
   "diff": "easy",
   "hp": "100",
@@ -5810,7 +5835,8 @@
    "casual": "A",
    "ranked": "OP",
    "duels": "S",
-   "list4": "S"
+   "list4": "S",
+   "list5": "B"
   },
   "diff": "easy",
   "hp": "100",
@@ -6214,7 +6240,8 @@
   "tiers": {
    "casual": "OP",
    "ranked": "C",
-   "list4": "A"
+   "list4": "A",
+   "list5": "A"
   },
   "diff": "hard",
   "hp": "100",
@@ -6632,7 +6659,8 @@
    "casual": "B",
    "ranked": "B",
    "duels": "S",
-   "list4": "S"
+   "list4": "S",
+   "list5": "B"
   },
   "diff": "moderate",
   "hp": "100",
@@ -6896,7 +6924,8 @@
   "cls": "Fighter",
   "tiers": {
    "casual": "C",
-   "ranked": "F"
+   "ranked": "F",
+   "list5": "B"
   },
   "diff": "hard",
   "hp": "100",
@@ -7186,7 +7215,8 @@
    "casual": "S",
    "ranked": "B",
    "duels": "A",
-   "list4": "S"
+   "list4": "S",
+   "list5": "B"
   },
   "diff": "easy",
   "hp": "100",
@@ -7396,7 +7426,8 @@
   "cls": "Economy",
   "tiers": {
    "casual": "S",
-   "ranked": "F"
+   "ranked": "F",
+   "list5": "A"
   },
   "diff": "moderate",
   "hp": "100",
@@ -7790,7 +7821,8 @@
   "cls": "Economy",
   "tiers": {
    "casual": "S",
-   "ranked": "S"
+   "ranked": "S",
+   "list5": "A"
   },
   "diff": "easy",
   "hp": "100",
@@ -8409,7 +8441,8 @@
    "casual": "A",
    "ranked": "A",
    "duels": "S",
-   "list4": "OP"
+   "list4": "OP",
+   "list5": "A"
   },
   "diff": "hard",
   "hp": "100",
@@ -8606,7 +8639,8 @@
   "tiers": {
    "casual": "A",
    "ranked": "A",
-   "list4": "A"
+   "list4": "A",
+   "list5": "C"
   },
   "diff": "moderate",
   "hp": "100",
@@ -9043,7 +9077,8 @@
   "tiers": {
    "casual": "B",
    "ranked": "A",
-   "list4": "B"
+   "list4": "B",
+   "list5": "C"
   },
   "diff": "hard",
   "hp": "100",
@@ -9315,7 +9350,8 @@
    "casual": "B",
    "ranked": "B",
    "duels": "S",
-   "list4": "S"
+   "list4": "S",
+   "list5": "C"
   },
   "diff": "moderate",
   "hp": "100",
@@ -9459,7 +9495,8 @@
    "casual": "A",
    "ranked": "A",
    "duels": "A",
-   "list4": "A"
+   "list4": "A",
+   "list5": "S"
   },
   "diff": "hard",
   "hp": "100",
@@ -9588,7 +9625,8 @@
   "tiers": {
    "casual": "C",
    "ranked": "C",
-   "list4": "B"
+   "list4": "B",
+   "list5": "C"
   },
   "diff": "moderate",
   "hp": "100",
@@ -9794,7 +9832,8 @@
   "cls": "Fighter",
   "tiers": {
    "casual": "C",
-   "ranked": "C"
+   "ranked": "C",
+   "list5": "F"
   },
   "diff": "moderate",
   "hp": "100",
@@ -9951,7 +9990,8 @@
   "tiers": {
    "casual": "S",
    "ranked": "C",
-   "list4": "A"
+   "list4": "A",
+   "list5": "A"
   },
   "diff": "easy",
   "hp": "100",
@@ -10143,7 +10183,8 @@
   "cls": "Economy",
   "tiers": {
    "casual": "B",
-   "ranked": "C"
+   "ranked": "C",
+   "list5": "S"
   },
   "diff": "moderate",
   "hp": "100",
@@ -10532,7 +10573,8 @@
   "tiers": {
    "casual": "S",
    "ranked": "A",
-   "list4": "A"
+   "list4": "A",
+   "list5": "S"
   },
   "diff": "easy",
   "hp": "90",
@@ -10665,7 +10707,8 @@
    "casual": "A",
    "ranked": "S",
    "duels": "OP",
-   "list4": "OP"
+   "list4": "OP",
+   "list5": "S"
   },
   "diff": "moderate",
   "hp": "30",
@@ -11067,7 +11110,8 @@
   "tiers": {
    "casual": "C",
    "ranked": "C",
-   "list4": "B"
+   "list4": "B",
+   "list5": "B"
   },
   "diff": "easy",
   "hp": "100",
@@ -11257,7 +11301,8 @@
    "casual": "C",
    "ranked": "A",
    "duels": "A",
-   "list4": "A"
+   "list4": "A",
+   "list5": "A"
   },
   "diff": "easy",
   "hp": "100",
@@ -11512,7 +11557,8 @@
   "cls": "Fighter",
   "tiers": {
    "casual": "F",
-   "ranked": "F"
+   "ranked": "F",
+   "list5": "C"
   },
   "diff": "easy",
   "hp": "100",
@@ -11631,7 +11677,8 @@
    "casual": "S",
    "ranked": "S",
    "duels": "A",
-   "list4": "B"
+   "list4": "B",
+   "list5": "A"
   },
   "diff": "easy",
   "hp": "100",
@@ -11868,7 +11915,8 @@
   "tiers": {
    "casual": "S",
    "ranked": "A",
-   "list4": "A"
+   "list4": "A",
+   "list5": "OP"
   },
   "diff": "moderate",
   "hp": "100",
@@ -12174,7 +12222,8 @@
    "casual": "B",
    "ranked": "B",
    "duels": "S",
-   "list4": "A"
+   "list4": "A",
+   "list5": "A"
   },
   "diff": "extreme",
   "hp": "100",
@@ -12596,7 +12645,8 @@
    "casual": "A",
    "ranked": "B",
    "duels": "A",
-   "list4": "S"
+   "list4": "S",
+   "list5": "C"
   },
   "diff": "easy",
   "hp": "100",
@@ -12853,7 +12903,8 @@
    "casual": "B",
    "ranked": "S",
    "duels": "A",
-   "list4": "A"
+   "list4": "A",
+   "list5": "B"
   },
   "diff": "moderate",
   "hp": "100",
@@ -13039,7 +13090,8 @@
   "cls": "Support",
   "tiers": {
    "casual": "C",
-   "ranked": "C"
+   "ranked": "C",
+   "list5": "A"
   },
   "diff": "easy",
   "hp": "100",
@@ -13173,7 +13225,8 @@
    "casual": "A",
    "ranked": "OP",
    "duels": "S",
-   "list4": "S"
+   "list4": "S",
+   "list5": "B"
   },
   "diff": "moderate",
   "hp": "100",
@@ -13315,7 +13368,8 @@
    "casual": "C",
    "ranked": "C",
    "duels": "A",
-   "list4": "A"
+   "list4": "A",
+   "list5": "B"
   },
   "diff": "moderate",
   "hp": "100",
@@ -13462,7 +13516,8 @@
   "tiers": {
    "casual": "B",
    "ranked": "B",
-   "list4": "B"
+   "list4": "B",
+   "list5": "A"
   },
   "diff": "moderate",
   "hp": "100",
@@ -13797,7 +13852,8 @@
   "cls": "Fighter",
   "tiers": {
    "casual": "S",
-   "ranked": "C"
+   "ranked": "C",
+   "list5": "B"
   },
   "diff": "moderate",
   "hp": "100",
@@ -14027,7 +14083,8 @@
   "cls": "Ranged",
   "tiers": {
    "casual": "B",
-   "ranked": "B"
+   "ranked": "B",
+   "list5": "B"
   },
   "diff": "moderate",
   "hp": "100",
@@ -14240,7 +14297,8 @@
   "cls": "Defender",
   "tiers": {
    "casual": "B",
-   "ranked": "C"
+   "ranked": "C",
+   "list5": "C"
   },
   "diff": "easy",
   "hp": "100",
@@ -14360,7 +14418,8 @@
   "tiers": {
    "casual": "C",
    "ranked": "C",
-   "list4": "B"
+   "list4": "B",
+   "list5": "C"
   },
   "diff": "easy",
   "hp": "100",
@@ -14579,7 +14638,8 @@
    "casual": "B",
    "ranked": "B",
    "duels": "S",
-   "list4": "S"
+   "list4": "S",
+   "list5": "B"
   },
   "diff": "easy",
   "hp": "100",
@@ -14721,7 +14781,8 @@
   "cls": "Tank",
   "tiers": {
    "casual": "B",
-   "ranked": "B"
+   "ranked": "B",
+   "list5": "S"
   },
   "diff": "moderate",
   "hp": "100",
@@ -14916,7 +14977,8 @@
    "casual": "S",
    "ranked": "A",
    "duels": "A",
-   "list4": "B"
+   "list4": "B",
+   "list5": "B"
   },
   "diff": "easy",
   "hp": "100",
@@ -15157,7 +15219,8 @@
    "casual": "B",
    "ranked": "B",
    "duels": "A",
-   "list4": "A"
+   "list4": "A",
+   "list5": "S"
   },
   "diff": "easy",
   "hp": "100",
@@ -15328,7 +15391,8 @@
   "cls": "Economy",
   "tiers": {
    "casual": "C",
-   "ranked": "A"
+   "ranked": "A",
+   "list5": "F"
   },
   "diff": "moderate",
   "hp": "100",
@@ -15628,7 +15692,8 @@
    "casual": "S",
    "ranked": "S",
    "duels": "S",
-   "list4": "A"
+   "list4": "A",
+   "list5": "A"
   },
   "diff": "easy",
   "hp": "100",
@@ -15845,7 +15910,8 @@
   "tiers": {
    "casual": "OP",
    "ranked": "S",
-   "list4": "A"
+   "list4": "A",
+   "list5": "S"
   },
   "diff": "easy",
   "hp": "100",
@@ -16100,7 +16166,8 @@
   "cls": "Support",
   "tiers": {
    "casual": "S",
-   "ranked": "S"
+   "ranked": "S",
+   "list5": "A"
   },
   "diff": "moderate",
   "hp": "100",
@@ -16329,7 +16396,8 @@
    "casual": "S",
    "ranked": "S",
    "duels": "S",
-   "list4": "OP"
+   "list4": "OP",
+   "list5": "A"
   },
   "diff": "hard",
   "hp": "100",
@@ -16550,7 +16618,8 @@
   "cls": "Support",
   "tiers": {
    "casual": "B",
-   "ranked": "A"
+   "ranked": "A",
+   "list5": "C"
   },
   "diff": "moderate",
   "hp": "100",
@@ -16797,7 +16866,8 @@
   "cls": "Support",
   "tiers": {
    "casual": "A",
-   "ranked": "A"
+   "ranked": "A",
+   "list5": "S"
   },
   "diff": "moderate",
   "hp": "100",
@@ -17069,7 +17139,8 @@
   "tiers": {
    "casual": "A",
    "ranked": "A",
-   "list4": "A"
+   "list4": "A",
+   "list5": "A"
   },
   "diff": "moderate",
   "hp": "100",
@@ -17320,7 +17391,8 @@
    "casual": "A",
    "ranked": "OP",
    "duels": "A",
-   "list4": "S"
+   "list4": "S",
+   "list5": "S"
   },
   "diff": "extreme",
   "hp": "100",
@@ -17635,7 +17707,8 @@
   "cls": "Fighter",
   "tiers": {
    "casual": "S",
-   "ranked": "A"
+   "ranked": "A",
+   "list5": "OP"
   },
   "diff": "hard",
   "hp": "100",
@@ -17914,7 +17987,8 @@
    "casual": "B",
    "ranked": "C",
    "duels": "A",
-   "list4": "A"
+   "list4": "A",
+   "list5": "C"
   },
   "diff": "easy",
   "hp": "100",
@@ -18130,7 +18204,8 @@
    "casual": "B",
    "ranked": "A",
    "duels": "A",
-   "list4": "A"
+   "list4": "A",
+   "list5": "A"
   },
   "diff": "easy",
   "hp": "100",
@@ -18330,7 +18405,8 @@
   "tiers": {
    "casual": "A",
    "ranked": "A",
-   "list4": "B"
+   "list4": "B",
+   "list5": "S"
   },
   "diff": "easy",
   "hp": "100",
@@ -18639,7 +18715,8 @@
   "cls": "Destroyer",
   "tiers": {
    "casual": "C",
-   "ranked": "C"
+   "ranked": "C",
+   "list5": "C"
   },
   "diff": "easy",
   "hp": "100",
@@ -18780,7 +18857,8 @@
    "casual": "A",
    "ranked": "S",
    "duels": "A",
-   "list4": "A"
+   "list4": "A",
+   "list5": "A"
   },
   "diff": "moderate",
   "hp": "100",
@@ -18935,7 +19013,8 @@
   "cls": "Fighter",
   "tiers": {
    "casual": "S",
-   "ranked": "B"
+   "ranked": "B",
+   "list5": "B"
   },
   "diff": "hard",
   "hp": "100",
@@ -19282,7 +19361,8 @@
    "casual": "A",
    "ranked": "S",
    "duels": "OP",
-   "list4": "S"
+   "list4": "S",
+   "list5": "B"
   },
   "diff": "moderate",
   "hp": "100",
@@ -19599,7 +19679,8 @@
    "casual": "A",
    "ranked": "S",
    "duels": "A",
-   "list4": "S"
+   "list4": "S",
+   "list5": "S"
   },
   "diff": "moderate",
   "hp": "100",
@@ -19858,7 +19939,8 @@
    "casual": "A",
    "ranked": "B",
    "duels": "A",
-   "list4": "S"
+   "list4": "S",
+   "list5": "C"
   },
   "diff": "moderate",
   "hp": "100",
@@ -20033,7 +20115,8 @@
   "cls": "Destroyer",
   "tiers": {
    "casual": "C",
-   "ranked": "C"
+   "ranked": "C",
+   "list5": "C"
   },
   "diff": "easy",
   "hp": "100",
@@ -20170,7 +20253,8 @@
   "tiers": {
    "casual": "B",
    "ranked": "A",
-   "list4": "B"
+   "list4": "B",
+   "list5": "B"
   },
   "diff": "moderate",
   "hp": "100",
@@ -20458,7 +20542,8 @@
    "casual": "S",
    "ranked": "A",
    "duels": "S",
-   "list4": "OP"
+   "list4": "OP",
+   "list5": "A"
   },
   "diff": "easy",
   "hp": "100",
@@ -20726,7 +20811,8 @@
   "cls": "Support",
   "tiers": {
    "casual": "B",
-   "ranked": "S"
+   "ranked": "S",
+   "list5": "S"
   },
   "diff": "moderate",
   "hp": "100",
@@ -20926,7 +21012,8 @@
   "cls": "Movement",
   "tiers": {
    "casual": "B",
-   "ranked": "C"
+   "ranked": "C",
+   "list5": "S"
   },
   "diff": "easy",
   "hp": "100",
@@ -21129,7 +21216,8 @@
   "cls": "Economy",
   "tiers": {
    "casual": "S",
-   "ranked": "A"
+   "ranked": "A",
+   "list5": "OP"
   },
   "diff": "moderate",
   "hp": "100",
@@ -21516,7 +21604,8 @@
    "casual": "S",
    "ranked": "S",
    "duels": "S",
-   "list4": "OP"
+   "list4": "OP",
+   "list5": "OP"
   },
   "diff": "hard",
   "hp": "100",
@@ -21767,7 +21856,8 @@
   "tiers": {
    "casual": "B",
    "ranked": "B",
-   "list4": "B"
+   "list4": "B",
+   "list5": "A"
   },
   "diff": "hard",
   "hp": "100",
@@ -22027,7 +22117,8 @@
   "tiers": {
    "casual": "S",
    "ranked": "A",
-   "list4": "A"
+   "list4": "A",
+   "list5": "S"
   },
   "diff": "easy",
   "hp": "100",
@@ -22268,7 +22359,8 @@
   "tiers": {
    "casual": "A",
    "ranked": "A",
-   "list4": "A"
+   "list4": "A",
+   "list5": "B"
   },
   "diff": "easy",
   "hp": "100",
@@ -22480,7 +22572,8 @@
   "tiers": {
    "casual": "C",
    "ranked": "C",
-   "list4": "B"
+   "list4": "B",
+   "list5": "C"
   },
   "diff": "moderate",
   "hp": "100",
@@ -22606,7 +22699,8 @@
   "tiers": {
    "casual": "B",
    "ranked": "S",
-   "list4": "B"
+   "list4": "B",
+   "list5": "B"
   },
   "diff": "moderate",
   "hp": "100",
@@ -22763,7 +22857,8 @@
   "tiers": {
    "casual": "B",
    "ranked": "A",
-   "list4": "A"
+   "list4": "A",
+   "list5": "B"
   },
   "diff": "easy",
   "hp": "100",
@@ -22995,7 +23090,8 @@
    "casual": "A",
    "ranked": "A",
    "duels": "S",
-   "list4": "S"
+   "list4": "S",
+   "list5": "A"
   },
   "diff": "moderate",
   "hp": "100",
@@ -23223,7 +23319,8 @@
   "cls": "Ranged",
   "tiers": {
    "casual": "A",
-   "ranked": "B"
+   "ranked": "B",
+   "list5": "A"
   },
   "diff": "hard",
   "hp": "100",
@@ -23404,7 +23501,8 @@
   "cls": "Fighter",
   "tiers": {
    "casual": "S",
-   "ranked": "S"
+   "ranked": "S",
+   "list5": "S"
   },
   "diff": "easy",
   "hp": "90",
@@ -23679,7 +23777,8 @@
    "casual": "A",
    "ranked": "S",
    "duels": "A",
-   "list4": "A"
+   "list4": "A",
+   "list5": "S"
   },
   "diff": "moderate",
   "hp": "100",
@@ -23920,7 +24019,8 @@
   "tiers": {
    "casual": "S",
    "ranked": "A",
-   "list4": "B"
+   "list4": "B",
+   "list5": "S"
   },
   "diff": "easy",
   "hp": "100",
@@ -24178,7 +24278,8 @@
   "tiers": {
    "casual": "C",
    "ranked": "C",
-   "list4": "B"
+   "list4": "B",
+   "list5": "C"
   },
   "diff": "easy",
   "hp": "100",
@@ -24365,7 +24466,8 @@
   "tiers": {
    "casual": "A",
    "ranked": "A",
-   "list4": "A"
+   "list4": "A",
+   "list5": "A"
   },
   "diff": "easy",
   "hp": "100",
@@ -24708,7 +24810,8 @@
    "casual": "A",
    "ranked": "S",
    "duels": "A",
-   "list4": "A"
+   "list4": "A",
+   "list5": "C"
   },
   "diff": "moderate",
   "hp": "100",
@@ -25074,7 +25177,8 @@
   "cls": "Support",
   "tiers": {
    "casual": "S",
-   "ranked": "S"
+   "ranked": "S",
+   "list5": "A"
   },
   "diff": "easy",
   "hp": "100",
@@ -25351,7 +25455,8 @@
   "cls": "Economy",
   "tiers": {
    "casual": "A",
-   "ranked": "S"
+   "ranked": "S",
+   "list5": "OP"
   },
   "diff": "easy",
   "hp": "100",
@@ -25664,7 +25769,8 @@
   "tiers": {
    "casual": "C",
    "ranked": "B",
-   "list4": "B"
+   "list4": "B",
+   "list5": "B"
   },
   "diff": "extreme",
   "hp": "100",
@@ -25926,7 +26032,8 @@
    "casual": "A",
    "ranked": "B",
    "duels": "A",
-   "list4": "B"
+   "list4": "B",
+   "list5": "C"
   },
   "diff": "easy",
   "hp": "100",
@@ -26134,7 +26241,8 @@
   "cls": "Destroyer",
   "tiers": {
    "casual": "C",
-   "ranked": "B"
+   "ranked": "B",
+   "list5": "C"
   },
   "diff": "moderate",
   "hp": "100",
@@ -26254,7 +26362,8 @@
    "casual": "A",
    "ranked": "B",
    "duels": "A",
-   "list4": "A"
+   "list4": "A",
+   "list5": "C"
   },
   "diff": "easy",
   "hp": "100",
@@ -26585,7 +26694,8 @@
    "casual": "A",
    "ranked": "A",
    "duels": "S",
-   "list4": "S"
+   "list4": "S",
+   "list5": "B"
   },
   "diff": "hard",
   "hp": "100",
@@ -26836,7 +26946,8 @@
   "cls": "Economy",
   "tiers": {
    "casual": "F",
-   "ranked": "C"
+   "ranked": "C",
+   "list5": "S"
   },
   "diff": "easy",
   "hp": "100",
@@ -27024,7 +27135,8 @@
   "tiers": {
    "casual": "A",
    "ranked": "S",
-   "list4": "B"
+   "list4": "B",
+   "list5": "S"
   },
   "diff": "easy",
   "hp": "100",
@@ -27348,7 +27460,8 @@
   "tiers": {
    "casual": "S",
    "ranked": "C",
-   "list4": "B"
+   "list4": "B",
+   "list5": "A"
   },
   "diff": "hard",
   "hp": "100",
@@ -27543,7 +27656,8 @@
    "casual": "S",
    "ranked": "S",
    "duels": "A",
-   "list4": "A"
+   "list4": "A",
+   "list5": "B"
   },
   "diff": "moderate",
   "hp": "100",

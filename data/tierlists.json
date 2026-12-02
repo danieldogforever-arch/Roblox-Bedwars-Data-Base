@@ -487,6 +487,161 @@
     }
    ],
    "prev": {}
+  },
+  {
+   "id": "list5",
+   "name": "16v16s",
+   "sub": "Casuals",
+   "title": "Bedwars User Guide",
+   "subt": "16v16s",
+   "note": "",
+   "rows": [
+    {
+     "label": "OP",
+     "kits": [
+      "Taliyah",
+      "Pyro",
+      "Wren",
+      "Jade",
+      "Terra",
+      "Crypt"
+     ]
+    },
+    {
+     "label": "S",
+     "kits": [
+      "Trinity",
+      "Nyoka",
+      "Silas",
+      "Merchant Marco",
+      "Zenith",
+      "Star Collector Stella",
+      "Styx",
+      "Gingerbread Man",
+      "Raven",
+      "Ares",
+      "Vulcan",
+      "Hannah",
+      "Void Knight",
+      "Void Regent",
+      "Aery",
+      "Grove",
+      "Axolotl Amy",
+      "Hephaestus",
+      "Barbarian",
+      "Pirate Davey",
+      "Cobalt",
+      "Martin",
+      "Zeno",
+      "Miner"
+     ]
+    },
+    {
+     "label": "A",
+     "kits": [
+      "Farmer Cletus",
+      "Warrior",
+      "Infernal Shielder",
+      "Jack",
+      "Fisherman",
+      "Sheep Herder",
+      "Lani",
+      "Whisper",
+      "Zephyr",
+      "Conqueror",
+      "Adetunde",
+      "Alchemist",
+      "Nazar",
+      "Builder",
+      "Cogsworth",
+      "Crocowolf",
+      "Death Adder",
+      "Eldric",
+      "Flora",
+      "Drill",
+      "Grim Reaper",
+      "Spirit Catcher",
+      "Kaida",
+      "Lucía",
+      "Milo",
+      "Umeko",
+      "Nahla",
+      "Vanessa",
+      "Nyx",
+      "Ramil",
+      "Trapper"
+     ]
+    },
+    {
+     "label": "B",
+     "kits": [
+      "Abaddon",
+      "Agni",
+      "Arachne",
+      "Baker",
+      "Archer",
+      "Cyber",
+      "Dino Tamer Dom",
+      "Eldertree",
+      "Elektra",
+      "Ember",
+      "Evelynn",
+      "Ignis",
+      "Krystal",
+      "Lassy",
+      "Lian",
+      "Lumen",
+      "Sophia",
+      "Lyla",
+      "Marrow",
+      "Melody",
+      "Umbra",
+      "Uma",
+      "Sheila",
+      "Sigrid",
+      "Triton",
+      "Xu'rot",
+      "Zola",
+      "Zarrah"
+     ]
+    },
+    {
+     "label": "C",
+     "kits": [
+      "Skoll",
+      "Freiya",
+      "Beekeeper Beatrix",
+      "Bekzat",
+      "Fortuna",
+      "Frosty",
+      "Gompy",
+      "Isabel",
+      "Kaliyah",
+      "Smoke",
+      "Trixie",
+      "Whim",
+      "Yamini",
+      "Yuzi",
+      "Marina",
+      "Ragnar",
+      "Yeti",
+      "Santa",
+      "Noelle",
+      "Marcel",
+      "Warden"
+     ]
+    },
+    {
+     "label": "F",
+     "kits": [
+      "Metal Detector",
+      "Gregory",
+      "Bounty Hunter",
+      "Caitlyn"
+     ]
+    }
+   ],
+   "prev": {}
   }
  ]
 }
