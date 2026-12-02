@@ -642,6 +642,161 @@
     }
    ],
    "prev": {}
+  },
+  {
+   "id": "list6",
+   "name": "Kit Fusion",
+   "sub": "Squads",
+   "title": "Bedwars User Guide",
+   "subt": "Kit Fusion (Squads)",
+   "note": "Ranked on how good they are as a fusion. B and below not ranked in order.",
+   "rows": [
+    {
+     "label": "OP",
+     "kits": [
+      "Miner",
+      "Grim Reaper",
+      "Barbarian",
+      "Hannah",
+      "Void Knight",
+      "Sheep Herder",
+      "Aery",
+      "Zephyr"
+     ]
+    },
+    {
+     "label": "S",
+     "kits": [
+      "Trinity",
+      "Bounty Hunter",
+      "Evelynn",
+      "Warrior",
+      "Lassy",
+      "Skoll",
+      "Silas",
+      "Marrow",
+      "Eldric",
+      "Adetunde",
+      "Cobalt",
+      "Baker",
+      "Fortuna",
+      "Crocowolf",
+      "Nyx",
+      "Wren",
+      "Terra",
+      "Yamini",
+      "Spirit Catcher",
+      "Void Regent"
+     ]
+    },
+    {
+     "label": "A",
+     "kits": [
+      "Jade",
+      "Milo",
+      "Lucía",
+      "Zola",
+      "Gingerbread Man",
+      "Archer",
+      "Sheila",
+      "Martin",
+      "Ares",
+      "Axolotl Amy",
+      "Crypt",
+      "Freiya",
+      "Infernal Shielder",
+      "Frosty",
+      "Melody",
+      "Ragnar",
+      "Umeko",
+      "Krystal",
+      "Umbra",
+      "Taliyah",
+      "Whisper",
+      "Xu'rot",
+      "Warden"
+     ]
+    },
+    {
+     "label": "B",
+     "kits": [
+      "Abaddon",
+      "Agni",
+      "Alchemist",
+      "Arachne",
+      "Bekzat",
+      "Cogsworth",
+      "Eldertree",
+      "Elektra",
+      "Farmer Cletus",
+      "Uma",
+      "Fisherman",
+      "Flora",
+      "Hephaestus",
+      "Jack",
+      "Ramil",
+      "Kaliyah",
+      "Lian",
+      "Sigrid",
+      "Lumen",
+      "Nazar",
+      "Noelle",
+      "Sophia",
+      "Smoke",
+      "Zarrah",
+      "Pirate Davey",
+      "Pyro",
+      "Raven",
+      "Yuzi",
+      "Styx",
+      "Vanessa",
+      "Triton"
+     ]
+    },
+    {
+     "label": "C",
+     "kits": [
+      "Beekeeper Beatrix",
+      "Builder",
+      "Caitlyn",
+      "Conqueror",
+      "Cyber",
+      "Death Adder",
+      "Dino Tamer Dom",
+      "Drill",
+      "Ember",
+      "Gompy",
+      "Grove",
+      "Vulcan",
+      "Ignis",
+      "Kaida",
+      "Trixie",
+      "Lani",
+      "Lyla",
+      "Whim",
+      "Marcel",
+      "Marina",
+      "Zeno",
+      "Merchant Marco",
+      "Star Collector Stella",
+      "Nyoka",
+      "Nahla",
+      "Trapper"
+     ]
+    },
+    {
+     "label": "F",
+     "kits": [
+      "Metal Detector",
+      "Isabel",
+      "Santa",
+      "Yeti",
+      "Gregory",
+      "Zenith"
+     ]
+    }
+   ],
+   "prev": {}
   }
  ]
 }
