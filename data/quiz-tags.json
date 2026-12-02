@@ -1,0 +1,800 @@
+{
+"Abaddon": {
+"fight": "MR",
+"job": "DK",
+"win": "TH",
+"time": "M",
+"fun": "PG"
+},
+"Adetunde": {
+"fight": "M",
+"job": "K",
+"win": "HT",
+"time": "M",
+"fun": "S"
+},
+"Aery": {
+"fight": "MR",
+"job": "K",
+"win": "H",
+"time": "L",
+"fun": "S"
+},
+"Agni": {
+"fight": "RX",
+"job": "KB",
+"win": "H",
+"time": "E",
+"fun": "F"
+},
+"Alchemist": {
+"fight": "SR",
+"job": "LK",
+"win": "CT",
+"time": "L",
+"fun": "G"
+},
+"Arachne": {
+"fight": "XR",
+"job": "BL",
+"win": "CO",
+"time": "E",
+"fun": "FP"
+},
+"Archer": {
+"fight": "R",
+"job": "K",
+"win": "H",
+"time": "L",
+"fun": ""
+},
+"Ares": {
+"fight": "R",
+"job": "KB",
+"win": "H",
+"time": "L",
+"fun": ""
+},
+"Axolotl Amy": {
+"fight": "S",
+"job": "B",
+"win": "T",
+"time": "M",
+"fun": "P"
+},
+"Baker": {
+"fight": "S",
+"job": "LK",
+"win": "T",
+"time": "L",
+"fun": ""
+},
+"Barbarian": {
+"fight": "M",
+"job": "K",
+"win": "H",
+"time": "L",
+"fun": "S"
+},
+"Beekeeper Beatrix": {
+"fight": "S",
+"job": "L",
+"win": "E",
+"time": "L",
+"fun": "P"
+},
+"Bekzat": {
+"fight": "R",
+"job": "K",
+"win": "H",
+"time": "M",
+"fun": "P"
+},
+"Bounty Hunter": {
+"fight": "MR",
+"job": "KL",
+"win": "HE",
+"time": "L",
+"fun": "S"
+},
+"Builder": {
+"fight": "M",
+"job": "D",
+"win": "T",
+"time": "E",
+"fun": "G"
+},
+"Caitlyn": {
+"fight": "MR",
+"job": "K",
+"win": "H",
+"time": "M",
+"fun": "S"
+},
+"Cobalt": {
+"fight": "M",
+"job": "K",
+"win": "T",
+"time": "M",
+"fun": ""
+},
+"Cogsworth": {
+"fight": "S",
+"job": "L",
+"win": "E",
+"time": "L",
+"fun": "PG"
+},
+"Conqueror": {
+"fight": "S",
+"job": "BD",
+"win": "T",
+"time": "M",
+"fun": "G"
+},
+"Crocowolf": {
+"fight": "M",
+"job": "K",
+"win": "H",
+"time": "M",
+"fun": "S"
+},
+"Crypt": {
+"fight": "R",
+"job": "KD",
+"win": "TC",
+"time": "L",
+"fun": "P"
+},
+"Cyber": {
+"fight": "R",
+"job": "LB",
+"win": "E",
+"time": "M",
+"fun": "GF"
+},
+"Death Adder": {
+"fight": "R",
+"job": "B",
+"win": "H",
+"time": "M",
+"fun": "S"
+},
+"Dino Tamer Dom": {
+"fight": "XM",
+"job": "B",
+"win": "H",
+"time": "E",
+"fun": "PF"
+},
+"Drill": {
+"fight": "M",
+"job": "L",
+"win": "E",
+"time": "L",
+"fun": "G"
+},
+"Eldertree": {
+"fight": "M",
+"job": "KB",
+"win": "T",
+"time": "L",
+"fun": "S"
+},
+"Eldric": {
+"fight": "MS",
+"job": "K",
+"win": "TH",
+"time": "M",
+"fun": "S"
+},
+"Elektra": {
+"fight": "XM",
+"job": "K",
+"win": "OH",
+"time": "E",
+"fun": "F"
+},
+"Ember": {
+"fight": "M",
+"job": "K",
+"win": "H",
+"time": "M",
+"fun": "S"
+},
+"Evelynn": {
+"fight": "MX",
+"job": "K",
+"win": "OH",
+"time": "M",
+"fun": "F"
+},
+"Farmer Cletus": {
+"fight": "S",
+"job": "LD",
+"win": "E",
+"time": "L",
+"fun": "G"
+},
+"Fisherman": {
+"fight": "S",
+"job": "L",
+"win": "E",
+"time": "L",
+"fun": "G"
+},
+"Flora": {
+"fight": "XR",
+"job": "BK",
+"win": "OH",
+"time": "E",
+"fun": "F"
+},
+"Fortuna": {
+"fight": "RM",
+"job": "K",
+"win": "H",
+"time": "M",
+"fun": "S"
+},
+"Freiya": {
+"fight": "M",
+"job": "K",
+"win": "HC",
+"time": "M",
+"fun": "S"
+},
+"Frosty": {
+"fight": "R",
+"job": "KD",
+"win": "C",
+"time": "M",
+"fun": ""
+},
+"Gingerbread Man": {
+"fight": "XS",
+"job": "B",
+"win": "OT",
+"time": "E",
+"fun": "FG"
+},
+"Gompy": {
+"fight": "R",
+"job": "K",
+"win": "H",
+"time": "M",
+"fun": "S"
+},
+"Gregory": {
+"fight": "RX",
+"job": "K",
+"win": "O",
+"time": "M",
+"fun": "PG"
+},
+"Grim Reaper": {
+"fight": "MX",
+"job": "K",
+"win": "OT",
+"time": "M",
+"fun": "F"
+},
+"Grove": {
+"fight": "S",
+"job": "L",
+"win": "ET",
+"time": "L",
+"fun": "G"
+},
+"Hannah": {
+"fight": "MX",
+"job": "K",
+"win": "HO",
+"time": "M",
+"fun": "F"
+},
+"Hephaestus": {
+"fight": "M",
+"job": "KB",
+"win": "TH",
+"time": "E",
+"fun": "S"
+},
+"Ignis": {
+"fight": "SX",
+"job": "B",
+"win": "T",
+"time": "M",
+"fun": "FG"
+},
+"Infernal Shielder": {
+"fight": "MS",
+"job": "DK",
+"win": "T",
+"time": "M",
+"fun": ""
+},
+"Isabel": {
+"fight": "M",
+"job": "K",
+"win": "T",
+"time": "M",
+"fun": "S"
+},
+"Jack": {
+"fight": "R",
+"job": "DKB",
+"win": "CH",
+"time": "M",
+"fun": ""
+},
+"Jade": {
+"fight": "XM",
+"job": "K",
+"win": "HO",
+"time": "M",
+"fun": "F"
+},
+"Kaida": {
+"fight": "MR",
+"job": "K",
+"win": "HC",
+"time": "L",
+"fun": "S"
+},
+"Kaliyah": {
+"fight": "M",
+"job": "K",
+"win": "HC",
+"time": "M",
+"fun": ""
+},
+"Krystal": {
+"fight": "X",
+"job": "BK",
+"win": "O",
+"time": "M",
+"fun": "F"
+},
+"Lani": {
+"fight": "SX",
+"job": "K",
+"win": "T",
+"time": "M",
+"fun": "F"
+},
+"Lassy": {
+"fight": "R",
+"job": "KD",
+"win": "C",
+"time": "M",
+"fun": ""
+},
+"Lian": {
+"fight": "MR",
+"job": "K",
+"win": "H",
+"time": "M",
+"fun": "S"
+},
+"Lucía": {
+"fight": "M",
+"job": "LK",
+"win": "E",
+"time": "M",
+"fun": "G"
+},
+"Lumen": {
+"fight": "MR",
+"job": "K",
+"win": "H",
+"time": "M",
+"fun": "S"
+},
+"Lyla": {
+"fight": "R",
+"job": "K",
+"win": "H",
+"time": "M",
+"fun": "P"
+},
+"Marcel": {
+"fight": "M",
+"job": "D",
+"win": "T",
+"time": "E",
+"fun": "G"
+},
+"Marina": {
+"fight": "R",
+"job": "D",
+"win": "C",
+"time": "M",
+"fun": "GP"
+},
+"Marrow": {
+"fight": "M",
+"job": "KB",
+"win": "TO",
+"time": "E",
+"fun": ""
+},
+"Martin": {
+"fight": "M",
+"job": "K",
+"win": "T",
+"time": "L",
+"fun": "S"
+},
+"Melody": {
+"fight": "S",
+"job": "KD",
+"win": "T",
+"time": "M",
+"fun": ""
+},
+"Merchant Marco": {
+"fight": "M",
+"job": "L",
+"win": "E",
+"time": "L",
+"fun": ""
+},
+"Metal Detector": {
+"fight": "S",
+"job": "L",
+"win": "E",
+"time": "L",
+"fun": "G"
+},
+"Milo": {
+"fight": "X",
+"job": "L",
+"win": "O",
+"time": "M",
+"fun": ""
+},
+"Miner": {
+"fight": "M",
+"job": "KL",
+"win": "EH",
+"time": "M",
+"fun": ""
+},
+"Nahla": {
+"fight": "S",
+"job": "K",
+"win": "TH",
+"time": "L",
+"fun": "S"
+},
+"Nazar": {
+"fight": "RM",
+"job": "K",
+"win": "TH",
+"time": "M",
+"fun": "S"
+},
+"Noelle": {
+"fight": "S",
+"job": "K",
+"win": "T",
+"time": "L",
+"fun": "PS"
+},
+"Nyoka": {
+"fight": "S",
+"job": "DK",
+"win": "T",
+"time": "L",
+"fun": "S"
+},
+"Nyx": {
+"fight": "M",
+"job": "K",
+"win": "H",
+"time": "M",
+"fun": "S"
+},
+"Pirate Davey": {
+"fight": "RX",
+"job": "B",
+"win": "H",
+"time": "E",
+"fun": "GF"
+},
+"Pyro": {
+"fight": "RM",
+"job": "K",
+"win": "H",
+"time": "L",
+"fun": "S"
+},
+"Ragnar": {
+"fight": "M",
+"job": "B",
+"win": "T",
+"time": "E",
+"fun": ""
+},
+"Ramil": {
+"fight": "R",
+"job": "KD",
+"win": "C",
+"time": "M",
+"fun": ""
+},
+"Raven": {
+"fight": "R",
+"job": "K",
+"win": "H",
+"time": "M",
+"fun": "PF"
+},
+"Santa": {
+"fight": "R",
+"job": "B",
+"win": "H",
+"time": "M",
+"fun": "G"
+},
+"Sheep Herder": {
+"fight": "M",
+"job": "K",
+"win": "H",
+"time": "M",
+"fun": "PS"
+},
+"Sheila": {
+"fight": "M",
+"job": "K",
+"win": "HT",
+"time": "L",
+"fun": "PS"
+},
+"Sigrid": {
+"fight": "X",
+"job": "B",
+"win": "OC",
+"time": "E",
+"fun": "PF"
+},
+"Silas": {
+"fight": "S",
+"job": "K",
+"win": "T",
+"time": "M",
+"fun": "S"
+},
+"Skoll": {
+"fight": "M",
+"job": "K",
+"win": "H",
+"time": "M",
+"fun": "P"
+},
+"Smoke": {
+"fight": "X",
+"job": "B",
+"win": "O",
+"time": "M",
+"fun": "G"
+},
+"Sophia": {
+"fight": "R",
+"job": "KD",
+"win": "C",
+"time": "M",
+"fun": ""
+},
+"Spirit Catcher": {
+"fight": "R",
+"job": "K",
+"win": "H",
+"time": "E",
+"fun": "P"
+},
+"Star Collector Stella": {
+"fight": "S",
+"job": "K",
+"win": "TH",
+"time": "L",
+"fun": "S"
+},
+"Styx": {
+"fight": "XS",
+"job": "KB",
+"win": "O",
+"time": "M",
+"fun": "G"
+},
+"Taliyah": {
+"fight": "S",
+"job": "L",
+"win": "E",
+"time": "L",
+"fun": "PG"
+},
+"Terra": {
+"fight": "RM",
+"job": "K",
+"win": "HT",
+"time": "M",
+"fun": "S"
+},
+"Trapper": {
+"fight": "R",
+"job": "D",
+"win": "C",
+"time": "M",
+"fun": "G"
+},
+"Trinity": {
+"fight": "MS",
+"job": "K",
+"win": "T",
+"time": "L",
+"fun": "S"
+},
+"Triton": {
+"fight": "X",
+"job": "KB",
+"win": "O",
+"time": "M",
+"fun": "F"
+},
+"Trixie": {
+"fight": "MX",
+"job": "K",
+"win": "O",
+"time": "M",
+"fun": "F"
+},
+"Uma": {
+"fight": "RS",
+"job": "KL",
+"win": "TH",
+"time": "M",
+"fun": "P"
+},
+"Umbra": {
+"fight": "XS",
+"job": "B",
+"win": "OT",
+"time": "M",
+"fun": "F"
+},
+"Umeko": {
+"fight": "R",
+"job": "K",
+"win": "HO",
+"time": "M",
+"fun": ""
+},
+"Vanessa": {
+"fight": "R",
+"job": "K",
+"win": "H",
+"time": "M",
+"fun": ""
+},
+"Void Knight": {
+"fight": "M",
+"job": "K",
+"win": "HT",
+"time": "L",
+"fun": "S"
+},
+"Void Regent": {
+"fight": "XM",
+"job": "K",
+"win": "TH",
+"time": "M",
+"fun": "F"
+},
+"Vulcan": {
+"fight": "R",
+"job": "D",
+"win": "CH",
+"time": "M",
+"fun": "G"
+},
+"Warden": {
+"fight": "M",
+"job": "B",
+"win": "T",
+"time": "M",
+"fun": ""
+},
+"Warrior": {
+"fight": "M",
+"job": "K",
+"win": "T",
+"time": "M",
+"fun": "S"
+},
+"Whim": {
+"fight": "R",
+"job": "K",
+"win": "H",
+"time": "M",
+"fun": "S"
+},
+"Whisper": {
+"fight": "SR",
+"job": "K",
+"win": "O",
+"time": "M",
+"fun": "P"
+},
+"Wren": {
+"fight": "S",
+"job": "L",
+"win": "E",
+"time": "L",
+"fun": "G"
+},
+"Xu'rot": {
+"fight": "X",
+"job": "K",
+"win": "OH",
+"time": "M",
+"fun": "SF"
+},
+"Yamini": {
+"fight": "X",
+"job": "K",
+"win": "O",
+"time": "M",
+"fun": "F"
+},
+"Yeti": {
+"fight": "M",
+"job": "B",
+"win": "H",
+"time": "E",
+"fun": ""
+},
+"Yuzi": {
+"fight": "XM",
+"job": "K",
+"win": "HO",
+"time": "M",
+"fun": "F"
+},
+"Zarrah": {
+"fight": "MX",
+"job": "K",
+"win": "H",
+"time": "M",
+"fun": "F"
+},
+"Zenith": {
+"fight": "S",
+"job": "L",
+"win": "E",
+"time": "L",
+"fun": "G"
+},
+"Zeno": {
+"fight": "R",
+"job": "KD",
+"win": "CH",
+"time": "M",
+"fun": "S"
+},
+"Zephyr": {
+"fight": "XM",
+"job": "K",
+"win": "HO",
+"time": "M",
+"fun": "SF"
+},
+"Zola": {
+"fight": "S",
+"job": "K",
+"win": "TC",
+"time": "M",
+"fun": ""
+}
+}
