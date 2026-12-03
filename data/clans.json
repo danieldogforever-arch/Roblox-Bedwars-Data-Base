@@ -1,6 +1,58 @@
 [
- {"name":"Fairy Clan","tag":"fairy","img":"images/clans/fairy.webp","discord":"https://discord.gg/yJv2FFBx9z",
-  "note":{"kind":"nice","text":"Friendly clan. Mild toxicity is allowed, but they keep it under control."},
-  "reqs":[{"wins":5000,"minRank":"Platinum"},{"wins":3500,"minRank":"Diamond"},{"minRank":"Emerald","bypass":true}],
-  "extra":["No Gold rank or below","Requirements are for Season 17 (5v5) and may change each season"]}
+ {
+  "name": "Fairy Clan",
+  "tag": "fairy",
+  "img": "images/clans/fairy.webp",
+  "discord": "https://discord.gg/yJv2FFBx9z",
+  "note": {
+   "kind": "nice",
+   "text": "Friendly clan. Mild toxicity is allowed, but they keep it under control."
+  },
+  "reqs": [
+   {
+    "wins": 5000,
+    "minRank": "Platinum"
+   },
+   {
+    "wins": 3500,
+    "minRank": "Diamond"
+   },
+   {
+    "minRank": "Emerald",
+    "bypass": true
+   }
+  ],
+  "extra": [
+   "No Gold rank or below",
+   "Requirements are for Season 17 (5v5) and may change each season"
+  ]
+ },
+ {
+  "name": "ASTR Clan",
+  "tag": "ASTR",
+  "img": "images/clans/astr.webp",
+  "discord": "https://discord.gg/bMMAUDdS8G",
+  "note": {
+   "kind": "toxic",
+   "text": "Extremely toxic, unfair moderators, and unwelcoming towards new members."
+  },
+  "reqs": [
+   {
+    "wins": 8000
+   },
+   {
+    "wins": 1000,
+    "minRank": "Platinum",
+    "label": "1k+ wins & Platinum IV+"
+   },
+   {
+    "minRank": "Diamond",
+    "bypass": true
+   }
+  ],
+  "extra": [
+   "8k+ wins works at any rank, even Unranked or Bronze",
+   "Platinum must be Platinum IV or higher (for now)"
+  ]
+ }
 ]
