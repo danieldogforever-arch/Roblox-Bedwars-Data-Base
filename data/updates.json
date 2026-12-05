@@ -39644,5 +39644,88 @@
     ]
    }
   ]
+ },
+ {
+  "date": "2026-12-04",
+  "title": "Winter Crown, Advent Calendar & Frosty Rerelease",
+  "summary": "A new Winter Crown mid-match event, a 25-day Winter Advent Calendar, Frosty rereleased and reworked into a ranged support kit, the end of Ranked Season 17, and 30+ winter maps.",
+  "tags": [
+   "event",
+   "kit",
+   "ranked"
+  ],
+  "newkits": [],
+  "major": true,
+  "secs": [
+   {
+    "h": "King of the Winter Crown (Mid-match Event)",
+    "e": "👑",
+    "items": [
+     "At 4:00 into the match, the Winter Crown crashes into the center of the map frozen in ice. Break it free and claim it to become the Winter King.",
+     "Blizzard aura: applies Freezing stacks to nearby enemies and slows them by 10%.",
+     "At 3 Freezing stacks, enemies become Brittle: your next damaging hit shatters them for bonus damage and heals you for 20 HP.",
+     "Ice Wall: raise a wall to block enemies or lift yourself up.",
+     "Royale Resolve: below 35% health, +15% melee damage.",
+     "Frostbite builds the longer you wear the crown and slowly drains your health. The crown also disables health regeneration, so keep healing by shattering enemies.",
+     "Enemies can always see the Winter King. Defeating the king puts the crown back for someone else."
+    ]
+   },
+   {
+    "h": "Winter Advent Calendar",
+    "e": "🎄",
+    "items": [
+     "25 days of rewards, collectable until January 8th.",
+     "Notable rewards: 10,000 BedCoins, Gingerbread Axe skins, Gingerbread bed skin, Sleigh Conductor Cyber kit skin, and more."
+    ]
+   },
+   {
+    "h": "Frosty Rerelease",
+    "e": "⛄",
+    "items": [
+     "Frosty is back in the shop for 599 Robux, reworked into a ranged support kit.",
+     "New ability Snow Boulder: costs 10 Frosted Snowballs (16s cooldown), grows as it rolls and hits harder the bigger it gets, explodes when it stops or hits an enemy, and drops half the used snowballs for you (10s).",
+     "New Chilled effect: snowball and Snow Boulder hits lower enemy armor by 7% per hit for your whole team, stacking 3 times.",
+     "Frosted Snowballs: buy 4 for 12 iron, slow is 13% per hit stacking to 39% (1.5s), armor penetration 75% → 65%, keep half on death, and they put out fire.",
+     "Legacy owners get a new Chroma Frosty skin."
+    ]
+   },
+   {
+    "h": "Ranked Season 17 Ends",
+    "e": "⚔️",
+    "items": [
+     "1st: ian (@IANTHEPRIME)",
+     "2nd: mxbyeos (@mxbyeos)",
+     "3rd: buniifan57 (@barofssoapie)",
+     "Ranked reward: Victorious Lassy kit skin, handed out once it's finished.",
+     "Ranked Season 18 starts on 12/11/2026 with the Squads queue."
+    ]
+   },
+   {
+    "h": "Free Kits",
+    "e": "🆓",
+    "items": [
+     "Flora",
+     "Nyoka",
+     "Umeko",
+     "Sigrid (Player Level 20, first time free)"
+    ]
+   },
+   {
+    "h": "Map Changes",
+    "e": "🗺️",
+    "items": [
+     "30+ new winter themed and reskinned maps are in rotation."
+    ]
+   },
+   {
+    "h": "Other Changes",
+    "e": "⚖️",
+    "items": [
+     "New kit skin: Aurora Borealis Star Collector Stella (shop)",
+     "New kit skin: Sleigh Conductor Cyber (advent calendar and shop)",
+     "New item skins: Gingerbread Swords (shop and crates), Gingerbread Axes (advent calendar), Gingerbread Pickaxes (shop and crates)"
+    ]
+   }
+  ]
  }
 ]

@@ -9392,21 +9392,46 @@
   "diff": "moderate",
   "hp": "100",
   "desc": "Passively create Frosted Snowballs for free. Frosted Snowballs are faster and larger.",
-  "adv": "Frosty gets a free Frosted Snowball every 3 seconds, and can hold up to 64. Snowballs deal 3 to 5 damage depending on how long you charge them: 3 if you spam them (one every 0.3 seconds), 4 with a 0.4 second charge, and 5 with a 0.5 second charge. Charging doesn't make them faster, but they fly a bit farther. They have 75% armor penetration.\nEvery hit slows the enemy by about 60% for 1 second (from tests). The slow doesn't stack, but each hit resets it, so you can keep an enemy slowed. Snowballs also work with enchants.",
+  "adv": "Frosty was reworked into a ranged support kit on Dec 4, 2026. It throws Frosted Snowballs that slow enemies and weaken their armor for the whole team, and has a new ability, Snow Boulder.\nFrosted Snowballs have 65% armor penetration. Every hit slows the enemy by 13%, stacking up to 39%, for 1.5 seconds, and applies Chilled: 7% less armor for your whole team to hit through, stacking 3 times (21%). You can also buy 4 snowballs for 12 iron in the shop, you keep half your snowballs when you die, and a snowball puts out fire on teammates, yourself or blocks.\nSnow Boulder costs 10 Frosted Snowballs (16 second cooldown). It rolls forward and grows as it rolls, hitting harder the bigger it gets, then explodes when it stops or hits an enemy. The explosion applies Chilled and Frosted, and drops half of the snowballs you used, which only you can see and pick up for 10 seconds.\nDamage numbers below are from before the rework and still need retesting.",
   "items": [
    {
     "name": "Frosted Snowball",
     "img": "images/items/frosted-snowball.png",
-    "note": "Free every 3s, up to 64",
-    "desc": "Deals 3 damage when spammed, 4 with a 0.4 second charge, or 5 with a 0.5 second charge, with 75% armor penetration. Charged snowballs fly a bit farther. Slows the enemy by about 60% for 1 second, and each hit resets the slow. Works with enchants.",
+    "note": "Shop: 4 for 12 iron",
+    "desc": "Deals 3 damage when spammed, 4 with a 0.4 second charge, or 5 with a 0.5 second charge (from before the rework), with 65% armor penetration. Each hit slows by 13% (stacks to 39%, 1.5 seconds) and applies Chilled (7% less armor, stacks 3 times). Buy 4 for 12 iron. Works with enchants.",
     "dmg": 5,
     "dmgText": "3 – 5",
     "cd": 0.5,
     "dpsText": "10"
    }
   ],
-  "abilities": [],
+  "abilities": [
+   {
+    "name": "Snow Boulder",
+    "img": "images/items/frosted-snowball.png",
+    "cd": 16,
+    "note": "Costs 10 Frosted Snowballs",
+    "desc": "Roll a giant snowball that grows as it rolls and hits harder the bigger it gets. It explodes when it stops or hits an enemy, applying Chilled and Frosted, and drops half the snowballs you used (only you can pick them up, for 10 seconds).",
+    "nodps": true
+   }
+  ],
   "history": [
+   {
+    "type": "bal",
+    "date": "Dec 4, 2026",
+    "title": "Rereleased as a ranged support kit",
+    "changes": [
+     "Now sold in the shop for 599 Robux",
+     "New ability: Snow Boulder (10 snowballs, 16s cooldown), grows as it rolls and explodes on impact",
+     "New Chilled effect: 7% armor reduction per hit for your whole team, stacks 3 times",
+     "Frosted Snowballs can be bought in the shop: 4 for 12 iron",
+     "Slow is now 13% per hit, stacking to 39%, lasting 1.5s",
+     "Armor penetration 75% → 65%",
+     "Keep half your snowballs on death (was none)",
+     "Snowballs put out fire on teammates, yourself and blocks",
+     "New Chroma Frosty skin for legacy owners"
+    ]
+   },
    {
     "type": "buff",
     "date": "Dec 12, 2025",
@@ -9439,21 +9464,30 @@
    }
   ],
   "obtain": {
-   "src": "Season 3 Battle Pass",
-   "tier": "40 (free)",
-   "badge": "images/bp/s3.webp",
-   "rent": 2000
+   "src": "Kit Shop",
+   "note": "599 Robux (rereleased Dec 4, 2026). Originally from the Season 3 Battle Pass.",
+   "badge": "images/bp/s3.webp"
   },
   "passives": [
    {
-    "name": "Snowball Maker",
-    "when": "Every 3 seconds",
-    "desc": "Get a free Frosted Snowball, up to 64."
+    "name": "Frosted",
+    "when": "Snowball and Snow Boulder hits",
+    "desc": "Slows the enemy by 13% per hit, stacking up to 39%, for 1.5 seconds."
    },
    {
-    "name": "Chill",
-    "when": "Snowball hits",
-    "desc": "Slows the enemy by about 60% for 1 second. It doesn't stack, but each hit resets it."
+    "name": "Chilled",
+    "when": "Snowball and Snow Boulder hits",
+    "desc": "Lowers the enemy's armor by 7% per hit for your whole team, stacking 3 times (21%)."
+   },
+   {
+    "name": "Keep your snowballs",
+    "when": "Dying",
+    "desc": "You keep half your Frosted Snowballs when you die."
+   },
+   {
+    "name": "Put out fire",
+    "when": "Hitting a burning teammate, yourself or a block",
+    "desc": "A snowball puts out the fire."
    }
   ],
   "tables": [
@@ -9489,13 +9523,13 @@
       "20"
      ]
     ],
-    "note": "75% armor penetration. Every charge level deals the same damage per second, but charging uses fewer snowballs and flies a bit farther."
+    "note": "From before the Dec 4, 2026 rework; still needs retesting. Armor penetration is now 65%."
    }
   ],
   "strategy": [
    {
-    "title": "Keep them slowed",
-    "text": "The slow lasts 1 second, so time your throws to keep the enemy slowed the whole time and deal full charged damage while saving snowballs."
+    "title": "Stack Chilled for your team",
+    "text": "Land 3 snowball hits to get Chilled to 21% so your teammates' hits go through more armor, then keep hitting to refresh the slow stacks."
    },
    {
     "title": "Charge to save snowballs",
@@ -9512,16 +9546,22 @@
     "text": "Build blocks behind you when running from Frosty, or in front of you when chasing it."
    },
    {
-    "title": "Drain its snowballs",
-    "text": "Make it waste its snowballs. Once it runs out, it can only throw one every 3 seconds."
-   },
-   {
     "title": "Use your movement",
     "text": "Snowballs don't ground or Gloop you, so you can still use movement abilities."
+   },
+   {
+    "title": "Dodge the Snow Boulder",
+    "text": "It explodes on contact and grows as it rolls, so move out of its path early or block it."
    }
   ],
   "bal": "sup",
-  "balWhy": "Frosty is pretty good early game since the slow helps you chase enemies, and the damage is okay early with high armor penetration. But there are much better ways to slow enemies, especially kits with area slows, so it's outclassed by other projectile slowers."
+  "balWhy": "Frosty is pretty good early game since the slow helps you chase enemies, and the damage is okay early with high armor penetration. But there are much better ways to slow enemies, especially kits with area slows, so it's outclassed by other projectile slowers.",
+  "skins": [
+   {
+    "name": "OG Chroma Skin",
+    "img": "images/skins/frosty-og-chroma.webp"
+   }
+  ]
  },
  {
   "name": "Gingerbread Man",
