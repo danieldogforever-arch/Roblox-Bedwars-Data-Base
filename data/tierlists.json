@@ -53,6 +53,7 @@
     {
      "label": "A",
      "kits": [
+      "Frosty",
       "Hephaestus",
       "Ares",
       "Bekzat",
@@ -96,7 +97,6 @@
       "Grove",
       "Agni",
       "Arachne",
-      "Frosty",
       "Freiya",
       "Axolotl Amy",
       "Builder",
@@ -153,7 +153,9 @@
      ]
     }
    ],
-   "prev": {}
+   "prev": {
+    "Frosty": "B"
+   }
   },
   {
    "id": "ranked",
@@ -336,12 +338,12 @@
       "Kaida",
       "Lassy",
       "Spirit Catcher",
+      "Frosty",
       "Zarrah",
       "Umeko",
       "Eldertree",
       "Elektra",
       "Milo",
-      "Frosty",
       "Arachne",
       "Terra"
      ]
@@ -407,9 +409,9 @@
       "Zarrah",
       "Marrow",
       "Arachne",
+      "Frosty",
       "Evelynn",
       "Elektra",
-      "Frosty",
       "Lassy",
       "Silas",
       "Kaliyah",
@@ -602,7 +604,8 @@
       "Triton",
       "Xu'rot",
       "Zola",
-      "Zarrah"
+      "Zarrah",
+      "Frosty"
      ]
     },
     {
@@ -613,7 +616,6 @@
       "Beekeeper Beatrix",
       "Bekzat",
       "Fortuna",
-      "Frosty",
       "Gompy",
       "Isabel",
       "Kaliyah",
@@ -641,7 +643,9 @@
      ]
     }
    ],
-   "prev": {}
+   "prev": {
+    "Frosty": "C"
+   }
   },
   {
    "id": "list6",
@@ -694,18 +698,18 @@
      "kits": [
       "Jade",
       "Milo",
+      "Martin",
+      "Frosty",
       "Lucía",
       "Zola",
       "Gingerbread Man",
       "Archer",
       "Sheila",
-      "Martin",
       "Ares",
       "Axolotl Amy",
       "Crypt",
       "Freiya",
       "Infernal Shielder",
-      "Frosty",
       "Melody",
       "Ragnar",
       "Umeko",

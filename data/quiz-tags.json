@@ -245,10 +245,10 @@
 "fun": "S"
 },
 "Frosty": {
-"fight": "R",
-"job": "KD",
+"fight": "RS",
+"job": "K",
 "win": "C",
-"time": "M",
+"time": "E",
 "fun": ""
 },
 "Gingerbread Man": {

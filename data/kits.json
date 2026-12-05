@@ -9382,11 +9382,11 @@
   "img": "images/kits/frosty.webp",
   "cls": "Ranged",
   "tiers": {
-   "casual": "B",
+   "casual": "A",
    "ranked": "B",
    "duels": "S",
    "list4": "S",
-   "list5": "C",
+   "list5": "B",
    "list6": "A"
   },
   "diff": "moderate",
