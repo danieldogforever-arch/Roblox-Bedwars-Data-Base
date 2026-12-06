@@ -116,12 +116,15 @@
         "alt": "Lani"
       },
       {
-        "kit": "Farmer Cletus",
-        "alt": "Taliyah"
+        "kit": "Baker",
+        "alt": "Farmer Cletus"
       }
     ],
     "text": [
-      "This strategy relies on bed breaking and finishing games before late game. Early game, Farmer plants his crops and defends the bed, Conqueror cycles the diamond generators, and Amy and Miner will be in the middle getting emeralds. Conqueror needs his Healing and KB Banners, Amy needs max tools and the Breakspeed Axolotl, and they both need Telepearls. Conqueror pearls first and places his banners, then Amy follows shortly after to bed break. Conqueror tanks the hits, and with Amy's Shield Axolotl and the Heal Banner, she'll have time to bed break without getting knocked away. Repeat this after every team's bed is broken, then wipe them."
+      "This strategy relies on breaking beds and ending games before late game. Baker defends the bed and feeds Miner pies and apples for more loot, Conqueror cycles the diamond generators, and Amy and Miner go to the middle to get emeralds.",
+      "Conqueror needs his Healing and KB Banners, Amy needs max tools and the Breakspeed Axolotl, and both need Telepearls. Conqueror can either place his anti-KB banner down and let Amy pearl in while she's standing on it, or pearl in with Amy to help tank hits. Amy should break a block right before teleporting to activate her ability, which gives her 5 seconds of break speed and anti-knockback.",
+      "Conqueror tanks the hits, and with Amy's Shield Axolotl and the Heal Banner, she has time to break the bed without getting knocked away. Repeat this until every team's bed is broken, then wipe them.",
+      "If a team has a late-game bed defense, Conqueror places his banner down, teleports to their base and rains Siege TNT and TNT on it, then Amy pearls onto the bed after the siege goes off."
     ]
   },
   {
@@ -294,6 +297,32 @@
     ],
     "text": [
       "Ignis will get her bridge, and Umbra will get the hat. Throw the Spirit Bridge at the enemy base, and have Umbra teleport to you before you get off the bridge so you both get the shields. Repeat until you win the game."
+    ]
+  },
+  {
+    "title": "Silas/Sheila Strat",
+    "mode": "Ranked Squads",
+    "kits": [
+      {
+        "kit": "Silas",
+        "alt": "Sheila"
+      },
+      {
+        "kit": "Void Knight",
+        "alt": "Axolotl Amy"
+      },
+      {
+        "kit": "Star Collector Stella",
+        "alt": "Baker"
+      },
+      {
+        "kit": "Farmer Cletus",
+        "alt": "Taliyah"
+      }
+    ],
+    "text": [
+      "Silas and Void Knight go to the middle and the diamond generators (during guards) to build up damage and stacks. Stella cycles stars, with HP as the priority (20 each is your go-to), and Farmer defends the bed and plants melons early for the jugg while they cycle (they'll feed an early melon).",
+      "Silas should farm Forest early game."
     ]
   }
 ]
