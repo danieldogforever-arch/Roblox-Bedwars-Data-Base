@@ -324,5 +324,30 @@
       "Silas and Void Knight go to the middle and the diamond generators (during guards) to build up damage and stacks. Stella cycles stars, with HP as the priority (20 each is your go-to), and Farmer defends the bed and plants melons early for the jugg while they cycle (they'll feed an early melon).",
       "Silas should farm Forest early game."
     ]
+  },
+  {
+    "title": "Triple Heph",
+    "mode": "Ranked Squads",
+    "kits": [
+      {
+        "kit": "Hephaestus",
+        "alt": "Core"
+      },
+      {
+        "kit": "Hephaestus",
+        "alt": "Core"
+      },
+      {
+        "kit": "Hephaestus",
+        "alt": "Core"
+      },
+      {
+        "kit": "Farmer Cletus",
+        "alt": "Taliyah"
+      }
+    ],
+    "text": [
+      "This is a camping strat. All 3 Hephaestus feed the Farmer carrots so he gets Tier 3 as soon as possible. After that, do the same with melons so all 3 get Void Mechs."
+    ]
   }
 ]
