@@ -300,7 +300,7 @@
     ]
   },
   {
-    "title": "Silas/Sheila Strat",
+    "title": "Silas/Sheila Strat 1",
     "mode": "Ranked Squads",
     "kits": [
       {
@@ -326,20 +326,45 @@
     ]
   },
   {
-    "title": "Triple Heph",
+    "title": "Lucía Strat (Squads)",
     "mode": "Ranked Squads",
     "kits": [
       {
-        "kit": "Hephaestus",
-        "alt": "Core"
+        "kit": "Lucía",
+        "alt": "Miner"
       },
       {
-        "kit": "Hephaestus",
-        "alt": "Core"
+        "kit": "Zola",
+        "alt": "Melody"
       },
       {
-        "kit": "Hephaestus",
-        "alt": "Core"
+        "kit": "Whisper",
+        "alt": "Umbra"
+      },
+      {
+        "kit": "Baker",
+        "alt": "Wren"
+      }
+    ],
+    "text": [
+      "Lucía gets stacked up heavily. Break open the piñata at 300 candy for an early crossbow or diamond armor. Once you're stacked with diamond armor, a crossbow, a sword, enchants and Baker's goods, wipe every team. If the game goes late, Baker's apples and Zola should carry you."
+    ]
+  },
+  {
+    "title": "Silas/Sheila Strat 2",
+    "mode": "Ranked Squads",
+    "kits": [
+      {
+        "kit": "Silas",
+        "alt": "Sheila"
+      },
+      {
+        "kit": "Freiya",
+        "alt": "Axolotl Amy"
+      },
+      {
+        "kit": "Noelle",
+        "alt": "Nyoka"
       },
       {
         "kit": "Farmer Cletus",
@@ -347,7 +372,149 @@
       }
     ],
     "text": [
-      "This is a camping strat. All 3 Hephaestus feed the Farmer carrots so he gets Tier 3 as soon as possible. After that, do the same with melons so all 3 get Void Mechs."
+      "Similar to the first strat, but it needs fewer resources. Freiya shreds early game and gets the crown, then later Silas picks it up to get more stacks. Use Noelle for extra healing on the jugg and extra damage for the shredder, or Nyoka for sustain in late game."
+    ]
+  },
+  {
+    "title": "Pyro Strat",
+    "mode": "Ranked Squads",
+    "kits": [
+      {
+        "kit": "Pyro",
+        "alt": "Core"
+      },
+      {
+        "kit": "Silas",
+        "alt": "Axolotl Amy"
+      },
+      {
+        "kit": "Lassy",
+        "alt": "Wren"
+      },
+      {
+        "kit": "Farmer Cletus",
+        "alt": "Taliyah"
+      }
+    ],
+    "text": [
+      "Pyro needs to get his emeralds at 1:10 as soon as possible, otherwise you waste time getting embers. Upgrade Tier 1 Range first, then Fire Damage, and get Tier 2 Range before Brittle if you can. Wipe teams once you have Tier 2–3 upgrades, and get the final Damage upgrade to delete anybody. Use Lassy for early-game embers and stacks, or Wren for more bed defense, cycling and extra shred."
+    ]
+  },
+  {
+    "title": "Cobalt Shield Frenzy",
+    "mode": "Ranked Squads",
+    "kits": [
+      {
+        "kit": "Cobalt",
+        "alt": "Silas"
+      },
+      {
+        "kit": "Alchemist",
+        "alt": "Umbra"
+      },
+      {
+        "kit": "Star Collector Stella",
+        "alt": "Zola"
+      },
+      {
+        "kit": "Farmer Cletus",
+        "alt": "Taliyah"
+      }
+    ],
+    "text": [
+      "Alchemist cycles constantly and makes sure Cobalt always has Shield and Heal potions. Use Sleep potions for guards, and Poison potions once people start getting iron armor. In late game, throw Sleep potions and let Cobalt shred everyone. If needed, Alchemist can sacrifice himself to put everyone in an area to sleep."
+    ]
+  },
+  {
+    "title": "Camp Strat 1",
+    "mode": "Ranked Squads",
+    "kits": [
+      {
+        "kit": "Farmer Cletus",
+        "alt": "Core"
+      },
+      {
+        "kit": "Taliyah",
+        "alt": "Core"
+      },
+      {
+        "kit": "Hephaestus",
+        "alt": "Void Knight"
+      },
+      {
+        "kit": "Zola",
+        "alt": "Nyoka"
+      }
+    ],
+    "text": [
+      "Farmer and Taliyah are core; with them, your whole team gets maxed out quickly. Feed Taliyah iron early, then sell her items high so Farmer can get a ton of crops. After Tier 3, break the carrots when Taliyah has cheap chickens, then sell them high for emeralds. Use Hephaestus and Zola, or Void Knight and Nyoka. You can use any kits you like, but these two are the most recommended."
+    ]
+  },
+  {
+    "title": "Caitlyn Slop",
+    "mode": "Ranked Squads",
+    "kits": [
+      {
+        "kit": "Caitlyn",
+        "alt": "Core"
+      },
+      {
+        "kit": "Silas",
+        "alt": "Axolotl Amy"
+      },
+      {
+        "kit": "Farmer Cletus",
+        "alt": "Taliyah"
+      },
+      {
+        "kit": "Wren",
+        "alt": "Beekeeper Beatrix"
+      }
+    ],
+    "text": [
+      "If you're still stuck in the 5v5 era, use Caitlyn to shred in late game. Buy a bow early, shoot your targets, and let them die to other enemies or your teammates. If you're targeting a bed defender, jump into their base and kill them, even if you know you'll die right after. Use Wren for Poison potions to shred even more. Fire is the recommended enchant on Caitlyn."
+    ]
+  },
+  {
+    "title": "Early Game Bypass",
+    "mode": "Ranked Squads",
+    "kits": [
+      {
+        "kit": "Eldertree",
+        "alt": "Ragnar"
+      },
+      {
+        "kit": "Pirate Davey",
+        "alt": "Death Adder"
+      }
+    ],
+    "text": [
+      "This is a duo-queue strategy, but you can use it in a full queue too. Davey opens up the bed early, and Eldertree breaks it. Then repeat right after for an easy bed and secure RP."
+    ]
+  },
+  {
+    "title": "Critical Shred",
+    "mode": "Ranked Squads",
+    "kits": [
+      {
+        "kit": "Sheep Herder",
+        "alt": "Nyx"
+      },
+      {
+        "kit": "Star Collector Stella",
+        "alt": "Core"
+      },
+      {
+        "kit": "Silas",
+        "alt": "Noelle"
+      },
+      {
+        "kit": "Farmer Cletus",
+        "alt": "Taliyah"
+      }
+    ],
+    "text": [
+      "Focus on Crit Stars and Critical Strike for the main jugg. Once you have 20 Crit Stars and Critical Strike, you have almost a 100% critical strike chance. Use Silas for more sustain and jugging, or Noelle for extra damage and heals for the main damage dealer. (Silas can use Damage form, but only for ranged fights next to the main damage dealer.) This works with any kit, but these two deal the most damage. Hephaestus works well too, but he won't get the full benefit from Vitality Stars."
     ]
   }
 ]
