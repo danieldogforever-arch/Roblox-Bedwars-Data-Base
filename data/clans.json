@@ -56,9 +56,9 @@
   ]
  },
  {
-  "name": "ExExt Clan",
+  "name": "Exploit Exterminators",
   "tag": "ExExt",
-  "img": "",
+  "img": "images/clans/exext.webp",
   "discord": "https://discord.gg/y5FKRrANHn",
   "note": {
    "kind": "nice",
@@ -74,6 +74,29 @@
   "extra": [
    "Complete all 3 Clan War Missions in your first week",
    "Score 26+ points in the tryout"
+  ]
+ },
+ {
+  "name": "Splash Clan",
+  "tag": "splsh",
+  "img": "images/clans/splash.webp",
+  "discord": "",
+  "note": {
+   "kind": "nice",
+   "text": "Chill, less active community. The clan is also home to the YouTuber Splash.",
+   "link": {
+    "href": "https://www.youtube.com/@SplashRoblox",
+    "text": "Splash on YouTube"
+   }
+  },
+  "reqs": [
+   {
+    "wins": 500,
+    "minRank": "Platinum"
+   }
+  ],
+  "extra": [
+   "At least 4k clan contribution every week"
   ]
  }
 ]
