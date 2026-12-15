@@ -25,7 +25,8 @@
   "extra": [
    "No Gold rank or below",
    "Requirements are for Season 17 (5v5) and may change each season"
-  ]
+  ],
+  "steps": false
  },
  {
   "name": "ASTR Clan",
@@ -53,7 +54,8 @@
   "extra": [
    "8k+ wins works at any rank, even Unranked or Bronze",
    "Platinum must be Platinum IV or higher (for now)"
-  ]
+  ],
+  "steps": false
  },
  {
   "name": "Exploit Exterminators",
@@ -74,13 +76,14 @@
   "extra": [
    "Complete all 3 Clan War Missions in your first week",
    "Score 26+ points in the tryout"
-  ]
+  ],
+  "steps": true
  },
  {
   "name": "Splash Clan",
   "tag": "splsh",
   "img": "images/clans/splash.webp",
-  "discord": "",
+  "discord": "https://discord.gg/7vKyAPnkRT",
   "note": {
    "kind": "nice",
    "text": "Chill, less active community. The clan is also home to the YouTuber Splash.",
@@ -97,6 +100,45 @@
   ],
   "extra": [
    "At least 4k clan contribution every week"
-  ]
+  ],
+  "steps": true
+ },
+ {
+  "name": "NWR Clan",
+  "tag": "nwr",
+  "img": "images/clans/nwr.webp",
+  "discord": "https://discord.gg/NgKEedu7cG",
+  "closed": true,
+  "note": {
+   "kind": "mixed",
+   "text": "Good players, but some are toxic. The server also has an anti-cheat mod, so you can report exploiters there."
+  },
+  "reqs": [
+   {
+    "wins": 12000,
+    "minRank": "Platinum"
+   },
+   {
+    "wins": 8000,
+    "minRank": "Diamond"
+   },
+   {
+    "wins": 4000,
+    "minRank": "Emerald"
+   },
+   {
+    "minRank": "Nightmare",
+    "bypass": true
+   },
+   {
+    "wins": 20000,
+    "label": "20k+ wins <small>(any rank, even Unranked)</small>"
+   }
+  ],
+  "extra": [
+   "The clan is closed right now, but players with very high stats can ping in their Discord to join",
+   "Requirements last updated October 2026"
+  ],
+  "steps": true
  }
 ]
