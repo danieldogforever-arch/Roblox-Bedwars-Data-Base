@@ -54,5 +54,26 @@
    "8k+ wins works at any rank, even Unranked or Bronze",
    "Platinum must be Platinum IV or higher (for now)"
   ]
+ },
+ {
+  "name": "ExExt Clan",
+  "tag": "ExExt",
+  "img": "",
+  "discord": "https://discord.gg/y5FKRrANHn",
+  "note": {
+   "kind": "nice",
+   "text": "Fun and active server with a good owner."
+  },
+  "reqs": [
+   {
+    "wins": 1500,
+    "minRank": "Gold",
+    "label": "1.5k+ wins & Gold 1+"
+   }
+  ],
+  "extra": [
+   "Complete all 3 Clan War Missions in your first week",
+   "Score 26+ points in the tryout"
+  ]
  }
 ]
