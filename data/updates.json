@@ -39727,5 +39727,80 @@
     ]
    }
   ]
+ },
+ {
+  "date": "2026-12-11",
+  "title": "Ranked Season 18 & Minigame Mountain",
+  "summary": "Ranked Season 18 starts with Squads (4 teams of 4), Season 17 rewards (Victorious Lassy), Minigame Mountain returns with 3 new minigames, a community 4v4 tournament, and map changes across every mode.",
+  "tags": [
+   "ranked",
+   "event"
+  ],
+  "newkits": [],
+  "major": true,
+  "secs": [
+   {
+    "h": "Ranked Season 18 Begins",
+    "e": "⚔️",
+    "items": [
+     "Ranked Season 18 brings back Squads (4 teams of 4). The season ends on March 5, 2027.",
+     "Kit Drafting: each team gets one kit ban, and teammates must pick different kits.",
+     "Rank Points: your team gains RP for finishing 1st or 2nd and loses RP for 3rd or 4th. Your first 5 matches are protected from RP loss.",
+     "Anti-Teaming: if multiple teams attack your base while your bed is still up, defenders get a shield and deal bonus damage.",
+     "King of the Winter Crown is enabled in this queue for the rest of the event."
+    ]
+   },
+   {
+    "h": "Season 17 Ranked Rewards",
+    "e": "🏆",
+    "items": [
+     "Players who reached Gold or higher get the Victorious Lassy kit skin. Higher ranks get a version that matches their rank, plus the versions for the ranks below.",
+     "Rewards: Victorious Lassy, and the title of the rank you reached."
+    ]
+   },
+   {
+    "h": "Minigame Mountain Queue",
+    "e": "🏔️",
+    "items": [
+     "Minigame Mountain is back with 3 new minigames. As a team of 4, compete in minigames to reach the summit, then defeat Adetunde for rewards.",
+     "Rewards: Adetunde kit, Gift-Wrapped Snowboard lobby gadget, game badge, achievement, and BedCoins for playing and winning multiple times.",
+     "Minigames: Snowball Dodgeball returns, plus Knockback Arena and Laser Survival."
+    ]
+   },
+   {
+    "h": "Free Kits",
+    "e": "🆓",
+    "items": [
+     "Gingerbread Man",
+     "Freiya",
+     "Yeti",
+     "Krystal (Player Level 20)"
+    ]
+   },
+   {
+    "h": "Community 4v4 Tournament",
+    "e": "🏆",
+    "items": [
+     "Thyst is hosting a 4v4 BedWars tournament from December 30 to January 1. The winning team gets 100,000 Robux. Check Thyst's YouTube announcement for how to join."
+    ]
+   },
+   {
+    "h": "Map Changes",
+    "e": "🗺️",
+    "items": [
+     "Solos/Doubles: Volcano V2, Swamp V2, Forest Revamp, Atlantic Temple Revamp",
+     "Squads: many maps made smaller, holes added to the middle on Forest",
+     "16v16: Wind Tunnels activated on Sanctuary, Pagoda revamped",
+     "Duels: Swamp V2, Frost Valley"
+    ]
+   },
+   {
+    "h": "Other Changes",
+    "e": "⚡",
+    "items": [
+     "Santa's release is delayed to next week."
+    ]
+   }
+  ]
  }
 ]
