@@ -4,11 +4,12 @@
   "img": "images/kits/abaddon.webp",
   "cls": "Fighter",
   "tiers": {
+   "list7": "A",
    "casual": "A",
-   "ranked": "A",
    "list4": "B",
    "list5": "B",
-   "list6": "B"
+   "list6": "B",
+   "ranked": "A"
   },
   "diff": "easy",
   "hp": "100",
@@ -144,11 +145,12 @@
   "img": "images/kits/adetunde.webp",
   "cls": "Fighter",
   "tiers": {
+   "list7": "A",
    "casual": "S",
-   "ranked": "A",
    "list4": "B",
    "list5": "A",
-   "list6": "S"
+   "list6": "S",
+   "ranked": "A"
   },
   "diff": "hard",
   "hp": "100",
@@ -490,11 +492,12 @@
   "img": "images/kits/aery.webp",
   "cls": "Fighter",
   "tiers": {
+   "list7": "B",
    "casual": "S",
-   "ranked": "B",
    "list4": "A",
    "list5": "S",
-   "list6": "OP"
+   "list6": "OP",
+   "ranked": "B"
   },
   "diff": "hard",
   "hp": "90",
@@ -732,12 +735,13 @@
   "img": "images/kits/agni.webp",
   "cls": "Fighter",
   "tiers": {
+   "list7": "C",
    "casual": "B",
-   "ranked": "C",
    "duels": "A",
    "list4": "A",
    "list5": "B",
-   "list6": "B"
+   "list6": "B",
+   "ranked": "C"
   },
   "diff": "easy",
   "hp": "100",
@@ -878,12 +882,13 @@
   "img": "images/kits/alchemist.webp",
   "cls": "Support",
   "tiers": {
+   "list7": "S",
    "casual": "S",
-   "ranked": "S",
    "duels": "A",
    "list4": "A",
    "list5": "A",
-   "list6": "B"
+   "list6": "B",
+   "ranked": "S"
   },
   "diff": "extreme",
   "hp": "100",
@@ -1083,12 +1088,13 @@
   "img": "images/kits/arachne.webp",
   "cls": "Movement",
   "tiers": {
+   "list7": "C",
    "casual": "B",
-   "ranked": "C",
    "duels": "S",
    "list4": "S",
    "list5": "B",
-   "list6": "B"
+   "list6": "B",
+   "ranked": "C"
   },
   "diff": "easy",
   "hp": "100",
@@ -1199,10 +1205,11 @@
   "img": "images/kits/archer.webp",
   "cls": "Ranged",
   "tiers": {
+   "list7": "B",
    "casual": "C",
-   "ranked": "C",
    "list5": "B",
-   "list6": "A"
+   "list6": "A",
+   "ranked": "C"
   },
   "diff": "hard",
   "hp": "100",
@@ -1415,12 +1422,13 @@
   "img": "images/kits/ares.webp",
   "cls": "Ranged",
   "tiers": {
+   "list7": "A",
    "casual": "A",
-   "ranked": "A",
    "duels": "A",
    "list4": "A",
    "list5": "S",
-   "list6": "A"
+   "list6": "A",
+   "ranked": "A"
   },
   "diff": "hard",
   "hp": "100",
@@ -1609,11 +1617,12 @@
   "img": "images/kits/axolotl-amy.webp",
   "cls": "Support",
   "tiers": {
+   "list7": "S",
    "casual": "B",
-   "ranked": "S",
    "list4": "B",
    "list5": "S",
-   "list6": "A"
+   "list6": "A",
+   "ranked": "S"
   },
   "diff": "easy",
   "hp": "100",
@@ -1820,10 +1829,11 @@
   "img": "images/kits/baker.webp",
   "cls": "Support",
   "tiers": {
+   "list7": "S",
    "casual": "S",
-   "ranked": "S",
    "list5": "B",
-   "list6": "S"
+   "list6": "S",
+   "ranked": "S"
   },
   "diff": "easy",
   "hp": "100",
@@ -2026,11 +2036,12 @@
   "img": "images/kits/barbarian.webp",
   "cls": "Fighter",
   "tiers": {
+   "list7": "B",
    "casual": "S",
-   "ranked": "B",
    "list4": "A",
    "list5": "S",
-   "list6": "OP"
+   "list6": "OP",
+   "ranked": "B"
   },
   "diff": "hard",
   "hp": "100",
@@ -2257,10 +2268,11 @@
   "img": "images/kits/beekeeper-beatrix.webp",
   "cls": "Economy",
   "tiers": {
+   "list7": "S",
    "casual": "C",
-   "ranked": "S",
    "list5": "C",
-   "list6": "C"
+   "list6": "C",
+   "ranked": "S"
   },
   "diff": "moderate",
   "hp": "100",
@@ -2632,11 +2644,12 @@
   "img": "images/kits/bekzat.webp",
   "cls": "Ranged",
   "tiers": {
+   "list7": "A",
    "casual": "A",
-   "ranked": "A",
    "list4": "S",
    "list5": "C",
-   "list6": "B"
+   "list6": "B",
+   "ranked": "A"
   },
   "diff": "moderate",
   "hp": "100",
@@ -2829,11 +2842,12 @@
   "img": "images/kits/bounty-hunter.webp",
   "cls": "Economy",
   "tiers": {
+   "list7": "A",
    "casual": "S",
-   "ranked": "A",
    "duels": "S",
    "list5": "F",
-   "list6": "S"
+   "list6": "S",
+   "ranked": "A"
   },
   "diff": "moderate",
   "hp": "100",
@@ -3084,11 +3098,12 @@
   "img": "images/kits/builder.webp",
   "cls": "Defender",
   "tiers": {
+   "list7": "A",
    "casual": "B",
-   "ranked": "B",
    "duels": "A",
    "list5": "A",
-   "list6": "C"
+   "list6": "C",
+   "ranked": "B"
   },
   "diff": "easy",
   "hp": "100",
@@ -3324,10 +3339,11 @@
   "img": "images/kits/caitlyn.webp",
   "cls": "Fighter",
   "tiers": {
+   "list7": "C",
    "casual": "C",
-   "ranked": "S",
    "list5": "F",
-   "list6": "C"
+   "list6": "C",
+   "ranked": "S"
   },
   "diff": "hard",
   "hp": "100",
@@ -3595,12 +3611,13 @@
   "img": "images/kits/cobalt.webp",
   "cls": "Tank",
   "tiers": {
+   "list7": "A",
    "casual": "S",
-   "ranked": "S",
    "duels": "S",
    "list4": "S",
    "list5": "S",
-   "list6": "S"
+   "list6": "S",
+   "ranked": "S"
   },
   "diff": "easy",
   "hp": "100",
@@ -3767,11 +3784,12 @@
   "img": "images/kits/cogsworth.webp",
   "cls": "Economy",
   "tiers": {
+   "list7": "A",
    "casual": "A",
-   "ranked": "A",
    "list4": "B",
    "list5": "A",
-   "list6": "B"
+   "list6": "B",
+   "ranked": "A"
   },
   "diff": "easy",
   "hp": "100",
@@ -4033,10 +4051,11 @@
   "img": "images/kits/conqueror.webp",
   "cls": "Support",
   "tiers": {
+   "list7": "S",
    "casual": "C",
-   "ranked": "B",
    "list5": "A",
-   "list6": "C"
+   "list6": "C",
+   "ranked": "B"
   },
   "diff": "easy",
   "hp": "100",
@@ -4297,11 +4316,12 @@
   "img": "images/kits/crocowolf.webp",
   "cls": "Fighter",
   "tiers": {
+   "list7": "A",
    "casual": "A",
-   "ranked": "A",
    "list4": "A",
    "list5": "A",
-   "list6": "S"
+   "list6": "S",
+   "ranked": "A"
   },
   "diff": "moderate",
   "hp": "100",
@@ -4536,11 +4556,12 @@
   "img": "images/kits/crypt.webp",
   "cls": "Fighter",
   "tiers": {
+   "list7": "C",
    "casual": "A",
-   "ranked": "C",
    "list4": "B",
    "list5": "OP",
-   "list6": "A"
+   "list6": "A",
+   "ranked": "C"
   },
   "diff": "easy",
   "hp": "100",
@@ -4835,10 +4856,11 @@
   "img": "images/kits/cyber.webp",
   "cls": "Economy",
   "tiers": {
+   "list7": "C",
    "casual": "A",
-   "ranked": "C",
    "list5": "B",
-   "list6": "C"
+   "list6": "C",
+   "ranked": "C"
   },
   "diff": "easy",
   "hp": "100",
@@ -5057,12 +5079,13 @@
   "img": "images/kits/death-adder.webp",
   "cls": "Destroyer",
   "tiers": {
+   "list7": "A",
    "casual": "B",
-   "ranked": "A",
    "duels": "A",
    "list4": "B",
    "list5": "A",
-   "list6": "C"
+   "list6": "C",
+   "ranked": "A"
   },
   "diff": "moderate",
   "hp": "100",
@@ -5311,10 +5334,11 @@
   "img": "images/kits/dino-tamer-dom.webp",
   "cls": "Destroyer",
   "tiers": {
+   "list7": "B",
    "casual": "C",
-   "ranked": "C",
    "list5": "B",
-   "list6": "C"
+   "list6": "C",
+   "ranked": "C"
   },
   "diff": "easy",
   "hp": "100",
@@ -5562,12 +5586,13 @@
   "img": "images/kits/drill.webp",
   "cls": "Economy",
   "tiers": {
+   "list7": "C",
    "casual": "A",
-   "ranked": "B",
    "duels": "A",
    "list4": "B",
    "list5": "A",
-   "list6": "C"
+   "list6": "C",
+   "ranked": "B"
   },
   "diff": "easy",
   "hp": "100",
@@ -5857,12 +5882,13 @@
   "img": "images/kits/eldertree.webp",
   "cls": "Tank",
   "tiers": {
+   "list7": "OP",
    "casual": "A",
-   "ranked": "OP",
    "duels": "S",
    "list4": "S",
    "list5": "B",
-   "list6": "B"
+   "list6": "B",
+   "ranked": "OP"
   },
   "diff": "easy",
   "hp": "100",
@@ -6264,11 +6290,12 @@
   "img": "images/kits/eldric.webp",
   "cls": "Fighter",
   "tiers": {
+   "list7": "B",
    "casual": "OP",
-   "ranked": "C",
    "list4": "A",
    "list5": "A",
-   "list6": "S"
+   "list6": "S",
+   "ranked": "C"
   },
   "diff": "hard",
   "hp": "100",
@@ -6683,12 +6710,13 @@
   "img": "images/kits/elektra.webp",
   "cls": "Movement",
   "tiers": {
+   "list7": "B",
    "casual": "B",
-   "ranked": "B",
    "duels": "S",
    "list4": "S",
    "list5": "B",
-   "list6": "B"
+   "list6": "B",
+   "ranked": "B"
   },
   "diff": "moderate",
   "hp": "100",
@@ -6951,10 +6979,11 @@
   "img": "images/kits/ember.webp",
   "cls": "Fighter",
   "tiers": {
+   "list7": "C",
    "casual": "C",
-   "ranked": "F",
    "list5": "B",
-   "list6": "C"
+   "list6": "C",
+   "ranked": "F"
   },
   "diff": "hard",
   "hp": "100",
@@ -7241,12 +7270,13 @@
   "img": "images/kits/evelynn.webp",
   "cls": "Fighter",
   "tiers": {
+   "list7": "B",
    "casual": "S",
-   "ranked": "B",
    "duels": "A",
    "list4": "S",
    "list5": "B",
-   "list6": "S"
+   "list6": "S",
+   "ranked": "B"
   },
   "diff": "easy",
   "hp": "100",
@@ -7455,10 +7485,11 @@
   "img": "images/kits/farmer-cletus.webp",
   "cls": "Economy",
   "tiers": {
+   "list7": "OP",
    "casual": "S",
-   "ranked": "F",
    "list5": "A",
-   "list6": "B"
+   "list6": "B",
+   "ranked": "F"
   },
   "diff": "moderate",
   "hp": "100",
@@ -7851,10 +7882,11 @@
   "img": "images/kits/fisherman.webp",
   "cls": "Economy",
   "tiers": {
+   "list7": "B",
    "casual": "S",
-   "ranked": "S",
    "list5": "A",
-   "list6": "B"
+   "list6": "B",
+   "ranked": "S"
   },
   "diff": "easy",
   "hp": "100",
@@ -8470,12 +8502,13 @@
   "img": "images/kits/flora.webp",
   "cls": "Movement",
   "tiers": {
+   "list7": "A",
    "casual": "A",
-   "ranked": "A",
    "duels": "S",
    "list4": "OP",
    "list5": "A",
-   "list6": "B"
+   "list6": "B",
+   "ranked": "A"
   },
   "diff": "hard",
   "hp": "100",
@@ -8670,11 +8703,12 @@
   "img": "images/kits/fortuna.webp",
   "cls": "Fighter",
   "tiers": {
+   "list7": "B",
    "casual": "A",
-   "ranked": "A",
    "list4": "A",
    "list5": "C",
-   "list6": "S"
+   "list6": "S",
+   "ranked": "A"
   },
   "diff": "moderate",
   "hp": "100",
@@ -9109,11 +9143,12 @@
   "img": "images/kits/freiya.webp",
   "cls": "Fighter",
   "tiers": {
+   "list7": "S",
    "casual": "B",
-   "ranked": "A",
    "list4": "B",
    "list5": "C",
-   "list6": "A"
+   "list6": "A",
+   "ranked": "A"
   },
   "diff": "hard",
   "hp": "100",
@@ -9382,12 +9417,13 @@
   "img": "images/kits/frosty.webp",
   "cls": "Ranged",
   "tiers": {
+   "list7": "B",
    "casual": "A",
-   "ranked": "B",
    "duels": "S",
    "list4": "S",
    "list5": "B",
-   "list6": "A"
+   "list6": "A",
+   "ranked": "B"
   },
   "diff": "moderate",
   "hp": "100",
@@ -9575,12 +9611,13 @@
   "img": "images/kits/gingerbread-man.webp",
   "cls": "Support",
   "tiers": {
+   "list7": "A",
    "casual": "A",
-   "ranked": "A",
    "duels": "A",
    "list4": "A",
    "list5": "S",
-   "list6": "A"
+   "list6": "A",
+   "ranked": "A"
   },
   "diff": "hard",
   "hp": "100",
@@ -9707,11 +9744,12 @@
   "img": "images/kits/gompy.webp",
   "cls": "Ranged",
   "tiers": {
+   "list7": "C",
    "casual": "C",
-   "ranked": "C",
    "list4": "B",
    "list5": "C",
-   "list6": "C"
+   "list6": "C",
+   "ranked": "C"
   },
   "diff": "moderate",
   "hp": "100",
@@ -9916,10 +9954,11 @@
   "img": "images/kits/gregory.webp",
   "cls": "Fighter",
   "tiers": {
+   "list7": "F",
    "casual": "C",
-   "ranked": "C",
    "list5": "F",
-   "list6": "F"
+   "list6": "F",
+   "ranked": "C"
   },
   "diff": "moderate",
   "hp": "100",
@@ -10074,11 +10113,12 @@
   "img": "images/kits/grim-reaper.webp",
   "cls": "Fighter",
   "tiers": {
+   "list7": "C",
    "casual": "S",
-   "ranked": "C",
    "list4": "A",
    "list5": "A",
-   "list6": "OP"
+   "list6": "OP",
+   "ranked": "C"
   },
   "diff": "easy",
   "hp": "100",
@@ -10269,10 +10309,11 @@
   "img": "images/kits/grove.webp",
   "cls": "Economy",
   "tiers": {
+   "list7": "A",
    "casual": "B",
-   "ranked": "C",
    "list5": "S",
-   "list6": "C"
+   "list6": "C",
+   "ranked": "C"
   },
   "diff": "moderate",
   "hp": "100",
@@ -10659,11 +10700,12 @@
   "img": "images/kits/hannah.webp",
   "cls": "Fighter",
   "tiers": {
+   "list7": "B",
    "casual": "S",
-   "ranked": "A",
    "list4": "A",
    "list5": "S",
-   "list6": "OP"
+   "list6": "OP",
+   "ranked": "A"
   },
   "diff": "easy",
   "hp": "90",
@@ -10793,12 +10835,13 @@
   "img": "images/kits/hephaestus.webp",
   "cls": "Tank",
   "tiers": {
+   "list7": "S",
    "casual": "A",
-   "ranked": "S",
    "duels": "OP",
    "list4": "OP",
    "list5": "S",
-   "list6": "B"
+   "list6": "B",
+   "ranked": "S"
   },
   "diff": "moderate",
   "hp": "30",
@@ -11198,11 +11241,12 @@
   "img": "images/kits/ignis.webp",
   "cls": "Support",
   "tiers": {
+   "list7": "C",
    "casual": "C",
-   "ranked": "C",
    "list4": "B",
    "list5": "B",
-   "list6": "C"
+   "list6": "C",
+   "ranked": "C"
   },
   "diff": "easy",
   "hp": "100",
@@ -11389,12 +11433,13 @@
   "img": "images/kits/infernal-shielder.webp",
   "cls": "Tank",
   "tiers": {
+   "list7": "S",
    "casual": "C",
-   "ranked": "A",
    "duels": "A",
    "list4": "A",
    "list5": "A",
-   "list6": "A"
+   "list6": "A",
+   "ranked": "A"
   },
   "diff": "easy",
   "hp": "100",
@@ -11648,10 +11693,11 @@
   "img": "images/kits/isabel.webp",
   "cls": "Fighter",
   "tiers": {
+   "list7": "F",
    "casual": "F",
-   "ranked": "F",
    "list5": "C",
-   "list6": "F"
+   "list6": "F",
+   "ranked": "F"
   },
   "diff": "easy",
   "hp": "100",
@@ -11767,12 +11813,13 @@
   "img": "images/kits/jack.webp",
   "cls": "Ranged",
   "tiers": {
+   "list7": "A",
    "casual": "S",
-   "ranked": "S",
    "duels": "A",
    "list4": "B",
    "list5": "A",
-   "list6": "B"
+   "list6": "B",
+   "ranked": "S"
   },
   "diff": "easy",
   "hp": "100",
@@ -12007,11 +12054,12 @@
   "img": "images/kits/jade.webp",
   "cls": "Movement",
   "tiers": {
+   "list7": "A",
    "casual": "S",
-   "ranked": "A",
    "list4": "A",
    "list5": "OP",
-   "list6": "A"
+   "list6": "A",
+   "ranked": "A"
   },
   "diff": "moderate",
   "hp": "100",
@@ -12314,12 +12362,13 @@
   "img": "images/kits/kaida.webp",
   "cls": "Fighter",
   "tiers": {
+   "list7": "C",
    "casual": "B",
-   "ranked": "B",
    "duels": "S",
    "list4": "A",
    "list5": "A",
-   "list6": "C"
+   "list6": "C",
+   "ranked": "B"
   },
   "diff": "extreme",
   "hp": "100",
@@ -12738,12 +12787,13 @@
   "img": "images/kits/kaliyah.webp",
   "cls": "Fighter",
   "tiers": {
+   "list7": "B",
    "casual": "A",
-   "ranked": "B",
    "duels": "A",
    "list4": "S",
    "list5": "C",
-   "list6": "B"
+   "list6": "B",
+   "ranked": "B"
   },
   "diff": "easy",
   "hp": "100",
@@ -12997,12 +13047,13 @@
   "img": "images/kits/krystal.webp",
   "cls": "Movement",
   "tiers": {
+   "list7": "S",
    "casual": "B",
-   "ranked": "S",
    "duels": "A",
    "list4": "A",
    "list5": "B",
-   "list6": "A"
+   "list6": "A",
+   "ranked": "S"
   },
   "diff": "moderate",
   "hp": "100",
@@ -13187,10 +13238,11 @@
   "img": "images/kits/lani.webp",
   "cls": "Support",
   "tiers": {
+   "list7": "B",
    "casual": "C",
-   "ranked": "C",
    "list5": "A",
-   "list6": "C"
+   "list6": "C",
+   "ranked": "C"
   },
   "diff": "easy",
   "hp": "100",
@@ -13321,12 +13373,13 @@
   "img": "images/kits/lassy.webp",
   "cls": "Fighter",
   "tiers": {
+   "list7": "S",
    "casual": "A",
-   "ranked": "OP",
    "duels": "S",
    "list4": "S",
    "list5": "B",
-   "list6": "S"
+   "list6": "S",
+   "ranked": "OP"
   },
   "diff": "moderate",
   "hp": "100",
@@ -13465,12 +13518,13 @@
   "img": "images/kits/lian.webp",
   "cls": "Fighter",
   "tiers": {
+   "list7": "C",
    "casual": "C",
-   "ranked": "C",
    "duels": "A",
    "list4": "A",
    "list5": "B",
-   "list6": "B"
+   "list6": "B",
+   "ranked": "C"
   },
   "diff": "moderate",
   "hp": "100",
@@ -13615,11 +13669,12 @@
   "img": "images/kits/lucia.webp",
   "cls": "Economy",
   "tiers": {
+   "list7": "S",
    "casual": "B",
-   "ranked": "B",
    "list4": "B",
    "list5": "A",
-   "list6": "A"
+   "list6": "A",
+   "ranked": "B"
   },
   "diff": "moderate",
   "hp": "100",
@@ -13953,10 +14008,11 @@
   "img": "images/kits/lumen.webp",
   "cls": "Fighter",
   "tiers": {
+   "list7": "B",
    "casual": "S",
-   "ranked": "C",
    "list5": "B",
-   "list6": "B"
+   "list6": "B",
+   "ranked": "C"
   },
   "diff": "moderate",
   "hp": "100",
@@ -14185,10 +14241,11 @@
   "img": "images/kits/lyla.webp",
   "cls": "Ranged",
   "tiers": {
+   "list7": "A",
    "casual": "B",
-   "ranked": "B",
    "list5": "B",
-   "list6": "C"
+   "list6": "C",
+   "ranked": "B"
   },
   "diff": "moderate",
   "hp": "100",
@@ -14400,10 +14457,11 @@
   "img": "images/kits/marcel.webp",
   "cls": "Defender",
   "tiers": {
+   "list7": "C",
    "casual": "B",
-   "ranked": "C",
    "list5": "C",
-   "list6": "C"
+   "list6": "C",
+   "ranked": "C"
   },
   "diff": "easy",
   "hp": "100",
@@ -14521,11 +14579,12 @@
   "img": "images/kits/marina.webp",
   "cls": "Defender",
   "tiers": {
+   "list7": "C",
    "casual": "C",
-   "ranked": "C",
    "list4": "B",
    "list5": "C",
-   "list6": "C"
+   "list6": "C",
+   "ranked": "C"
   },
   "diff": "easy",
   "hp": "100",
@@ -14741,12 +14800,13 @@
   "img": "images/kits/marrow.webp",
   "cls": "Miscellaneous",
   "tiers": {
+   "list7": "A",
    "casual": "B",
-   "ranked": "B",
    "duels": "S",
    "list4": "S",
    "list5": "B",
-   "list6": "S"
+   "list6": "S",
+   "ranked": "B"
   },
   "diff": "easy",
   "hp": "100",
@@ -14887,10 +14947,11 @@
   "img": "images/kits/martin.webp",
   "cls": "Tank",
   "tiers": {
+   "list7": "A",
    "casual": "B",
-   "ranked": "B",
    "list5": "S",
-   "list6": "A"
+   "list6": "A",
+   "ranked": "B"
   },
   "diff": "moderate",
   "hp": "100",
@@ -15082,12 +15143,13 @@
   "img": "images/kits/melody.webp",
   "cls": "Support",
   "tiers": {
+   "list7": "B",
    "casual": "S",
-   "ranked": "A",
    "duels": "A",
    "list4": "B",
    "list5": "B",
-   "list6": "A"
+   "list6": "A",
+   "ranked": "A"
   },
   "diff": "easy",
   "hp": "100",
@@ -15325,12 +15387,13 @@
   "img": "images/kits/merchant-marco.webp",
   "cls": "Economy",
   "tiers": {
+   "list7": "B",
    "casual": "B",
-   "ranked": "B",
    "duels": "A",
    "list4": "A",
    "list5": "S",
-   "list6": "C"
+   "list6": "C",
+   "ranked": "B"
   },
   "diff": "easy",
   "hp": "100",
@@ -15500,10 +15563,11 @@
   "img": "images/kits/metal-detector.webp",
   "cls": "Economy",
   "tiers": {
+   "list7": "C",
    "casual": "C",
-   "ranked": "A",
    "list5": "F",
-   "list6": "F"
+   "list6": "F",
+   "ranked": "A"
   },
   "diff": "moderate",
   "hp": "100",
@@ -15800,12 +15864,13 @@
   "img": "images/kits/milo.webp",
   "cls": "Economy",
   "tiers": {
+   "list7": "S",
    "casual": "S",
-   "ranked": "S",
    "duels": "S",
    "list4": "A",
    "list5": "A",
-   "list6": "A"
+   "list6": "A",
+   "ranked": "S"
   },
   "diff": "easy",
   "hp": "100",
@@ -16020,11 +16085,12 @@
   "img": "images/kits/miner.webp",
   "cls": "Economy",
   "tiers": {
+   "list7": "S",
    "casual": "OP",
-   "ranked": "S",
    "list4": "A",
    "list5": "S",
-   "list6": "OP"
+   "list6": "OP",
+   "ranked": "S"
   },
   "diff": "easy",
   "hp": "100",
@@ -16278,10 +16344,11 @@
   "img": "images/kits/nahla.webp",
   "cls": "Support",
   "tiers": {
+   "list7": "S",
    "casual": "S",
-   "ranked": "S",
    "list5": "A",
-   "list6": "C"
+   "list6": "C",
+   "ranked": "S"
   },
   "diff": "moderate",
   "hp": "100",
@@ -16507,12 +16574,13 @@
   "img": "images/kits/nazar.webp",
   "cls": "Fighter",
   "tiers": {
+   "list7": "B",
    "casual": "S",
-   "ranked": "S",
    "duels": "S",
    "list4": "OP",
    "list5": "A",
-   "list6": "B"
+   "list6": "B",
+   "ranked": "S"
   },
   "diff": "hard",
   "hp": "100",
@@ -16732,10 +16800,11 @@
   "img": "images/kits/noelle.webp",
   "cls": "Support",
   "tiers": {
+   "list7": "B",
    "casual": "B",
-   "ranked": "A",
    "list5": "C",
-   "list6": "B"
+   "list6": "B",
+   "ranked": "A"
   },
   "diff": "moderate",
   "hp": "100",
@@ -16981,10 +17050,11 @@
   "img": "images/kits/nyoka.webp",
   "cls": "Support",
   "tiers": {
+   "list7": "S",
    "casual": "A",
-   "ranked": "A",
    "list5": "S",
-   "list6": "C"
+   "list6": "C",
+   "ranked": "A"
   },
   "diff": "moderate",
   "hp": "100",
@@ -17254,11 +17324,12 @@
   "img": "images/kits/nyx.webp",
   "cls": "Fighter",
   "tiers": {
+   "list7": "A",
    "casual": "A",
-   "ranked": "A",
    "list4": "A",
    "list5": "A",
-   "list6": "S"
+   "list6": "S",
+   "ranked": "A"
   },
   "diff": "moderate",
   "hp": "100",
@@ -17506,12 +17577,13 @@
   "img": "images/kits/pirate-davey.webp",
   "cls": "Destroyer",
   "tiers": {
+   "list7": "S",
    "casual": "A",
-   "ranked": "OP",
    "duels": "A",
    "list4": "S",
    "list5": "S",
-   "list6": "B"
+   "list6": "B",
+   "ranked": "OP"
   },
   "diff": "extreme",
   "hp": "100",
@@ -17825,10 +17897,11 @@
   "img": "images/kits/pyro.webp",
   "cls": "Fighter",
   "tiers": {
+   "list7": "S",
    "casual": "S",
-   "ranked": "A",
    "list5": "OP",
-   "list6": "B"
+   "list6": "B",
+   "ranked": "A"
   },
   "diff": "hard",
   "hp": "100",
@@ -18104,12 +18177,13 @@
   "img": "images/kits/ragnar.webp",
   "cls": "Destroyer",
   "tiers": {
+   "list7": "C",
    "casual": "B",
-   "ranked": "C",
    "duels": "A",
    "list4": "A",
    "list5": "C",
-   "list6": "A"
+   "list6": "A",
+   "ranked": "C"
   },
   "diff": "easy",
   "hp": "100",
@@ -18322,12 +18396,13 @@
   "img": "images/kits/ramil.webp",
   "cls": "Fighter",
   "tiers": {
+   "list7": "B",
    "casual": "B",
-   "ranked": "A",
    "duels": "A",
    "list4": "A",
    "list5": "A",
-   "list6": "B"
+   "list6": "B",
+   "ranked": "A"
   },
   "diff": "easy",
   "hp": "100",
@@ -18525,11 +18600,12 @@
   "img": "images/kits/raven.webp",
   "cls": "Ranged",
   "tiers": {
+   "list7": "A",
    "casual": "A",
-   "ranked": "A",
    "list4": "B",
    "list5": "S",
-   "list6": "B"
+   "list6": "B",
+   "ranked": "A"
   },
   "diff": "easy",
   "hp": "100",
@@ -18837,10 +18913,11 @@
   "img": "images/kits/santa.webp",
   "cls": "Destroyer",
   "tiers": {
+   "list7": "F",
    "casual": "C",
-   "ranked": "C",
    "list5": "C",
-   "list6": "F"
+   "list6": "F",
+   "ranked": "C"
   },
   "diff": "easy",
   "hp": "100",
@@ -18978,12 +19055,13 @@
   "img": "images/kits/sheep-herder.webp",
   "cls": "Fighter",
   "tiers": {
+   "list7": "S",
    "casual": "A",
-   "ranked": "S",
    "duels": "A",
    "list4": "A",
    "list5": "A",
-   "list6": "OP"
+   "list6": "OP",
+   "ranked": "S"
   },
   "diff": "moderate",
   "hp": "100",
@@ -19137,10 +19215,11 @@
   "img": "images/kits/sheila.webp",
   "cls": "Fighter",
   "tiers": {
+   "list7": "A",
    "casual": "S",
-   "ranked": "B",
    "list5": "B",
-   "list6": "A"
+   "list6": "A",
+   "ranked": "B"
   },
   "diff": "hard",
   "hp": "100",
@@ -19489,12 +19568,13 @@
   "img": "images/kits/sigrid.webp",
   "cls": "Movement",
   "tiers": {
+   "list7": "A",
    "casual": "A",
-   "ranked": "S",
    "duels": "OP",
    "list4": "S",
    "list5": "B",
-   "list6": "B"
+   "list6": "B",
+   "ranked": "S"
   },
   "diff": "moderate",
   "hp": "100",
@@ -19808,12 +19888,13 @@
   "img": "images/kits/silas.webp",
   "cls": "Support",
   "tiers": {
+   "list7": "S",
    "casual": "A",
-   "ranked": "S",
    "duels": "A",
    "list4": "S",
    "list5": "S",
-   "list6": "S"
+   "list6": "S",
+   "ranked": "S"
   },
   "diff": "moderate",
   "hp": "100",
@@ -20069,12 +20150,13 @@
   "img": "images/kits/skoll.webp",
   "cls": "Fighter",
   "tiers": {
+   "list7": "B",
    "casual": "A",
-   "ranked": "B",
    "duels": "A",
    "list4": "S",
    "list5": "C",
-   "list6": "S"
+   "list6": "S",
+   "ranked": "B"
   },
   "diff": "moderate",
   "hp": "100",
@@ -20248,10 +20330,11 @@
   "img": "images/kits/smoke.webp",
   "cls": "Destroyer",
   "tiers": {
+   "list7": "B",
    "casual": "C",
-   "ranked": "C",
    "list5": "C",
-   "list6": "B"
+   "list6": "B",
+   "ranked": "C"
   },
   "diff": "easy",
   "hp": "100",
@@ -20386,11 +20469,12 @@
   "img": "images/kits/sophia.webp",
   "cls": "Miscellaneous",
   "tiers": {
+   "list7": "A",
    "casual": "B",
-   "ranked": "A",
    "list4": "B",
    "list5": "B",
-   "list6": "B"
+   "list6": "B",
+   "ranked": "A"
   },
   "diff": "moderate",
   "hp": "100",
@@ -20675,12 +20759,13 @@
   "img": "images/kits/spirit-catcher.webp",
   "cls": "Ranged",
   "tiers": {
+   "list7": "B",
    "casual": "S",
-   "ranked": "A",
    "duels": "S",
    "list4": "OP",
    "list5": "A",
-   "list6": "S"
+   "list6": "S",
+   "ranked": "A"
   },
   "diff": "easy",
   "hp": "100",
@@ -20947,10 +21032,11 @@
   "img": "images/kits/star-collector-stella.webp",
   "cls": "Support",
   "tiers": {
+   "list7": "S",
    "casual": "B",
-   "ranked": "S",
    "list5": "S",
-   "list6": "C"
+   "list6": "C",
+   "ranked": "S"
   },
   "diff": "moderate",
   "hp": "100",
@@ -21149,10 +21235,11 @@
   "img": "images/kits/styx.webp",
   "cls": "Movement",
   "tiers": {
+   "list7": "C",
    "casual": "B",
-   "ranked": "C",
    "list5": "S",
-   "list6": "B"
+   "list6": "B",
+   "ranked": "C"
   },
   "diff": "easy",
   "hp": "100",
@@ -21354,10 +21441,11 @@
   "img": "images/kits/taliyah.webp",
   "cls": "Economy",
   "tiers": {
+   "list7": "OP",
    "casual": "S",
-   "ranked": "A",
    "list5": "OP",
-   "list6": "A"
+   "list6": "A",
+   "ranked": "A"
   },
   "diff": "moderate",
   "hp": "100",
@@ -21741,12 +21829,13 @@
   "img": "images/kits/terra.webp",
   "cls": "Fighter",
   "tiers": {
+   "list7": "S",
    "casual": "S",
-   "ranked": "S",
    "duels": "S",
    "list4": "OP",
    "list5": "OP",
-   "list6": "S"
+   "list6": "S",
+   "ranked": "S"
   },
   "diff": "hard",
   "hp": "100",
@@ -21995,11 +22084,12 @@
   "img": "images/kits/trapper.webp",
   "cls": "Defender",
   "tiers": {
+   "list7": "B",
    "casual": "B",
-   "ranked": "B",
    "list4": "B",
    "list5": "A",
-   "list6": "C"
+   "list6": "C",
+   "ranked": "B"
   },
   "diff": "hard",
   "hp": "100",
@@ -22257,11 +22347,12 @@
   "img": "images/kits/trinity.webp",
   "cls": "Support",
   "tiers": {
+   "list7": "A",
    "casual": "S",
-   "ranked": "A",
    "list4": "A",
    "list5": "S",
-   "list6": "S"
+   "list6": "S",
+   "ranked": "A"
   },
   "diff": "easy",
   "hp": "100",
@@ -22500,11 +22591,12 @@
   "img": "images/kits/triton.webp",
   "cls": "Movement",
   "tiers": {
+   "list7": "B",
    "casual": "A",
-   "ranked": "A",
    "list4": "A",
    "list5": "B",
-   "list6": "B"
+   "list6": "B",
+   "ranked": "A"
   },
   "diff": "easy",
   "hp": "100",
@@ -22714,11 +22806,12 @@
   "img": "images/kits/trixie.webp",
   "cls": "Fighter",
   "tiers": {
+   "list7": "C",
    "casual": "C",
-   "ranked": "C",
    "list4": "B",
    "list5": "C",
-   "list6": "C"
+   "list6": "C",
+   "ranked": "C"
   },
   "diff": "moderate",
   "hp": "100",
@@ -22842,11 +22935,12 @@
   "img": "images/kits/uma.webp",
   "cls": "Ranged",
   "tiers": {
+   "list7": "A",
    "casual": "B",
-   "ranked": "S",
    "list4": "B",
    "list5": "B",
-   "list6": "B"
+   "list6": "B",
+   "ranked": "S"
   },
   "diff": "moderate",
   "hp": "100",
@@ -23001,11 +23095,12 @@
   "img": "images/kits/umbra.webp",
   "cls": "Support",
   "tiers": {
+   "list7": "B",
    "casual": "B",
-   "ranked": "A",
    "list4": "A",
    "list5": "B",
-   "list6": "A"
+   "list6": "A",
+   "ranked": "A"
   },
   "diff": "easy",
   "hp": "100",
@@ -23234,12 +23329,13 @@
   "img": "images/kits/umeko.webp",
   "cls": "Ranged",
   "tiers": {
+   "list7": "B",
    "casual": "A",
-   "ranked": "A",
    "duels": "S",
    "list4": "S",
    "list5": "A",
-   "list6": "A"
+   "list6": "A",
+   "ranked": "A"
   },
   "diff": "moderate",
   "hp": "100",
@@ -23466,10 +23562,11 @@
   "img": "images/kits/vanessa.webp",
   "cls": "Ranged",
   "tiers": {
+   "list7": "B",
    "casual": "A",
-   "ranked": "B",
    "list5": "A",
-   "list6": "B"
+   "list6": "B",
+   "ranked": "B"
   },
   "diff": "hard",
   "hp": "100",
@@ -23649,10 +23746,11 @@
   "img": "images/kits/void-knight.webp",
   "cls": "Fighter",
   "tiers": {
+   "list7": "A",
    "casual": "S",
-   "ranked": "S",
    "list5": "S",
-   "list6": "OP"
+   "list6": "OP",
+   "ranked": "S"
   },
   "diff": "easy",
   "hp": "90",
@@ -23924,12 +24022,13 @@
   "img": "images/kits/void-regent.webp",
   "cls": "Movement",
   "tiers": {
+   "list7": "A",
    "casual": "A",
-   "ranked": "S",
    "duels": "A",
    "list4": "A",
    "list5": "S",
-   "list6": "S"
+   "list6": "S",
+   "ranked": "S"
   },
   "diff": "moderate",
   "hp": "100",
@@ -24168,11 +24267,12 @@
   "img": "images/kits/vulcan.webp",
   "cls": "Defender",
   "tiers": {
+   "list7": "B",
    "casual": "S",
-   "ranked": "A",
    "list4": "B",
    "list5": "S",
-   "list6": "C"
+   "list6": "C",
+   "ranked": "A"
   },
   "diff": "easy",
   "hp": "100",
@@ -24428,11 +24528,12 @@
   "img": "images/kits/warden.webp",
   "cls": "Destroyer",
   "tiers": {
+   "list7": "C",
    "casual": "C",
-   "ranked": "C",
    "list4": "B",
    "list5": "C",
-   "list6": "A"
+   "list6": "A",
+   "ranked": "C"
   },
   "diff": "easy",
   "hp": "100",
@@ -24617,11 +24718,12 @@
   "img": "images/kits/warrior.webp",
   "cls": "Tank",
   "tiers": {
+   "list7": "A",
    "casual": "A",
-   "ranked": "A",
    "list4": "A",
    "list5": "A",
-   "list6": "S"
+   "list6": "S",
+   "ranked": "A"
   },
   "diff": "moderate",
   "hp": "100",
@@ -24961,12 +25063,13 @@
   "img": "images/kits/whim.webp",
   "cls": "Fighter",
   "tiers": {
+   "list7": "C",
    "casual": "A",
-   "ranked": "S",
    "duels": "A",
    "list4": "A",
    "list5": "C",
-   "list6": "C"
+   "list6": "C",
+   "ranked": "S"
   },
   "diff": "moderate",
   "hp": "100",
@@ -25331,10 +25434,11 @@
   "img": "images/kits/whisper.webp",
   "cls": "Support",
   "tiers": {
+   "list7": "A",
    "casual": "S",
-   "ranked": "S",
    "list5": "A",
-   "list6": "A"
+   "list6": "A",
+   "ranked": "S"
   },
   "diff": "easy",
   "hp": "100",
@@ -25610,10 +25714,11 @@
   "img": "images/kits/wren.webp",
   "cls": "Economy",
   "tiers": {
+   "list7": "A",
    "casual": "A",
-   "ranked": "S",
    "list5": "OP",
-   "list6": "S"
+   "list6": "S",
+   "ranked": "S"
   },
   "diff": "easy",
   "hp": "100",
@@ -25924,11 +26029,12 @@
   "img": "images/kits/xu-rot.webp",
   "cls": "Fighter",
   "tiers": {
+   "list7": "B",
    "casual": "C",
-   "ranked": "B",
    "list4": "B",
    "list5": "B",
-   "list6": "A"
+   "list6": "A",
+   "ranked": "B"
   },
   "diff": "extreme",
   "hp": "100",
@@ -26187,12 +26293,13 @@
   "img": "images/kits/yamini.webp",
   "cls": "Movement",
   "tiers": {
+   "list7": "C",
    "casual": "A",
-   "ranked": "B",
    "duels": "A",
    "list4": "B",
    "list5": "C",
-   "list6": "S"
+   "list6": "S",
+   "ranked": "B"
   },
   "diff": "easy",
   "hp": "100",
@@ -26399,10 +26506,11 @@
   "img": "images/kits/yeti.webp",
   "cls": "Destroyer",
   "tiers": {
+   "list7": "B",
    "casual": "C",
-   "ranked": "B",
    "list5": "C",
-   "list6": "F"
+   "list6": "F",
+   "ranked": "B"
   },
   "diff": "moderate",
   "hp": "100",
@@ -26519,12 +26627,13 @@
   "img": "images/kits/yuzi.webp",
   "cls": "Movement",
   "tiers": {
+   "list7": "C",
    "casual": "A",
-   "ranked": "B",
    "duels": "A",
    "list4": "A",
    "list5": "C",
-   "list6": "B"
+   "list6": "B",
+   "ranked": "B"
   },
   "diff": "easy",
   "hp": "100",
@@ -26852,12 +26961,13 @@
   "img": "images/kits/zarrah.webp",
   "cls": "Fighter",
   "tiers": {
+   "list7": "B",
    "casual": "A",
-   "ranked": "A",
    "duels": "S",
    "list4": "S",
    "list5": "B",
-   "list6": "B"
+   "list6": "B",
+   "ranked": "A"
   },
   "diff": "hard",
   "hp": "100",
@@ -27107,10 +27217,11 @@
   "img": "images/kits/zenith.webp",
   "cls": "Economy",
   "tiers": {
+   "list7": "F",
    "casual": "F",
-   "ranked": "C",
    "list5": "S",
-   "list6": "F"
+   "list6": "F",
+   "ranked": "C"
   },
   "diff": "easy",
   "hp": "100",
@@ -27296,11 +27407,12 @@
   "img": "images/kits/zeno.webp",
   "cls": "Ranged",
   "tiers": {
+   "list7": "S",
    "casual": "A",
-   "ranked": "S",
    "list4": "B",
    "list5": "S",
-   "list6": "C"
+   "list6": "C",
+   "ranked": "S"
   },
   "diff": "easy",
   "hp": "100",
@@ -27622,11 +27734,12 @@
   "img": "images/kits/zephyr.webp",
   "cls": "Movement",
   "tiers": {
+   "list7": "C",
    "casual": "S",
-   "ranked": "C",
    "list4": "B",
    "list5": "A",
-   "list6": "OP"
+   "list6": "OP",
+   "ranked": "C"
   },
   "diff": "hard",
   "hp": "100",
@@ -27818,12 +27931,13 @@
   "img": "images/kits/zola.webp",
   "cls": "Support",
   "tiers": {
+   "list7": "A",
    "casual": "S",
-   "ranked": "S",
    "duels": "A",
    "list4": "A",
    "list5": "B",
-   "list6": "A"
+   "list6": "A",
+   "ranked": "S"
   },
   "diff": "moderate",
   "hp": "100",
