@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ranked Squads Guide · Bedwars User Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0418;--card:#150b38;--muted:#b9aee0;--accent:#a98bff;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:#fff;font:400 1.05rem/1.5 "Jua","Trebuchet MS",system-ui,sans-serif;background:radial-gradient(circle at 15% 30%,rgba(110,60,220,.3),transparent 40%),radial-gradient(circle at 85% 92%,rgba(120,50,230,.28),transparent 45%),radial-gradient(circle,rgba(255,255,255,.4) 1px,transparent 1.6px) 0 0/87px 87px,radial-gradient(circle,rgba(180,156,255,.32) 2px,transparent 2.8px) 37px 51px/131px 131px,var(--bg);background-attachment:fixed;padding-bottom:env(safe-area-inset-bottom,0)}
+
+main{max-width:980px;margin:0 auto;padding:28px 18px 60px}
+h1{font-weight:400;font-size:2rem;margin:0 0 4px}
+.sub{color:var(--muted);margin:0 0 20px}
+.glist{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin:0 0 26px}
+.gcard{display:flex;gap:12px;align-items:center;text-decoration:none;color:#fff;background:rgba(21,11,56,.88);border:2px solid rgba(255,255,255,.85);border-radius:16px;padding:12px 14px}
+.gcard:hover{border-color:var(--accent)}
+.gcard img{width:44px;height:44px;object-fit:contain}
+.gcard b{display:block;font-weight:400;font-size:1.1rem}.gcard small{color:var(--muted)}
+.gcard.soon{opacity:.55;pointer-events:none;border-style:dashed}
+h2.gt{font-weight:400;font-size:1.7rem;margin:10px 0 6px}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.toc a{color:#fff;text-decoration:none;border:2px solid rgba(255,255,255,.3);border-radius:999px;padding:4px 14px;font-size:.92rem}
+.toc a:hover{border-color:#fff}
+section{background:rgba(21,11,56,.88);border:2px solid rgba(255,255,255,.85);border-radius:18px;padding:18px 22px;margin:0 0 16px;overflow-x:auto}
+h3{font-weight:400;font-size:1.35rem;margin:0 0 8px;color:#e3d8ff}
+h4{font-weight:400;font-size:1.08rem;margin:16px 0 6px;color:#e3d8ff}
+p,li{color:#e9e4ff;font-size:.98rem;line-height:1.55}
+ul,ol{padding-left:22px;margin:6px 0}
+.note{color:var(--muted);font-size:.9rem}
+table{border-collapse:collapse;width:100%;margin:6px 0 4px;font-size:.95rem}
+th,td{padding:7px 10px;border-bottom:1px solid rgba(255,255,255,.12);text-align:left;vertical-align:middle}
+th{font-weight:400;color:var(--muted);background:rgba(255,255,255,.05)}
+td.num,th.num{text-align:center}
+td small{color:var(--muted)}
+td.upn{white-space:nowrap}
+td.upn img{width:34px;height:34px;object-fit:contain;vertical-align:middle;margin-right:8px}
+td.upn b{font-weight:400}td.upn small{display:block;margin-left:42px}
+ol.order{counter-reset:o;list-style:none;padding:0}
+ol.order li{counter-increment:o;display:flex;align-items:center;gap:10px;padding:6px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+ol.order li::before{content:counter(o);min-width:28px;height:28px;border-radius:50%;background:var(--accent);color:#150b38;display:grid;place-items:center;font-size:.9rem}
+ol.order img{width:26px;height:26px;object-fit:contain}
+ol.order .c{margin-left:auto;color:var(--muted);white-space:nowrap}
+.tag{font-size:.8rem;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:1px 8px;color:var(--muted)}
+.seg{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
+.seg button{font:inherit;color:#fff;background:transparent;border:2px solid rgba(255,255,255,.3);border-radius:999px;padding:4px 14px;cursor:pointer}
+.seg button.on{background:#fff;color:#150b38;border-color:#fff}
+td.best{color:#9dffb0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:700px){.two{grid-template-columns:1fr}}
+.back{display:inline-flex;align-items:center;gap:6px;color:var(--muted,#cfc6ee);text-decoration:none;font-size:1rem;margin:0 0 8px}.back:hover{color:#fff}
+.gfoot{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;margin:34px 0 0;padding-top:16px;border-top:1px solid rgba(255,255,255,.15)}.gfoot a{color:#fff;text-decoration:none;padding:9px 16px;border:1.5px solid rgba(255,255,255,.35);border-radius:999px}.gfoot a:hover{border-color:#fff}
+h1.gt{font-size:2.2rem;margin:4px 0 8px}
+
+.tabs{display:flex;gap:8px;margin:0 0 18px;flex-wrap:wrap}
+.tabs button{font:inherit;font-size:1.05rem;color:#fff;background:rgba(21,11,56,.88);border:2px solid rgba(255,255,255,.4);border-radius:999px;padding:7px 20px;cursor:pointer}
+.tabs button.on{background:#fff;color:#150b38;border-color:#fff}
+.pane[hidden]{display:none}
+.kits{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 2px}
+.kc{display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:#fff;background:rgba(255,255,255,.06);border:1.5px solid rgba(255,255,255,.3);border-radius:999px;padding:2px 12px 2px 3px;font-size:.9rem}
+.kc:hover{border-color:#fff}
+.kc img{width:26px;height:26px;border-radius:50%;background:#0d0626;object-fit:cover}
+.strats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:8px}
+.st{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:12px 14px}
+.st b{font-weight:400;font-size:1.12rem;color:#fff}
+.st p{margin:4px 0 6px}
+@media(max-width:700px){.strats{grid-template-columns:minmax(0,1fr)}}
+.tl{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:14px 0 4px}
+.tl::before{content:"";position:absolute;left:4%;right:4%;top:17px;height:4px;border-radius:4px;background:linear-gradient(90deg,#7ee08a,#ffd166,#ff8a4c,#ff5a6e)}
+.tp{position:relative;text-align:center}
+.tp .t{display:inline-block;position:relative;background:#fff;color:#150b38;border-radius:999px;padding:4px 12px;font-size:1rem}
+.tp p{margin:8px 0 0;font-size:.9rem;line-height:1.35;color:#e9e4ff}
+@media(max-width:700px){.tl{grid-template-columns:minmax(0,1fr);gap:12px}.tl::before{left:30px;right:auto;top:8px;bottom:8px;width:4px;height:auto;background:linear-gradient(180deg,#7ee08a,#ffd166,#ff8a4c,#ff5a6e)}.tp{display:flex;align-items:center;gap:12px;text-align:left}.tp .t{min-width:62px;text-align:center}.tp p{margin:0}}
+.roles{width:100%}
+.roles td:first-child{white-space:nowrap;color:#fff;width:1%}
+.mist li{margin:3px 0}
+.roles td:first-child b{font-weight:400;font-size:1.1rem}.kc{white-space:nowrap}
+@media(max-width:700px){.roles td{display:block;width:auto!important;padding-left:0;padding-right:0}.roles td:first-child{border:0;padding-bottom:0}}
+.lnk{display:flex;flex-wrap:wrap;gap:8px}
+.lnk a{color:#fff;text-decoration:none;border:1.5px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 14px;font-size:.95rem}
+.lnk a:hover{border-color:#fff}
+</style>
+<link rel="stylesheet" href="css/site.css">
+<!--seo--><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="96x96" href="/images/favicon-96.png"><link rel="apple-touch-icon" href="/images/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="description" content="How to play BedWars Ranked Squads, for full teams and solo queue: strategies, kit bans, the early game timeline, roles, and common mistakes."><link rel="canonical" href="https://bedwarsuserguide.com/guide-ranked-squads.html"><meta property="og:type" content="website"><meta property="og:site_name" content="Bedwars User Guide"><meta property="og:title" content="Ranked Squads Guide · Bedwars User Guide"><meta property="og:description" content="How to play BedWars Ranked Squads, for full teams and solo queue: strategies, kit bans, the early game timeline, roles, and common mistakes."><meta property="og:url" content="https://bedwarsuserguide.com/guide-ranked-squads.html"><meta property="og:image" content="https://bedwarsuserguide.com/images/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#6a3fd0"><!--/seo-->
+</head>
+<body>
+<header class="site-head"><a class="brand" href="index.html"><img src="images/logo.png" alt="" width="96" height="96"><span><b>Bedwars User Guide</b><small>Kits, tiers, damage and more</small></span></a></header>
+<nav class="site-nav" aria-label="Pages"><div class="in"><a href="index.html">Home</a><a href="kit-machine.html">Kit Machine</a><a href="charts.html">Tier Lists</a><a href="metas.html">Metas</a><a href="calculator.html">Damage Calculator</a><a href="guides.html" aria-current="page">Guides</a><a href="randomizer.html">Kit Randomizer</a><a href="clans.html">Clans</a><a href="updates.html">Update Log</a></div></nav>
+<script src="js/music.js" defer></script>
+<main>
+<a class="back" href="guides.html">← All guides</a>
+<h1 class="gt" id="top">Ranked Squads Guide</h1>
+<p class="sub">How to win Ranked Squads, whether you queue with a full team or solo.</p>
+<div class="tabs" role="tablist"><button type="button" data-pane="full" class="on">Full Queue</button><button type="button" data-pane="solo">Solo Queue</button></div>
+
+<div class="pane" id="full">
+<nav class="toc" aria-label="On this page"><a href="#rs-strat">Strategies</a><a href="#rs-ban">Kit banning</a><a href="#rs-tl">Timeline</a><a href="#rs-early">Early game</a><a href="#rs-mid">3:00 to 6:00</a><a href="#rs-late">After 6:00</a><a href="#rs-mist">Common mistakes</a></nav>
+
+<section id="rs-strat"><h3>Pick your strategy before you queue</h3>
+<p>Agree on a strategy with your team before the match starts. They're all viable. The best one is whichever your team plays best.</p>
+<div class="strats">
+<div class="st"><b>Camping</b><p>Kits that just need to be fed by their team to get rich. A very passive playstyle.</p><div class="kits"><a class="kc" href="kit-machine.html#farmer-cletus"><img src="images/kits/farmer-cletus.webp" alt="" loading="lazy">Farmer Cletus</a><a class="kc" href="kit-machine.html#taliyah"><img src="images/kits/taliyah.webp" alt="" loading="lazy">Taliyah</a></div></div>
+<div class="st"><b>Healing</b><p>Focuses on sustain instead of fighting, especially the SIN strat.</p><div class="kits"><a class="kc" href="kit-machine.html#nyoka"><img src="images/kits/nyoka.webp" alt="" loading="lazy">Nyoka</a><a class="kc" href="kit-machine.html#silas"><img src="images/kits/silas.webp" alt="" loading="lazy">Silas</a></div></div>
+<div class="st"><b>Midgame wipe</b><p>Get stacked before 6:00, then break everyone's bed to take 1st or 2nd.</p><div class="kits"><a class="kc" href="kit-machine.html#axolotl-amy"><img src="images/kits/axolotl-amy.webp" alt="" loading="lazy">Axolotl Amy</a><a class="kc" href="kit-machine.html#conqueror"><img src="images/kits/conqueror.webp" alt="" loading="lazy">Conqueror</a></div></div>
+<div class="st"><b>Bypass</b><p>Bypass beds for plating and quick bed breaks to win very fast.</p><div class="kits"><a class="kc" href="kit-machine.html#pirate-davey"><img src="images/kits/pirate-davey.webp" alt="" loading="lazy">Pirate Davey</a></div></div>
+<div class="st"><b>Late game</b><p>Builds up over the entire game. Scaling kits paired with kits that keep them safe and rich.</p><div class="kits"><a class="kc" href="kit-machine.html#sheila"><img src="images/kits/sheila.webp" alt="" loading="lazy">Sheila</a><a class="kc" href="kit-machine.html#silas"><img src="images/kits/silas.webp" alt="" loading="lazy">Silas</a><a class="kc" href="kit-machine.html#infernal-shielder"><img src="images/kits/infernal-shielder.webp" alt="" loading="lazy">Infernal Shielder</a><a class="kc" href="kit-machine.html#farmer-cletus"><img src="images/kits/farmer-cletus.webp" alt="" loading="lazy">Farmer Cletus</a></div></div>
+<div class="st"><b>Gambit</b><p>Cheese strats that get you rich early so you can dominate the lobby.</p><div class="kits"><a class="kc" href="kit-machine.html#luc-a"><img src="images/kits/lucia.webp" alt="" loading="lazy">Lucía</a><a class="kc" href="kit-machine.html#whisper"><img src="images/kits/whisper.webp" alt="" loading="lazy">Whisper</a><a class="kc" href="kit-machine.html#zola"><img src="images/kits/zola.webp" alt="" loading="lazy">Zola</a><a class="kc" href="kit-machine.html#baker"><img src="images/kits/baker.webp" alt="" loading="lazy">Baker</a></div></div>
+</div>
+<p class="note">Full lineups for these are on the <a href="metas.html" style="color:#a98bff">Metas</a> page.</p>
+</section>
+
+<section id="rs-ban"><h3>Kit banning</h3>
+<p>Ban the kit that hurts your strategy the most. For example:</p>
+<ul>
+<li>Running a <b>healing</b> strat? Ban <b>Zeno</b>.</li>
+<li>Going for <b>late game</b>? Ban <b>Eldertree</b> to stop early bed breaks.</li>
+<li>Don't want to deal with luck? <b>Taliyah</b> is a great ban.</li>
+</ul>
+<div class="kits"><a class="kc" href="kit-machine.html#zeno"><img src="images/kits/zeno.webp" alt="" loading="lazy">Zeno</a><a class="kc" href="kit-machine.html#eldertree"><img src="images/kits/eldertree.webp" alt="" loading="lazy">Eldertree</a><a class="kc" href="kit-machine.html#taliyah"><img src="images/kits/taliyah.webp" alt="" loading="lazy">Taliyah</a></div>
+</section>
+
+<section id="rs-tl"><h3>Timeline</h3>
+<div class="tl">
+<div class="tp"><span class="t">0:35</span><p>Two players at each diamond gen</p></div>
+<div class="tp"><span class="t">1:10</span><p>Diamonds again, and one player grabs emeralds in middle</p></div>
+<div class="tp"><span class="t">3:00</span><p>Guards spawn. Jugg needs iron armor</p></div>
+<div class="tp"><span class="t">4:00</span><p>Crown spawns in middle</p></div>
+<div class="tp"><span class="t">6:00</span><p>Crown thaws and Bed Plating disappears. Have obsidian</p></div>
+</div>
+</section>
+
+<section id="rs-early"><h3>Early game (0:00 to 3:00)</h3>
+<ul>
+<li><b>Feed your jugg iron</b> so they can buy armor and blocks.</li>
+<li><b>Set up an early bed defense</b> out of wood or wool.</li>
+<li><b>Send two players to each diamond gen</b>, arriving before <b>0:35</b>. Head back to base after collecting, then go back for diamonds again at <b>1:10</b>.</li>
+<li><b>Send one player to middle at 1:10</b> for emeralds, to spend on whatever you need, like obsidian for your bed.</li>
+<li><b>Optional:</b> break an enemy's Bed Plating early to get 3 diamonds.</li>
+<li><b>Always buy Team Gen Tier 1 first</b>, since it makes your whole team richer. Buy <b>Diamond Gen Tier 1</b> right after, no matter what.</li>
+<li>Once those upgrades are in, <b>your jugg and support head to middle</b> for stacks and emeralds. Everyone else defends the bed and cycles the diamond gens.</li>
+</ul>
+</section>
+
+<section id="rs-mid"><h3>3:00 to 6:00: Guards and the crown</h3>
+<ul>
+<li><b>Guards spawn at 3:00.</b> By then, at least your jugg needs iron armor. Try to win both guard fights, but if you know you can't, focus on one side.</li>
+<li><b>The crown spawns in middle at 4:00 and thaws at 6:00.</b> You need that crown no matter what, because it makes you almost unkillable early on.</li>
+<li><b>Have obsidian on your bed before 6:00</b>, when Bed Plating disappears.</li>
+</ul>
+</section>
+
+<section id="rs-late"><h3>After 6:00</h3>
+<ul>
+<li>Pick one focus: <b>camping, getting stacks, or breaking beds.</b></li>
+<li><b>Crops:</b> you can destroy enemy teams' crops, but expect that team to hunt you for the rest of the game.</li>
+</ul>
+<h4>Late game</h4>
+<ul>
+<li><b>At least half your team should have emerald armor.</b></li>
+<li>Play safe and <b>don't make enemies with other teams.</b> If you have the crown, you can play more aggressively.</li>
+<li><b>If your bed is broken,</b> camp in your base and feed the jugg.</li>
+<li><b>If you can't win,</b> play for second: run using blocks and pearls.</li>
+</ul>
+</section>
+
+<section id="rs-mist"><h3>Common mistakes</h3>
+<ul class="mist">
+<li><b>No early game bed defense.</b> Even a little wood or wool stops the early rushers.</li>
+<li><b>Skipping Team Gen Tier 1.</b> It pays for itself and makes everyone richer.</li>
+<li><b>Feeding yourself instead of the jugg.</b> Your jugg wins the fights, so they get the resources first.</li>
+<li><b>Not protecting kit items</b>, like Farmer Cletus's crops and Taliyah's chickens. They're your team's economy.</li>
+<li><b>No obsidian by 6:00.</b> Once Bed Plating is gone, your bed is wide open.</li>
+<li><b>Everyone leaving the base.</b> Always keep someone home on bed defense.</li>
+<li><b>Egoing fights late game.</b> Every death is a chance for another team to take your bed.</li>
+</ul>
+</section>
+</div>
+
+<div class="pane" id="solo" hidden>
+<nav class="toc" aria-label="On this page"><a href="#so-kits">Your kits</a><a href="#so-ban">Kit banning</a><a href="#so-roles">Roles</a><a href="#so-match">During the match</a><a href="#so-climb">Climbing</a></nav>
+
+<section id="so-kits"><h3>Own a variety of kits</h3>
+<p>Solo queue is where you need to be most versatile, so own kits for several different roles.</p>
+</section>
+
+<section id="so-ban"><h3>Kit banning</h3>
+<p>Ban annoying kits that are strong for coordinated full-queue teams.</p>
+<div class="kits"><a class="kc" href="kit-machine.html#farmer-cletus"><img src="images/kits/farmer-cletus.webp" alt="" loading="lazy">Farmer Cletus</a><a class="kc" href="kit-machine.html#taliyah"><img src="images/kits/taliyah.webp" alt="" loading="lazy">Taliyah</a><a class="kc" href="kit-machine.html#eldertree"><img src="images/kits/eldertree.webp" alt="" loading="lazy">Eldertree</a></div>
+</section>
+
+<section id="so-roles"><h3>Fill what your team is missing</h3>
+<p>Look at what your teammates equip. Every team needs a <b>Jugg</b>, a <b>Bed Defender</b> and an <b>Economy</b> kit. If your team already has all three, play a <b>Support</b> or <b>Second Jugg</b>. If there's no jugg, pick a jugg kit. Sometimes there's no bed defender, no economy and no second jugg, so you'll have to cover more than one role yourself.</p>
+<p><b>The most important role is the Bed Defender.</b> If you want to gain RP, play for the team.</p>
+<table class="roles"><tbody>
+<tr><td><b>Jugg</b></td><td>Anything that needs kills or goes after kills.<div class="kits"><a class="kc" href="kit-machine.html#silas"><img src="images/kits/silas.webp" alt="" loading="lazy">Silas</a><a class="kc" href="kit-machine.html#sheila"><img src="images/kits/sheila.webp" alt="" loading="lazy">Sheila</a><a class="kc" href="kit-machine.html#aery"><img src="images/kits/aery.webp" alt="" loading="lazy">Aery</a></div></td></tr>
+<tr><td><b>Support</b></td><td>Always stays next to the jugg.<div class="kits"><a class="kc" href="kit-machine.html#nyoka"><img src="images/kits/nyoka.webp" alt="" loading="lazy">Nyoka</a><a class="kc" href="kit-machine.html#zola"><img src="images/kits/zola.webp" alt="" loading="lazy">Zola</a><a class="kc" href="kit-machine.html#nahla"><img src="images/kits/nahla.webp" alt="" loading="lazy">Nahla</a></div></td></tr>
+<tr><td><b>Second Jugg</b></td><td>Helps the jugg get kills without supporting them directly.<div class="kits"><a class="kc" href="kit-machine.html#zeno"><img src="images/kits/zeno.webp" alt="" loading="lazy">Zeno</a><a class="kc" href="kit-machine.html#lassy"><img src="images/kits/lassy.webp" alt="" loading="lazy">Lassy</a><a class="kc" href="kit-machine.html#alchemist"><img src="images/kits/alchemist.webp" alt="" loading="lazy">Alchemist</a></div></td></tr>
+<tr><td><b>Bed Defender</b></td><td>Protects the bed, and can double as economy by getting resources too. Baker and Wren also work. Don't use pure bed-defense kits like Marina.<div class="kits"><a class="kc" href="kit-machine.html#farmer-cletus"><img src="images/kits/farmer-cletus.webp" alt="" loading="lazy">Farmer Cletus</a><a class="kc" href="kit-machine.html#taliyah"><img src="images/kits/taliyah.webp" alt="" loading="lazy">Taliyah</a><a class="kc" href="kit-machine.html#grove"><img src="images/kits/grove.webp" alt="" loading="lazy">Grove</a><a class="kc" href="kit-machine.html#baker"><img src="images/kits/baker.webp" alt="" loading="lazy">Baker</a><a class="kc" href="kit-machine.html#wren"><img src="images/kits/wren.webp" alt="" loading="lazy">Wren</a></div></td></tr>
+<tr><td><b>Economy</b></td><td>If your bed defender isn't an economy kit, or you just want to be richer, these get extra loot.<div class="kits"><a class="kc" href="kit-machine.html#beekeeper-beatrix"><img src="images/kits/beekeeper-beatrix.webp" alt="" loading="lazy">Beekeeper Beatrix</a><a class="kc" href="kit-machine.html#miner"><img src="images/kits/miner.webp" alt="" loading="lazy">Miner</a></div></td></tr>
+</tbody></table>
+</section>
+
+<section id="so-match"><h3>During the match</h3>
+<p>Follow the same plan as the <a href="#full" data-go="full" style="color:#a98bff">Full Queue guide</a>, but <b>communicate more</b>, since your teammates don't know your plan. Call out what you're doing and what you need.</p>
+</section>
+
+<section id="so-climb"><h3>Climbing</h3>
+<ul>
+<li><b>Like your teammates?</b> Add them so you can queue together next time.</li>
+<li><b>Only care about RP?</b> Use kits that are good at getting second place, like <b>Milo</b>.</li>
+</ul>
+<div class="kits"><a class="kc" href="kit-machine.html#milo"><img src="images/kits/milo.webp" alt="" loading="lazy">Milo</a></div>
+</section>
+</div>
+
+<section><h3>Related</h3>
+<div class="lnk"><a href="charts.html#list7">Ranked Squads tier list</a><a href="metas.html">Metas</a><a href="guide-bed-defense.html">Bed Defense Guide</a><a href="guide-team-upgrades.html">Team Upgrade Guide</a></div>
+</section>
+<div class="gfoot"><a href="guides.html">← All guides</a><a href="#top">Back to top ↑</a></div>
+</main>
+<script>(function(){
+var bs=document.querySelectorAll(".tabs button");
+function show(p,scroll){ if(p!=="solo") p="full";
+  document.getElementById("full").hidden = p!=="full"; document.getElementById("solo").hidden = p!=="solo";
+  bs.forEach(function(b){ b.classList.toggle("on",b.dataset.pane===p); b.setAttribute("aria-selected",b.dataset.pane===p); });
+  if(scroll) document.querySelector(".tabs").scrollIntoView({block:"start"}); }
+bs.forEach(function(b){ b.addEventListener("click",function(){ show(b.dataset.pane); history.replaceState(null,"","#"+b.dataset.pane); }); });
+document.addEventListener("click",function(e){ var g=e.target.closest("[data-go]"); if(g){ e.preventDefault(); show(g.dataset.go,true); history.replaceState(null,"","#"+g.dataset.go); } });
+var h=location.hash.slice(1);
+if(h==="solo"||/^so-/.test(h)) show("solo"); else show("full");
+})();</script>
+</body>
+</html>
