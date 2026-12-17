@@ -267,9 +267,11 @@ details.pbox>summary:focus-visible{outline:3px solid #a98bff}
     <h2>Browse kits</h2>
     <div class="label">Class</div><div id="cls" class="chips"></div>
     <div class="label">Tier</div><div id="tier" class="chips"></div>
+    <div class="label">Difficulty</div><div id="dif" class="chips"></div>
     <div class="label">Balance</div><div id="bal" class="chips"></div>
     <details id="balkey" class="bkey"></details>
-    <div id="count" class="label" style="margin-top:22px"></div>
+    <div class="label" style="margin-top:22px">Sort by</div><div id="sort" class="chips"></div>
+    <div id="count" class="label" style="margin-top:14px"></div>
     <div id="grid" class="grid"></div>
   </div>
 <p class="muted" style="margin-top:28px;text-align:center;font-size:.9rem">Kit descriptions and item names from the <a href="https://robloxbedwars.fandom.com/wiki/Kit" style="color:#a98bff">Roblox Bedwars Wiki</a>.</p>
@@ -299,6 +301,18 @@ function renderMode(){
     return '<button class="mbtn'+(S.mode===m.id?' on':'')+'" data-mode="'+m.id+'">'+esc(m.label)+'<small>'+esc(m.sub)+'</small></button>';}).join("");
 }
 var DN = {easy:"Easy",moderate:"Moderate",hard:"Hard",extreme:"Extreme"};
+var DO = {easy:1,moderate:2,hard:3,extreme:4};
+function difChips(cur){
+  return '<button class="cchip'+(cur?'':' on')+'" data-dif="">All</button>'+Object.keys(DO).map(function(d){
+    var n = KITS.filter(function(k){return k.diff===d;}).length;
+    return '<button class="cchip'+(cur===d?' on':'')+'" data-dif="'+d+'">'+dm(d)+DN[d]+' ('+n+')</button>';
+  }).join("");
+}
+function sortChips(cur){
+  return [["name","Name (A–Z)"],["easy","Easiest first"],["hard","Hardest first"]].map(function(o){
+    return '<button class="cchip'+(cur===o[0]?' on':'')+'" data-sort="'+o[0]+'">'+o[1]+'</button>';
+  }).join("");
+}
 
 var BAL = [
  {id:"op",label:"Overpowered",desc:"Far stronger than other kits and needs a nerf.",g:"linear-gradient(135deg,#ff5a76,#ff1f4b 55%,#b8002c)",fg:"#fff",svg:'<path d="M5 13l7-7 7 7M5 19l7-7 7 7"/>'},
@@ -327,7 +341,7 @@ function balKey(){
     return '<div class="brow"><span class="bal" style="'+balVars(b)+'"><span class="bi">'+balIcon(b)+'</span>'+esc(b.label)+'</span><span class="d">'+esc(b.desc)+'</span></div>';
   }).join("");
 }
-var S = {q:"",cls:"",tier:"",bal:"",mode:"list7",sel:null,tab:"info",skins:false,skin:-1,pick:""};
+var S = {q:"",cls:"",tier:"",bal:"",dif:"",sort:"name",mode:"list7",sel:null,tab:"info",skins:false,skin:-1,pick:""};
 var $ = function(i){return document.getElementById(i);};
 function slug(n){return n.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");}
 function esc(t){return String(t==null?"":t).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
@@ -343,8 +357,12 @@ function dm(d){return d ? '<span class="dm '+d+'"></span>' : '';}
 function matches(){
   var q = S.q.trim().toLowerCase();
   return KITS.filter(function(k){
-    return (!q || k.name.toLowerCase().indexOf(q)>-1) && (!S.cls || k.cls===S.cls) && (!S.tier || tierOf(k)===S.tier) && (!S.bal || k.bal===S.bal);
-  }).sort(function(a,b){return a.name.localeCompare(b.name);});
+    return (!q || k.name.toLowerCase().indexOf(q)>-1) && (!S.cls || k.cls===S.cls) && (!S.tier || tierOf(k)===S.tier) && (!S.bal || k.bal===S.bal) && (!S.dif || k.diff===S.dif);
+  }).sort(function(a,b){
+    var d = (DO[a.diff]||9)-(DO[b.diff]||9);
+    if(S.sort==="hard") d = (DO[b.diff]||0)-(DO[a.diff]||0);
+    return (S.sort==="name" ? 0 : d) || a.name.localeCompare(b.name);
+  });
 }
 function chips(list,key,cur){
   return '<button class="cchip'+(cur?'':' on')+'" data-'+key+'="">All</button>'+list.map(function(v){
@@ -361,6 +379,8 @@ function renderList(){
   }).join("") : '<span class="muted">No kit matches that name.</span>';
   $("cls").innerHTML = chips(CLASSES,"cls",S.cls);
   $("tier").innerHTML = chips(allTiers(),"tier",S.tier);
+  $("dif").innerHTML = difChips(S.dif);
+  $("sort").innerHTML = sortChips(S.sort);
   $("bal").innerHTML = balChips(S.bal);
   $("balkey").innerHTML = balKey();
   $("count").textContent = m.length + (m.length===1 ? " kit" : " kits") + " shown";
@@ -643,7 +663,7 @@ function renderDetail(){
     '<div class="stat"><span>Class</span>'+(k.cls?'<button class="cbtn" data-cls="'+esc(k.cls)+'">'+cico(k.cls)+esc(k.cls)+'</button>':'<b>—</b>')+'</div>'+
     '<div class="stat wide"><span>Tier</span><div class="tpair">'+MODES.map(function(m){var t=tierOf(k,m.id);return '<button class="tbtn'+(S.mode===m.id?' on':'')+'" data-mode="'+m.id+'"'+(t?' data-tier="'+esc(t)+'"':'')+'><small>'+esc(m.label)+' · '+esc(m.sub)+'</small><b>'+(t?esc(t):'—')+'</b></button>';}).join('')+'</div>'+((TAKES[S.mode]||{})[k.name]?'<p class="ktake">🔥 <b>Hot take ('+esc((MODES.filter(function(m){return m.id===S.mode;})[0]||{}).label||'')+' '+esc((MODES.filter(function(m){return m.id===S.mode;})[0]||{}).sub||'')+'):</b> '+esc(TAKES[S.mode][k.name])+'</p>':'')+'</div>'+
     '<div class="stat wide"><span>Balance</span>'+balBadge(k)+'</div>'+
-    (k.diff ? '<div class="stat"><span>Difficulty</span><b>'+dm(k.diff)+DN[k.diff]+'</b></div>' : '')+obtainHtml(k)+'</div>'+
+    (k.diff ? '<div class="stat"><span>Difficulty</span><button class="cbtn" data-dif="'+k.diff+'">'+dm(k.diff)+DN[k.diff]+'</button></div>' : '')+obtainHtml(k)+'</div>'+
     '</div><div><div class="row"><h2>'+esc(k.name)+'</h2><button class="btn" data-act="close">Back to all kits</button></div>';
   h += '<div class="tabs">'+[["info","Overview"],["abil","Abilities and items"],["fus","Best fusions"],["hist","Balance History"]].map(function(t){
     return '<button class="tab'+(S.tab===t[0]?' on':'')+'" data-tab="'+t[0]+'">'+t[1]+'</button>';}).join("")+'</div>';
@@ -748,7 +768,7 @@ document.addEventListener("focusin",function(e){ var w = e.target.closest && e.t
 window.addEventListener("scroll",placeOpenTip,{passive:true});
 window.addEventListener("resize",placeOpenTip);
 document.addEventListener("click",function(e){
-  var t = e.target.closest("[data-kit],[data-mode],[data-cls],[data-tier],[data-bal],[data-tab],[data-skin],[data-pick],[data-act]");
+  var t = e.target.closest("[data-kit],[data-mode],[data-cls],[data-tier],[data-bal],[data-dif],[data-sort],[data-tab],[data-skin],[data-pick],[data-act]");
   if(moved) return;
   var inSk = !!e.target.closest(".skwrap"), ds = t ? t.dataset : null, inDetail = !!(t && t.closest("#detail"));
   if(S.skins && !inSk){ S.skins = false; renderDetail(); }
@@ -768,6 +788,11 @@ document.addEventListener("click",function(e){
     renderList();
     if(inDetail){ history.replaceState(null,"",location.pathname+location.search); apply(); $("browse").scrollIntoView({block:"start"}); }
   }
+  else if("dif" in ds){
+    S.dif = (S.dif===ds.dif) ? "" : ds.dif; renderList();
+    if(inDetail){ history.replaceState(null,"",location.pathname+location.search); apply(); $("browse").scrollIntoView({block:"start"}); }
+  }
+  else if("sort" in ds){ S.sort = ds.sort; renderList(); }
   else if("bal" in ds){
     S.bal = (S.bal===ds.bal) ? "" : ds.bal; renderList();
     if(inDetail){ history.replaceState(null,"",location.pathname+location.search); apply(); $("browse").scrollIntoView({block:"start"}); }
