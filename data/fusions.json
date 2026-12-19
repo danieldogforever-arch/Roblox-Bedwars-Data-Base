@@ -1101,11 +1101,6 @@
  },
  {
   "a": "Yeti",
-  "b": "Santa",
-  "note": ""
- },
- {
-  "a": "Yeti",
   "b": "Milo",
   "note": ""
  },
@@ -1617,6 +1612,26 @@
  {
   "a": "Isabel",
   "b": "Ragnar",
+  "note": ""
+ },
+ {
+  "a": "Santa",
+  "b": "Star Collector Stella",
+  "note": ""
+ },
+ {
+  "a": "Santa",
+  "b": "Triton",
+  "note": ""
+ },
+ {
+  "a": "Santa",
+  "b": "Hephaestus",
+  "note": ""
+ },
+ {
+  "a": "Santa",
+  "b": "Pirate Davey",
   "note": ""
  }
 ]

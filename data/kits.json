@@ -19041,27 +19041,43 @@
   },
   "diff": "easy",
   "hp": "85",
-  "desc": "Claim chimneys around the map with colored presents. Teleport between your chimneys, and upgrade them to heal you, feed your team, or defend themselves.",
-  "adv": "Santa starts with 85 health and has no recall ability. Chimneys spawn around the map, and you claim them with colored presents from the shop. You can have up to 3 claimed chimneys at a time, and you can teleport to any of them until they're destroyed.\nThe color of the present decides what the chimney does. Use more presents of the same color to upgrade it.\nGreen presents increase Santa's max health, more with each upgrade.\nSilver presents give resources to every nearby teammate. Upgrading goes from iron to diamonds to emeralds.\nRed presents give your claimed chimneys health regen. At tier 4 they also increase your chimneys' max health, and at tier 7 you can throw explosive presents. Tier 4 needs at least 2 defense chimneys, and tier 7 needs 3.",
+  "desc": "Claim chimneys around the map with colored presents. Teleport between your chimneys, and use them to get resources, more HP, or explosive presents.",
+  "adv": "Santa spawns with 85 HP and has no recall. Chimneys spawn around the map, and when you're within 27 blocks of one, an icon shows which present it accepts. Each chimney takes 1 present. The shop sells 3 presents for 20 iron each, and you can only carry 1 at a time. You can have up to 3 claimed chimneys at once; to use another one, you have to break one of yours first.\nGray presents make a Resource Chimney. Every 30 seconds it drops resources to every teammate within 3 blocks of it: 20 iron, 2 diamonds or 3 emeralds, depending on how many presents you've put in. If nobody is in the circle, it gives nothing and the 30 second cycle starts over.\nGreen presents give Santa +5 max HP per chimney, up to +15.\nRed presents give your chimneys health regen, and it takes 3 to max out. At tier 4 (your 2nd red chimney) your chimneys also get more max health, and at tier 7 (your 3rd) every present becomes throwable and explodes for 80 damage against no armor, plus some block damage.\nEnemies can break your chimneys: 5 hits with a diamond pickaxe normally, or 10 once the red present's tier 4 is active. TNT and fireballs also destroy them.\nTeleport (10 second cooldown) takes you to your selected chimney, as long as it has at least 1 present in it, and takes 4 seconds to arrive. Cycle Chimney (no cooldown) switches which chimney you'll teleport to.",
   "items": [
    {
-    "name": "Green Present",
-    "desc": "Claims a chimney that increases Santa's max health. More green presents upgrade it further."
+    "name": "Gray Present",
+    "img": "images/items/present-gray.png",
+    "note": "Cost: 20 iron",
+    "desc": "Makes a Resource Chimney. Every 30 seconds it drops 20 iron, 2 diamonds or 3 emeralds (depending on how many presents are in it) to every teammate within 3 blocks. Nobody in range means nothing drops, and the 30 second cycle restarts."
    },
    {
-    "name": "Silver Present",
-    "desc": "Claims a chimney that gives resources to every nearby teammate. Upgrades go from iron to diamonds to emeralds."
+    "name": "Green Present",
+    "img": "images/items/present-green.png",
+    "note": "Cost: 20 iron",
+    "desc": "+5 max HP for Santa per chimney, up to +15."
    },
    {
     "name": "Red Present",
-    "desc": "Claims a defense chimney that gives your claimed chimneys health regen. Tier 4 (needs 2 defense chimneys) also raises your chimneys' max health. Tier 7 (needs 3) lets you throw explosive presents."
+    "img": "images/items/present-red.png",
+    "note": "Cost: 20 iron",
+    "desc": "Gives your chimneys health regen, maxed at 3 presents. Tier 4 (2nd red chimney): more chimney max health (10 diamond pickaxe hits instead of 5). Tier 7 (3rd red chimney): every present becomes throwable and explodes for 80 damage against no armor, plus some block damage.",
+    "dmg": 80,
+    "dmgText": "80 (throwable, tier 7 only)",
+    "nodps": true
    }
   ],
   "abilities": [
    {
-    "name": "Chimney Teleport",
+    "name": "Teleport",
     "img": "images/abilities/ability-template.png",
-    "desc": "Teleport to any of your claimed chimneys, as long as it hasn't been destroyed."
+    "cd": 10,
+    "desc": "Teleport to your selected chimney, if it has at least 1 present in it. Takes 4 seconds to arrive."
+   },
+   {
+    "name": "Cycle Chimney",
+    "img": "images/abilities/ability-template.png",
+    "note": "No cooldown",
+    "desc": "Switch which of your chimneys Teleport will take you to."
    }
   ],
   "history": [
@@ -19134,20 +19150,89 @@
    "badge": "images/bp/s3.webp",
    "rent": 2000
   },
-  "strategy": [],
-  "counter": [],
+  "strategy": [
+   {
+    "title": "Skip the red presents",
+    "text": "Don't go for the Red Present in a real match. It takes too long to unlock throwable explosive presents, and by then the explosion barely does anything because it doesn't have much armor penetration."
+   },
+   {
+    "title": "Gray first, then green",
+    "text": "Use Gray Presents to farm diamonds and emeralds later in the game, then put Green Presents in for extra HP."
+   },
+   {
+    "title": "Hide your chimneys",
+    "text": "Cover your chimneys in wool so they look natural and enemies don't bother them."
+   },
+   {
+    "title": "Bring your team",
+    "text": "Get your teammates to stand at your Resource Chimney so everyone gets the diamonds and emeralds, and teleport to it yourself so you collect every cycle."
+   }
+  ],
+  "counter": [
+   {
+    "title": "Follow the teleports",
+    "text": "If you see a Santa teleporting around randomly, go to where it landed and blow up the chimney with TNT."
+   },
+   {
+    "title": "Shut down the Resource Chimney",
+    "text": "Don't let Santa keep cycling its Resource Chimney. It gives a ton of loot to Santa and its team."
+   }
+  ],
   "bal": "weak",
   "balWhy": "It's completely horrible. The throw range is really bad, and there's no reason to use it over Pirate Davey: Davey's range is at least triple Santa's, and 4 TNT costs the same (60 iron for a Strafe, or 2 TNT purchases at 30 iron each, which double to 4). It needs a complete rework.",
   "passives": [
    {
     "name": "Chimney Limit",
     "when": "Always",
-    "desc": "You can have up to 3 claimed chimneys at a time."
+    "desc": "Up to 3 claimed chimneys at once, and each chimney takes 1 present. Break one of yours to use another."
+   },
+   {
+    "name": "One Present",
+    "when": "Always",
+    "desc": "You can only carry 1 present at a time."
    },
    {
     "name": "No Recall",
     "when": "Always",
-    "desc": "Santa starts with 85 health and can't recall."
+    "desc": "Santa spawns with 85 HP and can't recall."
+   }
+  ],
+  "tables": [
+   {
+    "title": "Presents",
+    "head": [
+     "Present",
+     "Cost",
+     "Does",
+     "Max"
+    ],
+    "rows": [
+     [
+      "img:images/items/present-gray.png|Gray",
+      "20 iron",
+      "Drops resources to teammates within 3 blocks every 30s",
+      "20 iron → 2 diamonds → 3 emeralds"
+     ],
+     [
+      "img:images/items/present-green.png|Green",
+      "20 iron",
+      "+5 max HP for Santa per chimney",
+      "+15 HP"
+     ],
+     [
+      "img:images/items/present-red.png|Red",
+      "20 iron",
+      "Chimney regen. Tier 4: tougher chimneys. Tier 7: throwable explosive presents",
+      "3 presents"
+     ]
+    ],
+    "note": "Chimneys take 5 diamond pickaxe hits to break, or 10 with the red present's tier 4. TNT and fireballs destroy them. Thrown presents (tier 7) deal 80 damage against no armor, whatever their color."
+   }
+  ],
+  "skins": [
+   {
+    "name": "OG Chroma Skin",
+    "img": "images/skins/santa-og-chroma.webp"
    }
   ]
  },
