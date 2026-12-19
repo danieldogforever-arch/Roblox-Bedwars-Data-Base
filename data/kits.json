@@ -19178,8 +19178,8 @@
     "text": "Don't let Santa keep cycling its Resource Chimney. It gives a ton of loot to Santa and its team."
    }
   ],
-  "bal": "adj",
-  "balWhy": "The only problem is that Santa needs specific chimneys. It should be able to use random chimneys across the map.",
+  "bal": "op",
+  "balWhy": "Overpowered because of the Resource Chimney. With just 2 gray presents (40 iron), it drops 2 diamonds every 30 seconds, so your whole team can get Tier 3 in under 3 minutes. The other chimneys barely matter: you only need one health chimney, since the resource one is so good, and the red present should never be used. The red present needs a rework.",
   "passives": [
    {
     "name": "Chimney Limit",
