@@ -39802,5 +39802,233 @@
     ]
    }
   ]
+ },
+ {
+  "date": "2026-12-18",
+  "title": "Santa, Gingerbread Man & Yeti Reworks",
+  "summary": "Santa, Gingerbread Man and Yeti return reworked, a Winter Bundle with all four winter kits, a Frost Moth Flora skin, Sophia back in the shop, 12 kit balance changes, a Winter Crown nerf and new Squads maps.",
+  "tags": [
+   "rework",
+   "balance",
+   "items",
+   "maps",
+   "fixes"
+  ],
+  "newkits": [],
+  "major": true,
+  "bal": [
+   {
+    "kit": "Trixie",
+    "type": "buff",
+    "changes": [
+     "Gain 10 shield when you teleport"
+    ]
+   },
+   {
+    "kit": "Adetunde",
+    "type": "buff",
+    "changes": [
+     "Keep crystals on death: 0% → 30%",
+     "Level 1 upgrade cost: 3 → 2",
+     "Level 2 upgrade cost: 7 → 6",
+     "Level 3 upgrade cost: 14 → 12"
+    ]
+   },
+   {
+    "kit": "Bounty Hunter",
+    "type": "buff",
+    "changes": [
+     "Assist reward: 50% → 75% of the original reward"
+    ]
+   },
+   {
+    "kit": "Barbarian",
+    "type": "buff",
+    "changes": [
+     "Assists now give 50% of the rage you'd get for a kill"
+    ]
+   },
+   {
+    "kit": "Kaida",
+    "type": "buff",
+    "changes": [
+     "Time between claw attacks: 0.55s → 0.45s",
+     "Claw Level 2 damage: 23 → 25 (split 9 → 10)",
+     "Claw Level 3 damage: 34 → 35 (split 12 → 13)",
+     "Claw Level 4 damage: 44 → 46 (split 15 → 16)"
+    ]
+   },
+   {
+    "kit": "Farmer Cletus",
+    "type": "nerf",
+    "changes": [
+     "Carrot price: 60 → 70 iron"
+    ]
+   },
+   {
+    "kit": "Eldertree",
+    "type": "nerf",
+    "changes": [
+     "Reduced orb spawn rate in Squads",
+     "Reduced max health per orb"
+    ]
+   },
+   {
+    "kit": "Baker",
+    "type": "nerf",
+    "changes": [
+     "Golden Apple eat time: 1s → 1.2s",
+     "Apple eat time: 0.8s → 1s",
+     "Speed Pie duration: 100s → 80s"
+    ]
+   },
+   {
+    "kit": "Nyoka",
+    "type": "nerf",
+    "changes": [
+     "Reduced healing from the T2 and T3 staffs",
+     "Reduced knockback from the T3 staff"
+    ]
+   },
+   {
+    "kit": "Hephaestus",
+    "type": "nerf",
+    "changes": [
+     "Wood Chainsaw damage: 25 → 22",
+     "Diamond Chainsaw damage: 42 → 44",
+     "Void Chainsaw damage: 65 → 61",
+     "Instant healing from Self-Repair: 10% → 5% of max health"
+    ]
+   },
+   {
+    "kit": "Axolotl Amy",
+    "type": "nerf",
+    "changes": [
+     "Break speed buff: 1.6x → 1.4x",
+     "Break Speed Axolotl price: 1 → 2 emeralds"
+    ]
+   },
+   {
+    "kit": "Marina",
+    "type": "nerf",
+    "changes": [
+     "Jellyfish base damage: 14 → 11"
+    ]
+   }
+  ],
+  "secs": [
+   {
+    "h": "Santa Rerelease",
+    "e": "🎁",
+    "items": [
+     "Santa starts with 85 health and no recall ability. Chimneys spawn around the map, and you claim up to 3 at a time with colored presents from the shop. You can teleport to any of your claimed chimneys until they're destroyed.",
+     "The present's color decides what the chimney does, and more presents of the same color upgrade it.",
+     "Green presents increase Santa's max health, more with each upgrade.",
+     "Silver presents give resources to every nearby teammate, upgrading from iron to diamonds to emeralds.",
+     "Red presents give your claimed chimneys health regen. Tier 4 also raises your chimneys' max health, and tier 7 lets you throw explosive presents. Tier 4 needs at least 2 defense chimneys, and tier 7 needs 3."
+    ]
+   },
+   {
+    "h": "Gingerbread Man Rerelease",
+    "e": "🍪",
+    "items": [
+     "Gumdrops now launch you away from the surface they're stuck to: on top of a block for a straight-up bounce, or on the side to launch sideways across the map.",
+     "Enemies can now use your gumdrops too, but only your team gets the shield.",
+     "You can place up to 10 gumdrops at once.",
+     "Gumdrop shield: 30 → 20.",
+     "Bouncing on a different gumdrop while your shield is up refreshes it and adds +12 shield for the 2nd gumdrop, +6 for the 3rd and +3 for the 4th."
+    ]
+   },
+   {
+    "h": "Yeti Rerelease",
+    "e": "❄️",
+    "items": [
+     "New Snow Den: build a den of snow around yourself for 5 seconds, as cover while you mine into a bed defense. Use Glacial Roar from inside to send the snow flying for 15 damage, knockback and a 1.5 second slow.",
+     "Glacial Roar now makes nearby enemies nearsighted for 5 seconds and leaves Yeti Enraged for 4 seconds: 10% faster movement and block breaking (not beds).",
+     "Break 3 frozen blocks while Enraged to charge Primal Strength: your next melee hit has 25% more knockback."
+    ]
+   },
+   {
+    "h": "Winter Bundle",
+    "e": "📦",
+    "items": [
+     "Frosty, Santa, Yeti and Gingerbread Man for 1,499 Robux, plus all 14 winter skins, including the Snowflake Swords, Candle Axes, Reindeer Pickaxes and Chocolate Bed. In the shop until December 31."
+    ]
+   },
+   {
+    "h": "Skins & Shop",
+    "e": "🦋",
+    "items": [
+     "New kit skin: Frost Moth Flora (799 Robux). Glide with a swarm of frost moths and throw Frost Moth Eggs at enemies.",
+     "Sophia is back and can be bought on her own for 599 Robux.",
+     "Players who unlocked Santa, Yeti or Gingerbread Man in their original Battle Pass get the OG Chroma skin for each one."
+    ]
+   },
+   {
+    "h": "Free Kits",
+    "e": "🆓",
+    "items": [
+     "Vanessa",
+     "Bounty Hunter",
+     "Nazar",
+     "Tinker (Player Level 20)"
+    ]
+   },
+   {
+    "h": "Item Changes",
+    "e": "⚖️",
+    "items": [
+     "Diamond Axe block damage: 17 → 18 (buff)",
+     "Headhunter time between shots: 1.25s → 1.4s, and armor piercing 5% → 0% (nerf)",
+     "Winter Crown: you receive 50% less healing while wearing it (nerf)",
+     "Kit items bought with iron are now affected by the early game shop tax (nerf)"
+    ]
+   },
+   {
+    "h": "Map Changes",
+    "e": "🗺️",
+    "items": [
+     "Squads: updated multiple map layouts, and added Grand Pass and Farmland V2",
+     "16v16/30v30: Voidlands, Deserted Ruins Revamp"
+    ]
+   },
+   {
+    "h": "Community 4v4 Tournament",
+    "e": "🏆",
+    "items": [
+     "Thyst is hosting a 4v4 BedWars tournament from December 30 to January 1. The winning team gets 100,000 Robux."
+    ]
+   },
+   {
+    "h": "Other Changes",
+    "e": "⚡",
+    "items": [
+     "Added a confirmation prompt when buying or gifting a bundle with rewards you already own",
+     "Improved anti-cheat performance and reduced false positives",
+     "Optimized item pickups, block collision checks, projectile aiming and lobby pet animations",
+     "Various performance improvements and minor bug fixes"
+    ]
+   },
+   {
+    "h": "Bug Fixes",
+    "e": "🐛",
+    "items": [
+     "Fixed players being unable to move or drop items with infinite amounts",
+     "Fixed players suffocating during the Spirit Blossom win effect",
+     "Fixed players sometimes spawning without their starting items after reconnecting",
+     "Fixed Marrow being able to attack and interact with blocks while reassembling",
+     "Fixed Adetunde's Frosty Hammer sometimes missing attack inputs",
+     "Fixed Terra's kicked blocks causing unintended collisions",
+     "Fixed Sheila's Seahorse sometimes failing to heal teammates in range",
+     "Fixed Tesla Traps sometimes failing to target enemies",
+     "Fixed Grenade and Cluster Bomb hit detection",
+     "Fixed Nyoka's staff effects and sounds persisting after unequipping",
+     "Fixed players being unable to rebuy certain lower-tier items in the Item Shop",
+     "Fixed Aery's default kit skin preview",
+     "Fixed Creative queue thumbnails sometimes failing to load",
+     "Fixed the anti-cheat incorrectly flagging players after teleporting"
+    ]
+   }
+  ]
  }
 ]

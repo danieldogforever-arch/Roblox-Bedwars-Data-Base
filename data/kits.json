@@ -155,7 +155,7 @@
   "diff": "hard",
   "hp": "100",
   "desc": "Start with a powerful Frosty Hammer. Hitting enemies has a chance to drop Frost Crystals, which you can spend to upgrade your hammer.",
-  "adv": "You spawn with a Frosty Hammer, which has a 4.5 block reach, the same as a sword. Every hit on an enemy has an 80% chance to give you a Frost Crystal. Crystals are spent on hammer upgrades, can be stored in your Personal Chest, and are all lost when you die.\nTier 1 costs 3 crystals (9 in total), Tier 2 costs 6 crystals (18 in total), and Tier 3 costs 15. The upgrades are Speed, Shield and Damage, and you can only pick one Tier 3 upgrade. Every time you upgrade, you are frozen in place for 2 seconds.\nShield is capped at 50. If you have not hit anyone for 2 seconds, it drops by 5 every 0.75 seconds.\nThe Tier 3 upgrade you pick gives you something special: Damage unlocks the Arctic Slam ability, Shield unlocks the Permafrost Shield ability, and Speed (cooldown) unlocks the Blizzard Storm passive.",
+  "adv": "You spawn with a Frosty Hammer, which has a 4.5 block reach, the same as a sword. Every hit on an enemy has an 80% chance to give you a Frost Crystal. Crystals are spent on hammer upgrades, can be stored in your Personal Chest, and you keep 30% of them when you die.\nTier 1 costs 2 crystals (6 in total), Tier 2 costs 6 crystals (18 in total), and Tier 3 costs 12. The upgrades are Speed, Shield and Damage, and you can only pick one Tier 3 upgrade. Every time you upgrade, you are frozen in place for 2 seconds.\nShield is capped at 50. If you have not hit anyone for 2 seconds, it drops by 5 every 0.75 seconds.\nThe Tier 3 upgrade you pick gives you something special: Damage unlocks the Arctic Slam ability, Shield unlocks the Permafrost Shield ability, and Speed (cooldown) unlocks the Blizzard Storm passive.",
   "items": [
    {
     "name": "Frosty Hammer",
@@ -167,7 +167,7 @@
    {
     "name": "Frost Crystal",
     "img": "images/items/frost-crystal.png",
-    "desc": "Gained from hitting enemies (80% chance). Spend them on hammer upgrades or store them in your Personal Chest. You lose all of them when you die."
+    "desc": "Gained from hitting enemies (80% chance). Spend them on hammer upgrades or store them in your Personal Chest. You keep 30% of them when you die."
    }
   ],
   "abilities": [
@@ -175,7 +175,7 @@
     "name": "Open Hammer Upgrades",
     "note": "Only while holding the Hammer",
     "img": "images/abilities/ability-template.png",
-    "desc": "Opens the hammer upgrade menu. Each upgrade freezes you in place for 2 seconds.\nTier 0: 23 damage every 0.35 seconds.\nTier 1 (3 crystals): 30 damage every 0.32 seconds, and 2 shield per attack.\nTier 2 (7 crystals): 40 damage every 0.28 seconds, and 3 shield per attack.\nTier 3 (15 crystals, pick one): 52 damage, or 4 shield per attack, or a 0.25 second cooldown. Each one unlocks its own ability or passive."
+    "desc": "Opens the hammer upgrade menu. Each upgrade freezes you in place for 2 seconds.\nTier 0: 23 damage every 0.35 seconds.\nTier 1 (2 crystals): 30 damage every 0.32 seconds, and 2 shield per attack.\nTier 2 (6 crystals): 40 damage every 0.28 seconds, and 3 shield per attack.\nTier 3 (12 crystals, pick one): 52 damage, or 4 shield per attack, or a 0.25 second cooldown. Each one unlocks its own ability or passive."
    },
    {
     "name": "Permafrost Shield",
@@ -199,7 +199,7 @@
    {
     "name": "Frost Crystal Drops",
     "when": "On hitting an enemy",
-    "desc": "80% chance to gain a Frost Crystal. Crystals are lost on death, but you can keep them safe in your Personal Chest."
+    "desc": "80% chance to gain a Frost Crystal. You keep 30% of your crystals on death, and can keep the rest safe in your Personal Chest."
    },
    {
     "name": "Upgrade Freeze",
@@ -258,6 +258,17 @@
    }
   ],
   "history": [
+   {
+    "type": "buff",
+    "date": "Dec 18, 2026",
+    "title": "",
+    "changes": [
+     "Keep crystals on death: 0% → 30%",
+     "Level 1 upgrade cost: 3 → 2",
+     "Level 2 upgrade cost: 7 → 6",
+     "Level 3 upgrade cost: 14 → 12"
+    ]
+   },
    {
     "type": "buff",
     "date": "Nov 13, 2026",
@@ -1646,8 +1657,8 @@
    {
     "name": "Break Speed Axolotl",
     "img": "images/items/break-speed-axolotl.png",
-    "note": "Cost: 1 emerald",
-    "desc": "Gives you and nearby teammates 60% break speed. 9 block radius.",
+    "note": "Cost: 2 emeralds",
+    "desc": "Gives you and nearby teammates 40% break speed. 9 block radius.",
     "cd": 5
    },
    {
@@ -1716,6 +1727,15 @@
    }
   ],
   "history": [
+   {
+    "type": "nerf",
+    "date": "Dec 18, 2026",
+    "title": "",
+    "changes": [
+     "Break speed buff: 1.6x → 1.4x",
+     "Break Speed Axolotl price: 1 → 2 emeralds"
+    ]
+   },
    {
     "type": "buff",
     "date": "May 2, 2025",
@@ -1844,19 +1864,19 @@
     "name": "Health Apple",
     "img": "images/items/health-apple.png",
     "note": "Cost: 40 iron",
-    "desc": "Max 3. Heals 20 HP. Takes 0.8 seconds to eat, and you move slower while eating."
+    "desc": "Max 3. Heals 20 HP. Takes 1 second to eat, and you move slower while eating."
    },
    {
     "name": "Speed Pie",
     "img": "images/items/speed-pie.png",
     "note": "Cost: 2 emeralds",
-    "desc": "Unlimited capacity. Gives 100 seconds of speed that increases your movement speed by 27.5% (1.275x). Takes 0.8 seconds to eat."
+    "desc": "Unlimited capacity. Gives 80 seconds of speed that increases your movement speed by 27.5% (1.275x). Takes 0.8 seconds to eat."
    },
    {
     "name": "Golden Apple",
     "img": "images/items/golden-apple.png",
     "note": "Cost: 3 emeralds",
-    "desc": "Max 3. Takes 1 second to eat, and you move slower while eating. Heals 30 HP instantly, then 5 HP every 0.5 seconds for 15 seconds (145 HP), plus 5% damage reduction until it runs out. 175 HP in total."
+    "desc": "Max 3. Takes 1.2 seconds to eat, and you move slower while eating. Heals 30 HP instantly, then 5 HP every 0.5 seconds for 15 seconds (145 HP), plus 5% damage reduction until it runs out. 175 HP in total."
    },
    {
     "name": "Knockback Baguette",
@@ -1911,6 +1931,16 @@
    }
   ],
   "history": [
+   {
+    "type": "nerf",
+    "date": "Dec 18, 2026",
+    "title": "",
+    "changes": [
+     "Golden Apple eat time: 1s → 1.2s",
+     "Apple eat time: 0.8s → 1s",
+     "Speed Pie duration: 100s → 80s"
+    ]
+   },
    {
     "type": "nerf",
     "date": "Oct 17, 2025",
@@ -2069,7 +2099,7 @@
    {
     "name": "Rage",
     "when": "When you deal damage or kill",
-    "desc": "Damage and kills build rage. Ranged damage gives 2x less rage, and a kill gives around 40 damage worth of rage. You get no rage from enemies who respawned within 9 seconds."
+    "desc": "Damage, kills and assists build rage (an assist gives 50% of a kill's rage). Ranged damage gives 2x less rage, and a kill gives around 40 damage worth of rage. You get no rage from enemies who respawned within 9 seconds."
    },
    {
     "name": "Sword Upgrades",
@@ -2129,6 +2159,14 @@
    }
   ],
   "history": [
+   {
+    "type": "buff",
+    "date": "Dec 18, 2026",
+    "title": "",
+    "changes": [
+     "Assists now give 50% of the rage you'd get for a kill"
+    ]
+   },
    {
     "type": "buff",
     "date": "Nov 13, 2026",
@@ -2988,6 +3026,14 @@
    }
   ],
   "history": [
+   {
+    "type": "buff",
+    "date": "Dec 18, 2026",
+    "title": "",
+    "changes": [
+     "Assist reward: 50% → 75% of the original reward"
+    ]
+   },
    {
     "type": "buff",
     "date": "Nov 27, 2026",
@@ -5898,6 +5944,15 @@
   "abilities": [],
   "history": [
    {
+    "type": "nerf",
+    "date": "Dec 18, 2026",
+    "title": "",
+    "changes": [
+     "Reduced orb spawn rate in Squads",
+     "Reduced max health per orb"
+    ]
+   },
+   {
     "type": "buff",
     "date": "Nov 27, 2026",
     "title": "",
@@ -6103,7 +6158,7 @@
    "max": 300,
    "start": 22,
    "hideTable": true,
-   "note": "Up to 22 orbs the numbers are from tests after the Nov 27, 2026 patch. Past that they're estimated with HP = 108.1 + 25.61 × orbs^0.896, which matches every tested number within 1 HP.",
+   "note": "Up to 22 orbs the numbers are from tests after the Nov 27, 2026 patch. Past that they're estimated with HP = 108.1 + 25.61 × orbs^0.896, which matches every tested number within 1 HP. The Dec 18, 2026 patch reduced max health per orb, so these numbers need retesting.",
    "table": {
     "1": 135.0,
     "2": 156.0,
@@ -6213,7 +6268,7 @@
       "4.5 × 3.65 blocks"
      ]
     ],
-    "note": "1 to 22 orbs are from tests after the Nov 27, 2026 patch; higher numbers are estimates from the formula and still need testing. Sizes are from tests before the patch. Width is measured left to right while facing forward. Knockback reduction maxes out at 15%."
+    "note": "1 to 22 orbs are from tests after the Nov 27, 2026 patch; higher numbers are estimates from the formula and still need testing. Sizes are from tests before the patch. Width is measured left to right while facing forward. Knockback reduction maxes out at 15%. The Dec 18, 2026 patch reduced max health per orb, so the HP column needs retesting."
    }
   ],
   "strategy": [
@@ -7499,7 +7554,7 @@
    {
     "name": "Carrot Seeds",
     "img": "images/items/carrot-seeds.png",
-    "note": "Cost: 60 iron",
+    "note": "Cost: 70 iron",
     "desc": "Grows in 40 seconds, then gives 1 diamond every 45 seconds."
    },
    {
@@ -7517,6 +7572,14 @@
   ],
   "abilities": [],
   "history": [
+   {
+    "type": "nerf",
+    "date": "Dec 18, 2026",
+    "title": "",
+    "changes": [
+     "Carrot price: 60 → 70 iron"
+    ]
+   },
    {
     "type": "nerf",
     "date": "Mar 13, 2026",
@@ -7759,7 +7822,7 @@
     "rows": [
      [
       "img:images/items/carrot-seeds.png|Carrot",
-      "60 iron",
+      "70 iron",
       "40s",
       "45s",
       "1 diamond"
@@ -9622,17 +9685,29 @@
   "diff": "hard",
   "hp": "100",
   "desc": "Place gumdrops bounce pads for extreme movement. Using a gumdrop bounce pad negates all fall damage and grants a shield.",
-  "adv": "Gingerbread Man can buy Gumdrop Bounce Pads for 40 iron each, with no limit on how many you buy or place. You can break your own gumdrops in one hit with any tool. Teammates can't pick them up. Enemies need 2 hits with shears, or about 5 hits with a pickaxe or axe.\nStepping on a gumdrop launches you 19 blocks into the air and gives you a 30 HP shield for 5 seconds. You can't get the shield again for 15 seconds, counting from when you first got it. Teammates can bounce on your gumdrops and get the shield too, but enemies can't use them. For 7 seconds after bouncing, you take no fall damage.\nIf you keep bouncing on the same gumdrop, each bounce goes 1 block lower. Stay off it for 5 seconds to get the full height back. You can't use gumdrops while Grounded (for example from Gloop).",
+  "adv": "Gingerbread Man can buy Gumdrop Bounce Pads for 40 iron each, and can have up to 10 placed at once. You can break your own gumdrops in one hit with any tool. Teammates can't pick them up. Enemies need 2 hits with shears, or about 5 hits with a pickaxe or axe.\nGumdrops launch you away from the surface they're stuck to. Put one on top of a block to bounce straight up 19 blocks, or stick one on the side of a block to launch sideways across the map. Enemies can use your gumdrops too, but only your team gets the shield.\nBouncing gives you a 20 HP shield for 5 seconds. Bouncing on a different gumdrop while your shield is still up refreshes it and adds more: +12 for the 2nd gumdrop, +6 for the 3rd and +3 for the 4th. For 7 seconds after bouncing, you take no fall damage.\nIf you keep bouncing on the same gumdrop, each bounce goes 1 block lower. Stay off it for 5 seconds to get the full height back. You can't use gumdrops while Grounded (for example from Gloop).",
   "items": [
    {
     "name": "Gumdrop Bounce Pad",
     "img": "images/items/gumdrop-bounce-pad.png",
-    "note": "40 iron, no limit",
-    "desc": "Launches you and teammates 19 blocks up, with no fall damage for 7 seconds. Gives a 30 HP shield for 5 seconds (15 second cooldown). Each bounce in a row goes 1 block lower; step off for 5 seconds to reset. You break it in one hit; enemies need 2 hits with shears or about 5 with a pickaxe or axe. Can't be used while Grounded."
+    "note": "40 iron, up to 10 placed",
+    "desc": "Launches you away from the surface it's stuck to: straight up 19 blocks from the top of a block, or sideways from the side. No fall damage for 7 seconds. Gives your team a 20 HP shield for 5 seconds, and chaining different gumdrops adds +12 / +6 / +3. Enemies can bounce on it too, but don't get the shield. You break it in one hit; enemies need 2 hits with shears or about 5 with a pickaxe or axe."
    }
   ],
   "abilities": [],
   "history": [
+   {
+    "type": "bal",
+    "date": "Dec 18, 2026",
+    "title": "",
+    "changes": [
+     "Gumdrops now launch you away from the surface they're stuck to (top = straight up, side = sideways)",
+     "Enemies can now use your gumdrops, but only your team gets the shield",
+     "You can place up to 10 gumdrops at once",
+     "Gumdrop shield: 30 → 20",
+     "Bouncing on a different gumdrop while shielded refreshes it and adds +12 / +6 / +3 shield (2nd / 3rd / 4th)"
+    ]
+   },
    {
     "type": "nerf",
     "date": "Jul 3, 2026",
@@ -9695,7 +9770,12 @@
    {
     "name": "Gumdrop Shield",
     "when": "Bouncing on a gumdrop",
-    "desc": "You and teammates get a 30 HP shield for 5 seconds. You can't get it again for 15 seconds, counting from when you first got it."
+    "desc": "You and teammates get a 20 HP shield for 5 seconds. Bouncing on a different gumdrop while it's up refreshes it and adds +12 (2nd), +6 (3rd) and +3 (4th)."
+   },
+   {
+    "name": "Sideways Launch",
+    "when": "Gumdrop on the side of a block",
+    "desc": "Gumdrops launch you away from the surface they're on, so side gumdrops send you flying across the map."
    },
    {
     "name": "Bounce Decay",
@@ -10846,13 +10926,13 @@
   "diff": "moderate",
   "hp": "30",
   "desc": "Upgrade your Talos Mech to increase shield and damage! Activate Self-Destruct to deal massive damage.",
-  "adv": "Hephaestus always has 30 HP and can't buy armor or swords, only mechs. You spawn in the Wood Mech, and each mech has a shield that takes the hits for you. Hephaestus himself is only 1 block tall, but mechs are about 3 blocks wide and 2 blocks tall. Mechs take much less knockback, and take less damage from projectiles the higher the tier (melee damage isn't reduced).\nEvery mech comes with its own chainsaw, which hits every 0.275 seconds with 5.5 block reach. Emerald and Void chainsaws also cause Bleed: 2 damage per second, lasting until 2 seconds after your last hit (hitting again resets it, but it never stacks).\nYour shield doesn't regenerate on its own. Use Self-Repair instead: it heals about 5% of your max shield per tick, with a bigger burst at the start, and takes about 15 seconds to go from empty to full. It has a 6 second cooldown, and can't be used again while a repair is still going. Getting hit stops the healing, you can't use your chainsaw for 1 second after pressing it, and Zapped reduces its healing.\nIf your shield breaks, you're knocked out of the mech, and it explodes 2 seconds later for about 48 damage, less the farther away you are. Out of the mech you only have 30 HP and the Tinker's Wrench. Use Summon Talos Mech to get back in: it has a 10 second cooldown and takes 3 seconds, during which you can't move.\nFrom the Diamond Mech up, you also get Self-Destruct (25 second cooldown). It launches the mech about 12 blocks in the direction you're facing and blows it up. The damage scales with your remaining shield: up to 275 with the Diamond Mech, 495 with Emerald and 695 with Void, or the same 48 as a broken mech if you're nearly out of shield.\nThe Emerald and Void Mechs also get Whirling Death (10 second cooldown): it hits every enemy within 7 blocks, even through walls, for the same damage as your chainsaw, and launches them 2 blocks into the air. It doesn't cause Bleed.",
+  "adv": "Hephaestus always has 30 HP and can't buy armor or swords, only mechs. You spawn in the Wood Mech, and each mech has a shield that takes the hits for you. Hephaestus himself is only 1 block tall, but mechs are about 3 blocks wide and 2 blocks tall. Mechs take much less knockback, and take less damage from projectiles the higher the tier (melee damage isn't reduced).\nEvery mech comes with its own chainsaw, which hits every 0.275 seconds with 5.5 block reach. Emerald and Void chainsaws also cause Bleed: 2 damage per second, lasting until 2 seconds after your last hit (hitting again resets it, but it never stacks).\nYour shield doesn't regenerate on its own. Use Self-Repair instead: it instantly heals 5% of your max shield, then about 5% per tick, and takes about 15 seconds to go from empty to full. It has a 6 second cooldown, and can't be used again while a repair is still going. Getting hit stops the healing, you can't use your chainsaw for 1 second after pressing it, and Zapped reduces its healing.\nIf your shield breaks, you're knocked out of the mech, and it explodes 2 seconds later for about 48 damage, less the farther away you are. Out of the mech you only have 30 HP and the Tinker's Wrench. Use Summon Talos Mech to get back in: it has a 10 second cooldown and takes 3 seconds, during which you can't move.\nFrom the Diamond Mech up, you also get Self-Destruct (25 second cooldown). It launches the mech about 12 blocks in the direction you're facing and blows it up. The damage scales with your remaining shield: up to 275 with the Diamond Mech, 495 with Emerald and 695 with Void, or the same 48 as a broken mech if you're nearly out of shield.\nThe Emerald and Void Mechs also get Whirling Death (10 second cooldown): it hits every enemy within 7 blocks, even through walls, for the same damage as your chainsaw, and launches them 2 blocks into the air. It doesn't cause Bleed.",
   "items": [
    {
     "name": "Wood Mech",
     "img": "images/items/mech-wood.png",
     "note": "Free (spawn)",
-    "desc": "110 shield and 0% less projectile damage. Comes with the Wood Chainsaw (25 damage)."
+    "desc": "110 shield and 0% less projectile damage. Comes with the Wood Chainsaw (22 damage)."
    },
    {
     "name": "Iron Mech",
@@ -10864,7 +10944,7 @@
     "name": "Diamond Mech",
     "img": "images/items/mech-diamond.png",
     "note": "7 emeralds",
-    "desc": "270 shield and 25% less projectile damage. Comes with the Diamond Chainsaw (42 damage). Self-Destruct deals up to 275."
+    "desc": "270 shield and 25% less projectile damage. Comes with the Diamond Chainsaw (44 damage). Self-Destruct deals up to 275."
    },
    {
     "name": "Emerald Mech",
@@ -10876,14 +10956,14 @@
     "name": "Void Mech",
     "img": "images/items/mech-void.png",
     "note": "40 emeralds",
-    "desc": "600 shield and 40% less projectile damage. Comes with the Void Chainsaw (65 damage). Hits also cause Bleed. Unlocks Whirling Death. Self-Destruct deals up to 695."
+    "desc": "600 shield and 40% less projectile damage. Comes with the Void Chainsaw (61 damage). Hits also cause Bleed. Unlocks Whirling Death. Self-Destruct deals up to 695."
    },
    {
     "name": "Wood Chainsaw",
     "img": "images/items/chainsaw-wood.png",
     "note": "Wood Mech",
-    "desc": "25 damage every 0.275s with 5.5 block reach.",
-    "dmg": 25,
+    "desc": "22 damage every 0.275s with 5.5 block reach.",
+    "dmg": 22,
     "cd": 0.275
    },
    {
@@ -10898,8 +10978,8 @@
     "name": "Diamond Chainsaw",
     "img": "images/items/chainsaw-diamond.png",
     "note": "Diamond Mech",
-    "desc": "42 damage every 0.275s with 5.5 block reach.",
-    "dmg": 42,
+    "desc": "44 damage every 0.275s with 5.5 block reach.",
+    "dmg": 44,
     "cd": 0.275
    },
    {
@@ -10914,8 +10994,8 @@
     "name": "Void Chainsaw",
     "img": "images/items/chainsaw-void.png",
     "note": "Void Mech",
-    "desc": "65 damage every 0.275s with 5.5 block reach. Each hit causes Bleed: 2 damage per second until 2 seconds after your last hit.",
-    "dmg": 65,
+    "desc": "61 damage every 0.275s with 5.5 block reach. Each hit causes Bleed: 2 damage per second until 2 seconds after your last hit.",
+    "dmg": 61,
     "cd": 0.275
    },
    {
@@ -10932,7 +11012,7 @@
     "name": "Self-Repair",
     "img": "images/abilities/ability-template.png",
     "note": "6s cooldown",
-    "desc": "Heals about 5% of your max shield per tick (bigger burst at the start), about 15 seconds from empty to full. Can't be used again during a repair. Stops when you get hit, locks your chainsaw for 1 second, and is weakened by Zapped.",
+    "desc": "Heals about 5% of your max shield per tick (instantly heals 5% at the start), about 15 seconds from empty to full. Can't be used again during a repair. Stops when you get hit, locks your chainsaw for 1 second, and is weakened by Zapped.",
     "cd": 6
    },
    {
@@ -10949,10 +11029,10 @@
     "name": "Whirling Death",
     "img": "images/abilities/ability-template.png",
     "note": "Emerald and Void Mech",
-    "desc": "Hits every enemy within 7 blocks, even through walls, for your chainsaw's damage (54 or 65) and launches them 2 blocks up. Doesn't cause Bleed.",
+    "desc": "Hits every enemy within 7 blocks, even through walls, for your chainsaw's damage (54 or 61) and launches them 2 blocks up. Doesn't cause Bleed.",
     "cd": 10,
-    "dmg": 65,
-    "dmgText": "54 / 65",
+    "dmg": 61,
+    "dmgText": "54 / 61",
     "nodps": true
    },
    {
@@ -10964,6 +11044,17 @@
    }
   ],
   "history": [
+   {
+    "type": "nerf",
+    "date": "Dec 18, 2026",
+    "title": "",
+    "changes": [
+     "Wood Chainsaw damage: 25 → 22",
+     "Diamond Chainsaw damage: 42 → 44",
+     "Void Chainsaw damage: 65 → 61",
+     "Instant healing from Self-Repair: 10% → 5% of max health"
+    ]
+   },
    {
     "type": "nerf",
     "date": "Nov 13, 2026",
@@ -11127,8 +11218,8 @@
       "img:images/items/mech-wood.png|Wood",
       "Free (spawn)",
       "110",
-      "25",
-      "91",
+      "22",
+      "80",
       "0%",
       "34",
       "—"
@@ -11147,8 +11238,8 @@
       "img:images/items/mech-diamond.png|Diamond",
       "7 emeralds",
       "270",
-      "42",
-      "153",
+      "44",
+      "160",
       "25%",
       "25.5",
       "275"
@@ -11167,8 +11258,8 @@
       "img:images/items/mech-void.png|Void",
       "40 emeralds",
       "600",
-      "65 + Bleed",
-      "236",
+      "61 + Bleed",
+      "222",
       "40%",
       "20.4",
       "695"
@@ -11192,7 +11283,7 @@
       "28, 37, 46, 55, 64, 73, 82, 91, 100, 109, 118, 127, 136, 145, 154, 163, 172, 180"
      ]
     ],
-    "note": "From tests. About 5% of max shield per tick; about 15 seconds from empty to full."
+    "note": "From tests. About 5% of max shield per tick; about 15 seconds from empty to full. Tested before the Dec 18, 2026 patch, which cut the instant heal from 10% to 5%."
    }
   ],
   "strategy": [
@@ -12430,6 +12521,17 @@
    }
   ],
   "history": [
+   {
+    "type": "buff",
+    "date": "Dec 18, 2026",
+    "title": "",
+    "changes": [
+     "Time between claw attacks: 0.55s → 0.45s",
+     "Claw Level 2 damage: 23 → 25 (split damage 9 → 10)",
+     "Claw Level 3 damage: 34 → 35 (split damage 12 → 13)",
+     "Claw Level 4 damage: 44 → 46 (split damage 15 → 16)"
+    ]
+   },
    {
     "type": "buff",
     "date": "Aug 21, 2026",
@@ -14603,14 +14705,22 @@
     "name": "Electric Jellyfish",
     "img": "images/abilities/ability-template.png",
     "note": "Within 15 blocks of a jellyfish",
-    "desc": "Every connected jellyfish zaps enemies within 9 blocks: 14 total with 1 jellyfish, up to 72 with 4. 40% armor penetration, applies Zapped 2.",
+    "desc": "Every connected jellyfish zaps enemies within 9 blocks: 11 total with 1 jellyfish, up to 72 with 4. 40% armor penetration, applies Zapped 2.",
     "cd": 9,
     "dmg": 72,
-    "dmgText": "14 / 30 / 48 / 72",
+    "dmgText": "11 / 30 / 48 / 72",
     "nodps": true
    }
   ],
   "history": [
+   {
+    "type": "nerf",
+    "date": "Dec 18, 2026",
+    "title": "",
+    "changes": [
+     "Jellyfish base damage: 14 → 11"
+    ]
+   },
    {
     "type": "buff",
     "date": "May 29, 2026",
@@ -14724,9 +14834,9 @@
     "rows": [
      [
       "1",
-      "14",
-      "14",
-      "14"
+      "11",
+      "11",
+      "11"
      ],
      [
       "2",
@@ -14747,7 +14857,7 @@
       "72"
      ]
     ],
-    "note": "The most one enemy can take from one activation. 40% armor penetration: 14 → 10.47 against leather (from tests). Each hit applies Zapped 2."
+    "note": "The most one enemy can take from one activation. 40% armor penetration: 11 → about 8.2 against leather. Each hit applies Zapped 2. 1 jellyfish is 11 since the Dec 18, 2026 patch; 2–4 jellyfish are from tests before it and need retesting."
    }
   ],
   "strategy": [
@@ -17101,6 +17211,15 @@
   ],
   "history": [
    {
+    "type": "nerf",
+    "date": "Dec 18, 2026",
+    "title": "",
+    "changes": [
+     "Reduced healing from the T2 and T3 staffs",
+     "Reduced knockback from the T3 staff"
+    ]
+   },
+   {
     "type": "buff",
     "date": "Sep 4, 2026",
     "title": "",
@@ -17230,7 +17349,7 @@
       "40s"
      ]
     ],
-    "note": "Radius and heal speed grow slowly up to 50%, then much faster up to 100%."
+    "note": "Radius and heal speed grow slowly up to 50%, then much faster up to 100%. Canopy II and III numbers are from before the Dec 18, 2026 nerf and need retesting."
    },
    {
     "title": "Healing per second",
@@ -17264,7 +17383,7 @@
       "5.6"
      ]
     ],
-    "note": "You heal 25% of what teammates heal."
+    "note": "You heal 25% of what teammates heal. Canopy II and III numbers are from before the Dec 18, 2026 nerf and need retesting."
    },
    {
     "title": "Knockback (Canopy II and III)",
@@ -17289,7 +17408,8 @@
       "100%",
       "0.75s"
      ]
-    ]
+    ],
+    "note": "Canopy II and III numbers are from before the Dec 18, 2026 nerf and need retesting."
    }
   ],
   "strategy": [
@@ -18920,29 +19040,41 @@
    "ranked": "C"
   },
   "diff": "easy",
-  "hp": "100",
-  "desc": "Play as Santa and call in high-explosive sleigh strafe runs!",
-  "adv": "Santa buys presents in the shop: the Santa Strafe for 60 iron (hold up to 3) and the Santa Siege for 200 iron (hold 1). Hold for 1 second to charge a throw to max range, which reaches up to 18 blocks.\nWhere a present lands, Santa's sleigh flies over after 1 second. A Strafe drops 4 TNT and a Siege drops 1 Siege TNT, each with a 2.5 second fuse. From the moment you throw it, it takes about 5.75 seconds for the TNT to drop and explode.\nThe TNT is normal TNT: up to 63 damage to a player, less the farther they are from the blast. The Siege is the normal Siege TNT, just dropped by the sleigh.",
+  "hp": "85",
+  "desc": "Claim chimneys around the map with colored presents. Teleport between your chimneys, and upgrade them to heal you, feed your team, or defend themselves.",
+  "adv": "Santa starts with 85 health and has no recall ability. Chimneys spawn around the map, and you claim them with colored presents from the shop. You can have up to 3 claimed chimneys at a time, and you can teleport to any of them until they're destroyed.\nThe color of the present decides what the chimney does. Use more presents of the same color to upgrade it.\nGreen presents increase Santa's max health, more with each upgrade.\nSilver presents give resources to every nearby teammate. Upgrading goes from iron to diamonds to emeralds.\nRed presents give your claimed chimneys health regen. At tier 4 they also increase your chimneys' max health, and at tier 7 you can throw explosive presents. Tier 4 needs at least 2 defense chimneys, and tier 7 needs 3.",
   "items": [
    {
-    "name": "Santa Strafe",
-    "img": "images/items/santa-strafe.png",
-    "note": "Cost: 60 iron",
-    "desc": "Hold up to 3. Throw up to 18 blocks (1 second to fully charge). The sleigh drops 4 TNT with a 2.5 second fuse, about 5.75 seconds after the throw. Each TNT does up to 63 damage, less farther from the blast.",
-    "nodps": true,
-    "dmg": 63,
-    "dmgText": "Up to 63 per TNT"
+    "name": "Green Present",
+    "desc": "Claims a chimney that increases Santa's max health. More green presents upgrade it further."
    },
    {
-    "name": "Santa Siege",
-    "img": "images/items/siege-tnt.png",
-    "note": "Cost: 200 iron",
-    "desc": "Hold 1. Throw up to 18 blocks (1 second to fully charge). The sleigh drops 1 Siege TNT with a 2.5 second fuse, about 5.75 seconds after the throw. Same as the normal Siege TNT.",
-    "nodps": true
+    "name": "Silver Present",
+    "desc": "Claims a chimney that gives resources to every nearby teammate. Upgrades go from iron to diamonds to emeralds."
+   },
+   {
+    "name": "Red Present",
+    "desc": "Claims a defense chimney that gives your claimed chimneys health regen. Tier 4 (needs 2 defense chimneys) also raises your chimneys' max health. Tier 7 (needs 3) lets you throw explosive presents."
    }
   ],
-  "abilities": [],
+  "abilities": [
+   {
+    "name": "Chimney Teleport",
+    "img": "images/abilities/ability-template.png",
+    "desc": "Teleport to any of your claimed chimneys, as long as it hasn't been destroyed."
+   }
+  ],
   "history": [
+   {
+    "type": "bal",
+    "date": "Dec 18, 2026",
+    "title": "",
+    "changes": [
+     "Reworked: Santa now claims chimneys around the map with Green, Silver and Red presents, and can teleport between them",
+     "Base health: 100 → 85, and no recall ability",
+     "Removed Santa Strafe and Santa Siege"
+    ]
+   },
    {
     "type": "buff",
     "date": "Aug 21, 2026",
@@ -19002,53 +19134,22 @@
    "badge": "images/bp/s3.webp",
    "rent": 2000
   },
-  "tables": [
+  "strategy": [],
+  "counter": [],
+  "bal": "weak",
+  "balWhy": "It's completely horrible. The throw range is really bad, and there's no reason to use it over Pirate Davey: Davey's range is at least triple Santa's, and 4 TNT costs the same (60 iron for a Strafe, or 2 TNT purchases at 30 iron each, which double to 4). It needs a complete rework.",
+  "passives": [
    {
-    "title": "Presents",
-    "head": [
-     "Present",
-     "Cost",
-     "Max held",
-     "Drops",
-     "Fuse"
-    ],
-    "rows": [
-     [
-      "img:images/items/santa-strafe.png|Santa Strafe",
-      "60 iron",
-      "3",
-      "4 TNT",
-      "2.5s"
-     ],
-     [
-      "img:images/items/siege-tnt.png|Santa Siege",
-      "200 iron",
-      "1",
-      "1 Siege TNT",
-      "2.5s"
-     ]
-    ],
-    "note": "1 second to charge a max range throw (18 blocks), 1 second before the sleigh arrives, about 5.75 seconds from throw to explosion. Each TNT does up to 63 damage to players, with falloff over distance."
-   }
-  ],
-  "strategy": [
-   {
-    "title": "Not just beds",
-    "text": "Use presents for more than bed breaking: throw them into fights at middle, or at Diamond Guardians when enemies are there, to support your teammates."
-   }
-  ],
-  "counter": [
-   {
-    "title": "Roof your bed",
-    "text": "Build a 1-layer wool or ceramic roof over your bed."
+    "name": "Chimney Limit",
+    "when": "Always",
+    "desc": "You can have up to 3 claimed chimneys at a time."
    },
    {
-    "title": "Watch the sky",
-    "text": "Watch out for TNT dropping near you."
+    "name": "No Recall",
+    "when": "Always",
+    "desc": "Santa starts with 85 health and can't recall."
    }
-  ],
-  "bal": "weak",
-  "balWhy": "It's completely horrible. The throw range is really bad, and there's no reason to use it over Pirate Davey: Davey's range is at least triple Santa's, and 4 TNT costs the same (60 iron for a Strafe, or 2 TNT purchases at 30 iron each, which double to 4). It needs a complete rework."
+  ]
  },
  {
   "name": "Sheep Herder",
@@ -22816,7 +22917,7 @@
   "diff": "moderate",
   "hp": "100",
   "desc": "Warp around and confuse your enemies with evasive combat. Every time you use Rift Warp you gain a buff that allows you to reduce Rift Warp's cooldown with melee attacks. You can also use Rift Rewind to teleport back to your last warp point.",
-  "adv": "Rift Warp (20 second cooldown) sends Trixie through a rift 9 blocks in the direction you're looking. It can't go through walls. A portal opens where you land and stays for about 6 seconds, and you get Rift Madness for that time.\nWhile Rift Madness is active, Rift Rewind takes you back to that portal from anywhere, and every melee hit on an enemy takes 3 seconds off Rift Warp's cooldown. Using a Telepearl while a portal is open closes it.\nIf you use Rift Warp while falling fast or after a cannon launch, you don't move or get a portal, but the cooldown is still used up.",
+  "adv": "Rift Warp (20 second cooldown) sends Trixie through a rift 9 blocks in the direction you're looking. It can't go through walls. A portal opens where you land and stays for about 6 seconds, and you get Rift Madness for that time.\nWhile Rift Madness is active, Rift Rewind takes you back to that portal from anywhere, and every melee hit on an enemy takes 3 seconds off Rift Warp's cooldown. Using a Telepearl while a portal is open closes it.\nIf you use Rift Warp while falling fast or after a cannon launch, you don't move or get a portal, but the cooldown is still used up.\nYou gain 10 shield every time you teleport.",
   "items": [],
   "abilities": [
    {
@@ -22835,6 +22936,14 @@
    }
   ],
   "history": [
+   {
+    "type": "buff",
+    "date": "Dec 18, 2026",
+    "title": "",
+    "changes": [
+     "Gain 10 shield when you teleport"
+    ]
+   },
    {
     "type": "bal",
     "date": "Feb 27, 2026",
@@ -22927,6 +23036,13 @@
    {
     "name": "Harlequin Skin",
     "img": "images/skins/trixie-harlequin.webp"
+   }
+  ],
+  "passives": [
+   {
+    "name": "Rift Shield",
+    "when": "When you teleport",
+    "desc": "Gain 10 shield."
    }
   ]
  },
@@ -26515,18 +26631,36 @@
   "diff": "moderate",
   "hp": "100",
   "desc": "Let out a Glacier Roar to temporarily freeze nearby blocks. Frozen blocks can be destroyed extremely fast.",
-  "adv": "Yeti's Glacial Roar freezes the blocks around you in every direction, 2 layers deep: in front, behind, above and below. Frozen blocks are brittle and 80% easier to break, the same effect as Krystal's Freeze. With a wooden pickaxe you can break obsidian in about 6 hits. The ice lasts about 7 seconds, and the ability has a 35 second cooldown.",
+  "adv": "Yeti's Glacial Roar freezes the blocks around you in every direction, 2 layers deep: in front, behind, above and below. Frozen blocks are brittle and 80% easier to break, the same effect as Krystal's Freeze. With a wooden pickaxe you can break obsidian in about 6 hits. The ice lasts about 7 seconds, and the ability has a 35 second cooldown.\nYeti can also build a Snow Den around himself for 5 seconds, as cover while you mine into a bed defense. Using Glacial Roar from inside sends the snow blocks flying, dealing 15 damage to nearby enemies, knocking them back and slowing them for 1.5 seconds.\nGlacial Roar also makes nearby enemies nearsighted for 5 seconds and leaves Yeti Enraged for 4 seconds: you move 10% faster and break blocks 10% faster (not beds). Break 3 frozen blocks while Enraged to charge Primal Strength, which gives your next melee hit 25% more knockback.",
   "items": [],
   "abilities": [
    {
     "name": "Glacial Roar",
     "img": "images/abilities/ability-template.png",
     "cd": 35,
-    "desc": "Freezes blocks around you 2 layers deep in every direction. Frozen blocks are 80% easier to break (obsidian in about 6 hits with a wooden pickaxe) for about 7 seconds.",
+    "desc": "Freezes blocks around you 2 layers deep in every direction. Frozen blocks are 80% easier to break (obsidian in about 6 hits with a wooden pickaxe) for about 7 seconds. Also makes nearby enemies nearsighted for 5 seconds and Enrages you for 4 seconds (10% faster movement and block breaking, not beds).",
+    "nodps": true
+   },
+   {
+    "name": "Snow Den",
+    "img": "images/abilities/ability-template.png",
+    "desc": "Build a den of snow around yourself for 5 seconds. Roaring from inside launches the snow, dealing 15 damage, knocking back and slowing nearby enemies for 1.5 seconds.",
+    "dmg": 15,
     "nodps": true
    }
   ],
   "history": [
+   {
+    "type": "bal",
+    "date": "Dec 18, 2026",
+    "title": "",
+    "changes": [
+     "New Snow Den: build a snow den around yourself for 5s; roaring inside launches the snow for 15 damage, knockback and a 1.5s slow",
+     "Glacial Roar now makes nearby enemies nearsighted for 5s",
+     "Glacial Roar now Enrages Yeti for 4s: +10% movement speed and +10% block breaking speed (not beds)",
+     "New Primal Strength: break 3 frozen blocks while Enraged for +25% knockback on your next melee hit"
+    ]
+   },
    {
     "type": "buff",
     "date": "Sep 19, 2025",
@@ -26620,7 +26754,19 @@
    }
   ],
   "bal": "weak",
-  "balWhy": "Its only purpose is bed breaking, and plenty of kits do that better while also having abilities that help with fighting or movement. Yeti can only break beds, and its ability isn't even unique anymore."
+  "balWhy": "Its only purpose is bed breaking, and plenty of kits do that better while also having abilities that help with fighting or movement. Yeti can only break beds, and its ability isn't even unique anymore.",
+  "passives": [
+   {
+    "name": "Enraged",
+    "when": "4 seconds after Glacial Roar",
+    "desc": "10% faster movement and 10% faster block breaking (not beds)."
+   },
+   {
+    "name": "Primal Strength",
+    "when": "Break 3 frozen blocks while Enraged",
+    "desc": "Your next melee hit has 25% more knockback."
+   }
+  ]
  },
  {
   "name": "Yuzi",
