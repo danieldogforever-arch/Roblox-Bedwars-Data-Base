@@ -145,10 +145,10 @@
   "img": "images/kits/adetunde.webp",
   "cls": "Fighter",
   "tiers": {
-   "list7": "A",
+   "list7": "S",
    "casual": "S",
-   "list4": "B",
-   "list5": "A",
+   "list4": "A",
+   "list5": "S",
    "list6": "S",
    "ranked": "A"
   },
@@ -898,7 +898,7 @@
    "duels": "A",
    "list4": "A",
    "list5": "A",
-   "list6": "B",
+   "list6": "S",
    "ranked": "S"
   },
   "diff": "extreme",
@@ -2066,7 +2066,7 @@
   "img": "images/kits/barbarian.webp",
   "cls": "Fighter",
   "tiers": {
-   "list7": "B",
+   "list7": "A",
    "casual": "S",
    "list4": "A",
    "list5": "S",
@@ -4364,6 +4364,7 @@
   "tiers": {
    "list7": "A",
    "casual": "A",
+   "duels": "A",
    "list4": "A",
    "list5": "A",
    "list6": "S",
@@ -5928,7 +5929,7 @@
   "img": "images/kits/eldertree.webp",
   "cls": "Tank",
   "tiers": {
-   "list7": "OP",
+   "list7": "A",
    "casual": "A",
    "duels": "S",
    "list4": "S",
@@ -7589,7 +7590,7 @@
   "tiers": {
    "list7": "OP",
    "casual": "S",
-   "list5": "A",
+   "list5": "S",
    "list6": "B",
    "ranked": "F"
   },
@@ -9721,10 +9722,10 @@
   "img": "images/kits/gingerbread-man.webp",
   "cls": "Support",
   "tiers": {
-   "list7": "A",
+   "list7": "C",
    "casual": "A",
    "duels": "A",
-   "list4": "A",
+   "list4": "B",
    "list5": "S",
    "list6": "A",
    "ranked": "A"
@@ -10829,6 +10830,7 @@
   "tiers": {
    "list7": "B",
    "casual": "S",
+   "duels": "A",
    "list4": "A",
    "list5": "S",
    "list6": "OP",
@@ -10962,11 +10964,11 @@
   "img": "images/kits/hephaestus.webp",
   "cls": "Tank",
   "tiers": {
-   "list7": "S",
-   "casual": "A",
-   "duels": "OP",
-   "list4": "OP",
-   "list5": "S",
+   "list7": "A",
+   "casual": "B",
+   "duels": "S",
+   "list4": "A",
+   "list5": "A",
    "list6": "B",
    "ranked": "S"
   },
@@ -11379,9 +11381,9 @@
   "img": "images/kits/ignis.webp",
   "cls": "Support",
   "tiers": {
-   "list7": "C",
+   "list7": "A",
    "casual": "C",
-   "list4": "B",
+   "list4": "A",
    "list5": "B",
    "list6": "C",
    "ranked": "C"
@@ -12500,12 +12502,12 @@
   "img": "images/kits/kaida.webp",
   "cls": "Fighter",
   "tiers": {
-   "list7": "C",
-   "casual": "B",
-   "duels": "S",
+   "list7": "B",
+   "casual": "S",
+   "duels": "OP",
    "list4": "A",
    "list5": "A",
-   "list6": "C",
+   "list6": "B",
    "ranked": "B"
   },
   "diff": "extreme",
@@ -18769,6 +18771,7 @@
   "tiers": {
    "list7": "A",
    "casual": "A",
+   "duels": "A",
    "list4": "B",
    "list5": "S",
    "list6": "B",
@@ -19080,9 +19083,10 @@
   "img": "images/kits/santa.webp",
   "cls": "Support",
   "tiers": {
-   "list7": "F",
-   "casual": "C",
-   "list5": "C",
+   "list7": "OP",
+   "casual": "OP",
+   "list4": "B",
+   "list5": "OP",
    "list6": "F",
    "ranked": "C"
   },
@@ -23039,11 +23043,12 @@
   "img": "images/kits/trixie.webp",
   "cls": "Fighter",
   "tiers": {
-   "list7": "C",
-   "casual": "C",
-   "list4": "B",
+   "list7": "B",
+   "casual": "B",
+   "duels": "S",
+   "list4": "A",
    "list5": "C",
-   "list6": "C",
+   "list6": "A",
    "ranked": "C"
   },
   "diff": "moderate",
@@ -26754,8 +26759,9 @@
   "img": "images/kits/yeti.webp",
   "cls": "Destroyer",
   "tiers": {
-   "list7": "B",
-   "casual": "C",
+   "list7": "S",
+   "casual": "B",
+   "duels": "A",
    "list5": "C",
    "list6": "F",
    "ranked": "B"

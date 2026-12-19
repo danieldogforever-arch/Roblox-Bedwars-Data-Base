@@ -11,7 +11,7 @@
     {
      "label": "OP",
      "kits": [
-      "Eldertree",
+      "Santa",
       "Taliyah",
       "Farmer Cletus"
      ]
@@ -19,28 +19,29 @@
     {
      "label": "S",
      "kits": [
-      "Axolotl Amy",
       "Nyoka",
       "Silas",
       "Star Collector Stella",
       "Infernal Shielder",
       "Freiya",
-      "Conqueror",
-      "Hephaestus",
       "Alchemist",
       "Zeno",
       "Pirate Davey",
       "Baker",
-      "Nahla",
+      "Axolotl Amy",
       "Beekeeper Beatrix",
       "Milo",
       "Lassy",
+      "Nahla",
       "Krystal",
       "Pyro",
       "Miner",
       "Lucía",
+      "Adetunde",
       "Sheep Herder",
-      "Terra"
+      "Terra",
+      "Yeti",
+      "Conqueror"
      ]
     },
     {
@@ -48,26 +49,27 @@
      "kits": [
       "Zola",
       "Whisper",
+      "Eldertree",
       "Wren",
-      "Gingerbread Man",
       "Void Knight",
       "Trinity",
       "Warrior",
       "Sheila",
+      "Barbarian",
       "Jade",
       "Nyx",
       "Martin",
       "Grove",
       "Marrow",
       "Raven",
+      "Bounty Hunter",
       "Uma",
       "Cobalt",
+      "Hephaestus",
       "Ares",
       "Abaddon",
-      "Adetunde",
       "Bekzat",
       "Lyla",
-      "Bounty Hunter",
       "Builder",
       "Cogsworth",
       "Flora",
@@ -76,18 +78,18 @@
       "Sophia",
       "Void Regent",
       "Death Adder",
+      "Ignis",
       "Crocowolf"
      ]
     },
     {
      "label": "B",
      "kits": [
-      "Noelle",
       "Umbra",
+      "Kaida",
+      "Noelle",
       "Aery",
-      "Barbarian",
       "Fisherman",
-      "Yeti",
       "Frosty",
       "Melody",
       "Spirit Catcher",
@@ -111,6 +113,7 @@
       "Triton",
       "Vanessa",
       "Vulcan",
+      "Trixie",
       "Smoke",
       "Xu'rot"
      ]
@@ -118,25 +121,23 @@
     {
      "label": "C",
      "kits": [
+      "Gingerbread Man",
       "Caitlyn",
       "Metal Detector",
-      "Marina",
       "Zephyr",
       "Drill",
       "Crypt",
-      "Kaida",
       "Agni",
       "Lian",
       "Arachne",
       "Ragnar",
       "Grim Reaper",
-      "Ignis",
-      "Styx",
       "Warden",
+      "Styx",
       "Gompy",
       "Whim",
       "Ember",
-      "Trixie",
+      "Marina",
       "Yuzi",
       "Yamini",
       "Marcel",
@@ -146,14 +147,24 @@
     {
      "label": "F",
      "kits": [
-      "Santa",
       "Isabel",
       "Zenith",
       "Gregory"
      ]
     }
    ],
-   "prev": {}
+   "prev": {
+    "Santa": "F",
+    "Adetunde": "A",
+    "Yeti": "B",
+    "Eldertree": "OP",
+    "Barbarian": "B",
+    "Hephaestus": "S",
+    "Ignis": "C",
+    "Kaida": "C",
+    "Trixie": "C",
+    "Gingerbread Man": "A"
+   }
   },
   {
    "id": "casual",
@@ -166,6 +177,7 @@
     {
      "label": "OP",
      "kits": [
+      "Santa",
       "Miner",
       "Eldric"
      ]
@@ -201,6 +213,7 @@
       "Whisper",
       "Zola",
       "Zephyr",
+      "Kaida",
       "Pyro",
       "Trinity"
      ]
@@ -209,7 +222,6 @@
      "label": "A",
      "kits": [
       "Frosty",
-      "Hephaestus",
       "Ares",
       "Bekzat",
       "Cogsworth",
@@ -248,16 +260,18 @@
     {
      "label": "B",
      "kits": [
+      "Hephaestus",
+      "Trixie",
       "Martin",
       "Grove",
       "Agni",
       "Arachne",
       "Freiya",
+      "Yeti",
       "Axolotl Amy",
       "Builder",
       "Death Adder",
       "Elektra",
-      "Kaida",
       "Krystal",
       "Lucía",
       "Lyla",
@@ -290,14 +304,11 @@
       "Ember",
       "Infernal Shielder",
       "Lian",
-      "Marina",
       "Metal Detector",
-      "Santa",
       "Smoke",
-      "Trixie",
       "Warden",
       "Xu'rot",
-      "Yeti"
+      "Marina"
      ]
     },
     {
@@ -308,7 +319,13 @@
      ]
     }
    ],
-   "prev": {}
+   "prev": {
+    "Santa": "C",
+    "Kaida": "B",
+    "Hephaestus": "A",
+    "Trixie": "C",
+    "Yeti": "C"
+   }
   },
   {
    "id": "duels",
@@ -322,7 +339,7 @@
      "label": "OP",
      "kits": [
       "Sigrid",
-      "Hephaestus"
+      "Kaida"
      ]
     },
     {
@@ -333,7 +350,6 @@
       "Nazar",
       "Flora",
       "Bounty Hunter",
-      "Kaida",
       "Lassy",
       "Spirit Catcher",
       "Frosty",
@@ -343,7 +359,9 @@
       "Elektra",
       "Milo",
       "Arachne",
-      "Terra"
+      "Terra",
+      "Trixie",
+      "Hephaestus"
      ]
     },
     {
@@ -366,19 +384,26 @@
       "Kaliyah",
       "Silas",
       "Whim",
-      "Ares",
       "Death Adder",
       "Melody",
       "Evelynn",
+      "Ares",
+      "Yeti",
       "Sheep Herder",
       "Merchant Marco",
       "Ragnar",
       "Zola",
+      "Hannah",
+      "Crocowolf",
+      "Raven",
       "Yamini"
      ]
     }
    ],
-   "prev": {}
+   "prev": {
+    "Kaida": "S",
+    "Hephaestus": "OP"
+   }
   },
   {
    "id": "list4",
@@ -394,15 +419,13 @@
       "Flora",
       "Nazar",
       "Spirit Catcher",
-      "Terra",
-      "Hephaestus"
+      "Terra"
      ]
     },
     {
      "label": "S",
      "kits": [
       "Cobalt",
-      "Eldertree",
       "Umeko",
       "Zarrah",
       "Marrow",
@@ -413,6 +436,7 @@
       "Lassy",
       "Silas",
       "Kaliyah",
+      "Eldertree",
       "Bekzat",
       "Pirate Davey",
       "Skoll",
@@ -424,6 +448,9 @@
      "kits": [
       "Jade",
       "Milo",
+      "Adetunde",
+      "Trixie",
+      "Hephaestus",
       "Lian",
       "Miner",
       "Infernal Shielder",
@@ -438,7 +465,6 @@
       "Alchemist",
       "Trinity",
       "Ramil",
-      "Gingerbread Man",
       "Yuzi",
       "Sheep Herder",
       "Hannah",
@@ -452,7 +478,8 @@
       "Ragnar",
       "Umbra",
       "Whim",
-      "Eldric"
+      "Eldric",
+      "Ignis"
      ]
     },
     {
@@ -461,14 +488,13 @@
       "Freiya",
       "Xu'rot",
       "Axolotl Amy",
-      "Adetunde",
-      "Ignis",
+      "Gingerbread Man",
       "Raven",
       "Abaddon",
       "Yamini",
-      "Trixie",
       "Melody",
       "Death Adder",
+      "Santa",
       "Jack",
       "Warden",
       "Cogsworth",
@@ -486,7 +512,13 @@
      ]
     }
    ],
-   "prev": {}
+   "prev": {
+    "Adetunde": "B",
+    "Trixie": "B",
+    "Hephaestus": "OP",
+    "Ignis": "B",
+    "Gingerbread Man": "A"
+   }
   },
   {
    "id": "list5",
@@ -500,6 +532,7 @@
      "label": "OP",
      "kits": [
       "Taliyah",
+      "Santa",
       "Pyro",
       "Wren",
       "Jade",
@@ -527,29 +560,30 @@
       "Aery",
       "Grove",
       "Axolotl Amy",
-      "Hephaestus",
       "Barbarian",
       "Pirate Davey",
       "Cobalt",
       "Martin",
+      "Adetunde",
       "Zeno",
-      "Miner"
+      "Miner",
+      "Farmer Cletus"
      ]
     },
     {
      "label": "A",
      "kits": [
-      "Farmer Cletus",
       "Warrior",
       "Infernal Shielder",
       "Jack",
+      "Kaida",
       "Fisherman",
       "Sheep Herder",
+      "Hephaestus",
       "Lani",
       "Whisper",
       "Zephyr",
       "Conqueror",
-      "Adetunde",
       "Alchemist",
       "Nazar",
       "Builder",
@@ -561,7 +595,6 @@
       "Drill",
       "Grim Reaper",
       "Spirit Catcher",
-      "Kaida",
       "Lucía",
       "Milo",
       "Umeko",
@@ -625,7 +658,6 @@
       "Marina",
       "Ragnar",
       "Yeti",
-      "Santa",
       "Noelle",
       "Marcel",
       "Warden"
@@ -641,7 +673,12 @@
      ]
     }
    ],
-   "prev": {}
+   "prev": {
+    "Santa": "C",
+    "Adetunde": "A",
+    "Farmer Cletus": "A",
+    "Hephaestus": "S"
+   }
   },
   {
    "id": "list6",
@@ -686,7 +723,8 @@
       "Terra",
       "Yamini",
       "Spirit Catcher",
-      "Void Regent"
+      "Void Regent",
+      "Alchemist"
      ]
     },
     {
@@ -714,15 +752,16 @@
       "Taliyah",
       "Whisper",
       "Xu'rot",
-      "Warden"
+      "Warden",
+      "Trixie"
      ]
     },
     {
      "label": "B",
      "kits": [
+      "Kaida",
       "Abaddon",
       "Agni",
-      "Alchemist",
       "Arachne",
       "Bekzat",
       "Cogsworth",
@@ -769,8 +808,6 @@
       "Grove",
       "Vulcan",
       "Ignis",
-      "Kaida",
-      "Trixie",
       "Lani",
       "Lyla",
       "Whim",
@@ -796,7 +833,11 @@
      ]
     }
    ],
-   "prev": {}
+   "prev": {
+    "Alchemist": "B",
+    "Trixie": "C",
+    "Kaida": "C"
+   }
   },
   {
    "id": "ranked",
