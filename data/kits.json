@@ -12464,43 +12464,43 @@
   "diff": "extreme",
   "hp": "100",
   "desc": "Summon a powerful dragon's claw to swipe multiple enemies at once, or summon a dragon head through a rune below you to damage all surrounding enemies. Upgrade your claw and summon attack by damaging enemies with your summon spell.",
-  "adv": "Kaida spawns with Summoner Claw Tier I. Claws swipe everyone up to 7 blocks in front of you and 3 blocks wide, every 0.67 seconds. The more enemies you hit, the less each one takes.\nSummon calls a dragon anywhere you aim within 15 blocks. It strikes everyone in its radius after charging, and hits enemies up to 2 blocks above it. Each claw tier adds a charge bar and a bigger max radius: 3.5 blocks at Tier I (1 bar), 5 at Tier II, 6 at Tier III and 7 at Tier IV (4 bars, about 2 seconds to fully charge). Press the ability again to cast early at a smaller size. Summon has a 20 second cooldown after the dragon hits.\nHitting enemies with Summon fills your upgrade bar. Tier I needs 2 hits (50% each). Tier II gives 33% per enemy hit, up to 66% per cast (3 hits). Tier III gives 20% per enemy, up to 60% per cast (5 hits). Dying takes away one hit's worth of progress, but you never drop back a claw tier. Extra progress doesn't carry over when you upgrade. Tier IV is the max.\nClaws and Summon have no armor penetration (from tests).",
+  "adv": "Kaida spawns with Summoner Claw Tier I. Claws swipe everyone up to 7 blocks in front of you and 3 blocks wide, every 0.45 seconds. The more enemies you hit, the less each one takes.\nSummon calls a dragon anywhere you aim within 15 blocks. It strikes everyone in its radius after charging, and hits enemies up to 2 blocks above it. Each claw tier adds a charge bar and a bigger max radius: 3.5 blocks at Tier I (1 bar), 5 at Tier II, 6 at Tier III and 7 at Tier IV (4 bars, about 2 seconds to fully charge). Press the ability again to cast early at a smaller size. Summon has a 20 second cooldown after the dragon hits.\nHitting enemies with Summon fills your upgrade bar. Tier I needs 2 hits (50% each). Tier II gives 33% per enemy hit, up to 66% per cast (3 hits). Tier III gives 20% per enemy, up to 60% per cast (5 hits). Dying takes away one hit's worth of progress, but you never drop back a claw tier. Extra progress doesn't carry over when you upgrade. Tier IV is the max.\nClaws and Summon have no armor penetration (from tests).",
   "items": [
    {
     "name": "Summoner Claw Tier I (Stone)",
     "img": "images/items/summoner-claw-1.png",
     "note": "Spawn with it",
-    "desc": "Hits everyone in a 7 block reach, 3 blocks wide: 26 damage to 1 enemy, 23 each to 2, 22 each to 3 or more. Every 0.67s. Summon: 3.5 block radius, 35 / 27 / 25 damage.",
+    "desc": "Hits everyone in a 7 block reach, 3 blocks wide: 26 damage to 1 enemy, 23 each to 2, 22 each to 3 or more. Every 0.45s. Summon: 3.5 block radius, 35 / 27 / 25 damage.",
     "dmg": 26,
-    "cd": 0.67,
+    "cd": 0.45,
     "dmgText": "26 (1) / 23 (2) / 22 (3+)"
    },
    {
     "name": "Summoner Claw Tier II (Iron)",
     "img": "images/items/summoner-claw-2.png",
     "note": "Upgrade 1→2",
-    "desc": "Hits everyone in a 7 block reach, 3 blocks wide: 32 damage to 1 enemy, 28 each to 2, 26 each to 3 or more. Every 0.67s. Summon: 5 block radius, 49 / 39 / 36 damage.",
-    "dmg": 32,
-    "cd": 0.67,
-    "dmgText": "32 (1) / 28 (2) / 26 (3+)"
+    "desc": "Hits everyone in a 7 block reach, 3 blocks wide: 35 damage to 1 enemy, 30 each to 2, 29 each to 3 or more. Every 0.45s. Summon: 5 block radius, 49 / 39 / 36 damage.",
+    "dmg": 35,
+    "cd": 0.45,
+    "dmgText": "35 (1) / 30 (2) / 29 (3+)"
    },
    {
     "name": "Summoner Claw Tier III (Diamond)",
     "img": "images/items/summoner-claw-3.png",
     "note": "Upgrade 2→3",
-    "desc": "Hits everyone in a 7 block reach, 3 blocks wide: 46 damage to 1 enemy, 40 each to 2, 38 each to 3 or more. Every 0.67s. Summon: 6 block radius, 60 / 50 / 46 damage.",
-    "dmg": 46,
-    "cd": 0.67,
-    "dmgText": "46 (1) / 40 (2) / 38 (3+)"
+    "desc": "Hits everyone in a 7 block reach, 3 blocks wide: 48 damage to 1 enemy, 42 each to 2, 40 each to 3 or more. Every 0.45s. Summon: 6 block radius, 60 / 50 / 46 damage.",
+    "dmg": 48,
+    "cd": 0.45,
+    "dmgText": "48 (1) / 42 (2) / 40 (3+)"
    },
    {
     "name": "Summoner Claw Tier IV (Emerald)",
     "img": "images/items/summoner-claw-4.png",
     "note": "Upgrade 3→4",
-    "desc": "Hits everyone in a 7 block reach, 3 blocks wide: 59 damage to 1 enemy, 52 each to 2, 49 each to 3 or more. Every 0.67s. Summon: 7 block radius, 75 / 65 / 61 damage.",
-    "dmg": 59,
-    "cd": 0.67,
-    "dmgText": "59 (1) / 52 (2) / 49 (3+)"
+    "desc": "Hits everyone in a 7 block reach, 3 blocks wide: 62 damage to 1 enemy, 54 each to 2, 52 each to 3 or more. Every 0.45s. Summon: 7 block radius, 75 / 65 / 61 damage.",
+    "dmg": 62,
+    "cd": 0.45,
+    "dmgText": "62 (1) / 54 (2) / 52 (3+)"
    }
   ],
   "abilities": [
@@ -12752,31 +12752,31 @@
       "26",
       "23",
       "22",
-      "38.8"
+      "57.8"
      ],
      [
       "img:images/items/summoner-claw-2.png|II (Iron)",
-      "32",
-      "28",
-      "26",
-      "47.8"
+      "35",
+      "30",
+      "29",
+      "77.8"
      ],
      [
       "img:images/items/summoner-claw-3.png|III (Diamond)",
-      "46",
+      "48",
+      "42",
       "40",
-      "38",
-      "68.7"
+      "106.7"
      ],
      [
       "img:images/items/summoner-claw-4.png|IV (Emerald)",
-      "59",
+      "62",
+      "54",
       "52",
-      "49",
-      "88.1"
+      "137.8"
      ]
     ],
-    "note": "Damage each enemy takes. 7 block reach, 3 blocks wide, 0.67s cooldown. No armor penetration."
+    "note": "Damage each enemy takes, from tests after the Dec 18, 2026 patch. 7 block reach, 3 blocks wide, 0.45s cooldown. No armor penetration."
    },
    {
     "title": "Summon",
@@ -19031,7 +19031,7 @@
  {
   "name": "Santa",
   "img": "images/kits/santa.webp",
-  "cls": "Destroyer",
+  "cls": "Support",
   "tiers": {
    "list7": "F",
    "casual": "C",
@@ -19042,25 +19042,25 @@
   "diff": "easy",
   "hp": "85",
   "desc": "Claim chimneys around the map with colored presents. Teleport between your chimneys, and use them to get resources, more HP, or explosive presents.",
-  "adv": "Santa spawns with 85 HP and has no recall. Chimneys spawn around the map, and when you're within 27 blocks of one, an icon shows which present it accepts. Each chimney takes 1 present. The shop sells 3 presents for 20 iron each, and you can only carry 1 at a time. You can have up to 3 claimed chimneys at once; to use another one, you have to break one of yours first.\nGray presents make a Resource Chimney. Every 30 seconds it drops resources to every teammate within 3 blocks of it: 20 iron, 2 diamonds or 3 emeralds, depending on how many presents you've put in. If nobody is in the circle, it gives nothing and the 30 second cycle starts over.\nGreen presents give Santa +5 max HP per chimney, up to +15.\nRed presents give your chimneys health regen, and it takes 3 to max out. At tier 4 (your 2nd red chimney) your chimneys also get more max health, and at tier 7 (your 3rd) every present becomes throwable and explodes for 80 damage against no armor, plus some block damage.\nEnemies can break your chimneys: 5 hits with a diamond pickaxe normally, or 10 once the red present's tier 4 is active. TNT and fireballs also destroy them.\nTeleport (10 second cooldown) takes you to your selected chimney, as long as it has at least 1 present in it, and takes 4 seconds to arrive. Cycle Chimney (no cooldown) switches which chimney you'll teleport to.",
+  "adv": "Santa spawns with 85 HP and doesn't have the normal recall ability. Chimneys spawn around the map, and when you're within 27 blocks of one, an icon shows which present it accepts. Each chimney only accepts one color, and holds up to 3 presents. The shop sells 3 presents for 20 iron each, and you can only carry 1 at a time. You can have up to 3 claimed chimneys at once; to use another one, you have to break one of yours first.\nGray presents make a Resource Chimney. Every 30 seconds it drops resources to every teammate within 3 blocks of it: 20 iron with 1 present, 2 diamonds with 2, and 2 emeralds with 3. If nobody is in the circle, it gives nothing and the 30 second cycle starts over.\nGreen presents give Santa +5 max HP per present: up to +15 per chimney, and +45 with 3 full chimneys.\nRed presents give your chimneys health regen, maxed out with 3 presents (1 full chimney). Tier 4 (the first present in a 2nd red chimney) also gives your chimneys more max health, and tier 7 (the first present in a 3rd) makes every present throwable. A thrown present explodes for 80 damage against no armor, plus some block damage, and is used up, so you have to buy it again.\nEnemies can break your chimneys: 5 hits with a diamond pickaxe normally, or 10 once red tier 4 is active. TNT and fireballs also destroy them.\nTeleport (10 second cooldown) takes you to your selected chimney, as long as it has at least 1 present in it, and takes 4 seconds to arrive. Cycle Chimney (no cooldown) switches which chimney you'll teleport to.",
   "items": [
    {
     "name": "Gray Present",
     "img": "images/items/present-gray.png",
     "note": "Cost: 20 iron",
-    "desc": "Makes a Resource Chimney. Every 30 seconds it drops 20 iron, 2 diamonds or 3 emeralds (depending on how many presents are in it) to every teammate within 3 blocks. Nobody in range means nothing drops, and the 30 second cycle restarts."
+    "desc": "Makes a Resource Chimney. Every 30 seconds it drops resources to every teammate within 3 blocks: 20 iron (1 present), 2 diamonds (2) or 2 emeralds (3). Nobody in range means nothing drops, and the 30 second cycle restarts."
    },
    {
     "name": "Green Present",
     "img": "images/items/present-green.png",
     "note": "Cost: 20 iron",
-    "desc": "+5 max HP for Santa per chimney, up to +15."
+    "desc": "+5 max HP for Santa per present. Up to +15 per chimney, and +45 with 3 full chimneys."
    },
    {
     "name": "Red Present",
     "img": "images/items/present-red.png",
     "note": "Cost: 20 iron",
-    "desc": "Gives your chimneys health regen, maxed at 3 presents. Tier 4 (2nd red chimney): more chimney max health (10 diamond pickaxe hits instead of 5). Tier 7 (3rd red chimney): every present becomes throwable and explodes for 80 damage against no armor, plus some block damage.",
+    "desc": "Gives your chimneys health regen, maxed at 3 presents. Tier 4 (1st present in a 2nd red chimney): more chimney max health (10 diamond pickaxe hits instead of 5). Tier 7 (1st present in a 3rd red chimney): every present becomes throwable and explodes for 80 damage against no armor, plus some block damage. Thrown presents are used up.",
     "dmg": 80,
     "dmgText": "80 (throwable, tier 7 only)",
     "nodps": true
@@ -19178,13 +19178,13 @@
     "text": "Don't let Santa keep cycling its Resource Chimney. It gives a ton of loot to Santa and its team."
    }
   ],
-  "bal": "weak",
-  "balWhy": "It's completely horrible. The throw range is really bad, and there's no reason to use it over Pirate Davey: Davey's range is at least triple Santa's, and 4 TNT costs the same (60 iron for a Strafe, or 2 TNT purchases at 30 iron each, which double to 4). It needs a complete rework.",
+  "bal": "adj",
+  "balWhy": "The only problem is that Santa needs specific chimneys. It should be able to use random chimneys across the map.",
   "passives": [
    {
     "name": "Chimney Limit",
     "when": "Always",
-    "desc": "Up to 3 claimed chimneys at once, and each chimney takes 1 present. Break one of yours to use another."
+    "desc": "Up to 3 claimed chimneys at once. Each chimney accepts one color and holds up to 3 presents. Break one of yours to use another."
    },
    {
     "name": "One Present",
@@ -19194,7 +19194,7 @@
    {
     "name": "No Recall",
     "when": "Always",
-    "desc": "Santa spawns with 85 HP and can't recall."
+    "desc": "Santa spawns with 85 HP and doesn't have the normal recall ability."
    }
   ],
   "tables": [
@@ -19204,29 +19204,29 @@
      "Present",
      "Cost",
      "Does",
-     "Max"
+     "1 / 2 / 3 presents in a chimney"
     ],
     "rows": [
      [
       "img:images/items/present-gray.png|Gray",
       "20 iron",
       "Drops resources to teammates within 3 blocks every 30s",
-      "20 iron → 2 diamonds → 3 emeralds"
+      "20 iron / 2 diamonds / 2 emeralds"
      ],
      [
       "img:images/items/present-green.png|Green",
       "20 iron",
-      "+5 max HP for Santa per chimney",
-      "+15 HP"
+      "+5 max HP for Santa per present",
+      "+5 / +10 / +15 HP (+45 max with 3 chimneys)"
      ],
      [
       "img:images/items/present-red.png|Red",
       "20 iron",
       "Chimney regen. Tier 4: tougher chimneys. Tier 7: throwable explosive presents",
-      "3 presents"
+      "Regen maxes at 3. Tier 4 = 1st present in a 2nd chimney, tier 7 = 1st in a 3rd"
      ]
     ],
-    "note": "Chimneys take 5 diamond pickaxe hits to break, or 10 with the red present's tier 4. TNT and fireballs destroy them. Thrown presents (tier 7) deal 80 damage against no armor, whatever their color."
+    "note": "Chimneys take 5 diamond pickaxe hits to break, or 10 with red tier 4. TNT and fireballs destroy them. Thrown presents (tier 7) deal 80 damage against no armor, whatever their color, and are used up."
    }
   ],
   "skins": [
