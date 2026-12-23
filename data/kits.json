@@ -8807,7 +8807,13 @@
    }
   ],
   "bal": "sop",
-  "balWhy": "Flora has many ways to get Beehive Grenades and deals a lot of damage early game. Its movement is also very strong: it can rush and fly over enemy bases the second it spawns, which is a bit unbalanced."
+  "balWhy": "Flora has many ways to get Beehive Grenades and deals a lot of damage early game. Its movement is also very strong: it can rush and fly over enemy bases the second it spawns, which is a bit unbalanced.",
+  "skins": [
+   {
+    "name": "Frost Moth Flora",
+    "img": "images/skins/flora-frost-moth.webp"
+   }
+  ]
  },
  {
   "name": "Fortuna",
@@ -9865,7 +9871,13 @@
    }
   ],
   "bal": "bal",
-  "balWhy": "Gingerbread Man is a fun kit with its own counterplay, and it's a decent support kit. It may need a rework to lean more toward support and less toward stalling."
+  "balWhy": "Gingerbread Man is a fun kit with its own counterplay, and it's a decent support kit. It may need a rework to lean more toward support and less toward stalling.",
+  "skins": [
+   {
+    "name": "OG Chroma Skin",
+    "img": "images/skins/gingerbread-man-og-chroma.webp"
+   }
+  ]
  },
  {
   "name": "Gompy",
@@ -26903,6 +26915,12 @@
     "name": "Primal Strength",
     "when": "Break 3 frozen blocks while Enraged",
     "desc": "Your next melee hit has 25% more knockback."
+   }
+  ],
+  "skins": [
+   {
+    "name": "OG Chroma Skin",
+    "img": "images/skins/yeti-og-chroma.webp"
    }
   ]
  },
