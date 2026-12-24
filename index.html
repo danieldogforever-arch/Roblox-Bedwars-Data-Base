@@ -17,6 +17,11 @@ body{margin:0;min-height:100vh;color:#fff;font:400 1.08rem/1.5 "Jua","Trebuchet 
 .intro{background:rgba(18,8,48,.6);border:4px solid #fff;padding:24px 26px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
 .intro h1{font-size:clamp(1.7rem,4.6vw,2.4rem);margin:0 0 8px;line-height:1.15}
 .intro p{color:var(--muted);margin:0}
+.report{grid-column:1/-1;display:flex;align-items:center;gap:12px;padding:10px 14px;background:linear-gradient(135deg,#c0392b,#8e1f3a);border:3px solid #fff;border-radius:16px;color:#fff;text-decoration:none;transition:transform .15s,box-shadow .15s}
+.report:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(192,57,43,.45)}
+.report svg{width:28px;height:28px;flex:none}
+.report b{display:block;font-weight:400;font-size:1.05rem}
+.report small{display:block;font-size:.85rem;opacity:.9}
 .discord{display:inline-flex;align-items:center;gap:14px;margin-top:16px;padding:12px 18px;background:#5865F2;border:3px solid #fff;border-radius:16px;color:#fff;text-decoration:none;max-width:100%;transition:transform .15s,box-shadow .15s}
 .discord:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(88,101,242,.5)}
 .discord svg{width:34px;height:34px;flex:none}
@@ -127,10 +132,11 @@ a.tool p{margin:0;color:var(--muted);font-size:.98rem}
     <div class="stats">
       <a class="stat" href="kit-machine.html"><b>114</b><span>kits</span></a>
       <a class="stat" href="metas.html"><b>23</b><span>metas</span></a>
-      <a class="stat" href="guides.html"><b>2</b><span>guides</span></a>
+      <a class="stat" href="guides.html"><b>3</b><span>guides</span></a>
       <a class="stat" href="randomizer.html"><b>324</b><span>fusions</span></a>
       <a class="stat" href="updates.html"><b>1,115</b><span>balance changes</span></a>
       <a class="stat" href="updates.html"><b>510</b><span>updates</span></a>
+      <a class="report" href="https://discord.gg/vggBh8EtnA" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3Zm-1 5h2v6h-2V7Zm0 8h2v2h-2v-2Z"/></svg><span><b>Exploiter Report &amp; Ban Appeal</b><small>Report exploiters or appeal a ban on the Discord.</small></span></a>
     </div>
   </section>
 
